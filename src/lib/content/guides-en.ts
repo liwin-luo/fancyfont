@@ -58,7 +58,7 @@ export const guidesEn: GuideDef[] = [
       { href: "/fancy-numbers/", title: "Nickname decorator", description: "Frames that work on any text." },
       { href: "/italic-text-generator/", title: "Italic", description: "Open it and try it as you read." },
     ],
-    appearOn: ["cursive-fonts", "bold-fonts", "fancy-numbers", "upside-down-text", "italic-text-generator", "cool-font-generator", "chicano-font-generator"],
+    appearOn: ["cursive-fonts", "bold-fonts", "fancy-numbers", "upside-down-text", "italic-text-generator", "cool-font-generator", "chicano-font-generator", "medieval-fonts", "japanese-font-generator", "korean-font-generator"],
   },
   {
     locale: "en",
@@ -177,7 +177,7 @@ export const guidesEn: GuideDef[] = [
       { href: "/fancy-numbers/", title: "Fancy numbers", description: "Short numbered decorations." },
       { href: "/blank-space/", title: "blank-space", description: "Open it and try it as you read." },
     ],
-    appearOn: ["instagram-fonts", "tiktok-fonts", "game-name-generator", "discord-fonts", "fortnite-name-generator", "facebook-fonts", "blank-space", "fancy-numbers", "fancy-numbers"],
+    appearOn: ["instagram-fonts", "tiktok-fonts", "game-name-generator", "discord-fonts", "fortnite-name-generator", "facebook-fonts", "blank-space", "fancy-numbers", "fancy-numbers", "twitter-fonts", "minecraft-fonts", "free-fire-name-generator"],
   },
   {
     locale: "en",
@@ -233,7 +233,7 @@ export const guidesEn: GuideDef[] = [
       { href: "/zalgo-text/", title: "Zalgo cleaner", description: "Undo over-stacked marks." },
       { href: "/tiny-text-generator/", title: "Tiny", description: "Open it and try it as you read." },
     ],
-    appearOn: ["strikethrough-text", "zalgo-text", "bold-fonts", "tiny-text-generator"],
+    appearOn: ["strikethrough-text", "zalgo-text", "bold-fonts", "tiny-text-generator", "superscript-subscript-generator"],
   },
   {
     locale: "en",
@@ -352,7 +352,7 @@ export const guidesEn: GuideDef[] = [
       { href: "/cursive-fonts/", title: "Cursive generator", description: "The classic starting point." },
       { href: "/elegant-font-generator/", title: "Elegant", description: "Open it and try it as you read." },
     ],
-    appearOn: ["cursive-fonts", "bold-fonts", "gothic-fonts", "decorated-nicknames", "elegant-font-generator", "dark-font-generator", "bubble-fonts"],
+    appearOn: ["cursive-fonts", "bold-fonts", "gothic-fonts", "decorated-nicknames", "elegant-font-generator", "dark-font-generator", "bubble-fonts", "signature-font-generator", "nickname-generator"],
   },
   {
     locale: "en",
@@ -850,7 +850,7 @@ export const guidesEn: GuideDef[] = [
       { href: "/pubg-name-generator/", title: "PUBG name generator", description: "The same ꧁꧂ builds for PUBG & BGMI." },
       { href: "/fancy-numbers/", title: "Fancy numbers", description: "Styled digits for squad numbers and IDs." },
     ],
-    appearOn: ["game-name-generator", "pubg-name-generator", "fortnite-name-generator", "cod-name-generator", "discord-fonts"],
+    appearOn: ["game-name-generator", "pubg-name-generator", "fortnite-name-generator", "cod-name-generator", "discord-fonts", "fancy-numbers"],
   },
   {
     locale: "en",
@@ -921,7 +921,7 @@ export const guidesEn: GuideDef[] = [
       { href: "/symbols/", title: "Symbols copy and paste", description: "388 symbols — hearts, stars, wings, kaomoji." },
       { href: "/blank-space/", title: "Blank space copy and paste", description: "Invisible characters for empty names and bios." },
     ],
-    appearOn: [],
+    appearOn: ["cursive-fonts", "symbols", "blank-space"],
   },
   {
     locale: "en",
@@ -1071,5 +1071,287 @@ export const guidesEn: GuideDef[] = [
     ],
     appearOn: ["nickname-generator", "game-name-generator", "fancy-numbers"],
   },
-];
 
+  // 2026-11-17 新增:日韩风格文字指南(P0 缺口,copy-paste 簇日韩词族)。
+  // 所有字形示例与 src/lib/text-styles.ts 的 KATAKANA_ROMAJI_MAP / KOREAN_JAMO_MAP / fullwidth transform 一致。
+  {
+    locale: "en",
+    slug: "japanese-korean-style-text",
+    navName: "Japanese & Korean style text",
+    h1: "Japanese & Korean Style Text: What It Actually Is (and What It Isn't)",
+    title: "Japanese & Korean Style Text: What It Is and Isn't",
+    description:
+      "Katakana transliteration, Hangul look-alikes and fullwidth text: what each engine really does, who can read the output, and where each style survives.",
+    published: "2026-11-17",
+    updated: "2026-11-17",
+    intro: [
+      "Type “sakura” into a Japanese font generator and out comes サクラ — real Japanese characters you can paste anywhere text goes. Type the same word into a Korean one and you get ㅅㅏㅋㅜㄹㅏ — something that looks Korean but isn't. Both are called “font generators,” and neither is a font or a translation.",
+      "This guide separates the four different things sold under that one label, explains exactly what each engine does to your letters, answers the question almost every competitor dodges — can a Japanese or Korean speaker actually read it? — and maps where each style survives, from Instagram bios to game name fields.",
+    ],
+    heroImage: {
+      src: "/guides/jpkr-styles.png",
+      alt: "The input sakura rendered three ways: katakana サクラ, Hangul look-alike ㅅㅏㅋㅜㄹㅏ and fullwidth ｓａｋｕｒａ",
+      width: 1200,
+      height: 675,
+      caption: "One input, three engines. All three outputs are ordinary Unicode characters — text, not images.",
+    },
+    sections: [
+      {
+        heading: "Four different things are called a “Japanese font generator”",
+        paragraphs: [
+          "Search for a Japanese or Korean font generator and you land on pages doing completely different jobs. Picking the right kind first saves more time than comparing features:",
+          "The fourth kind exists because “fake Japanese text” has a second meaning: designers use Japanese-looking placeholder text (like Lorem Ipsum), and writers invent fake brand names that merely look Japanese. Those tools generate words; the first kind transforms your own. Everything below is about the first kind — the one that produces copy-paste text.",
+        ],
+        table: {
+          head: ["What you actually want", "What the page gives you", "Example output"],
+          rows: [
+            ["Styled text for bios, names and chats", "A Unicode character swap — what this guide covers", "サクラ, ｓａｋｕｒａ, ㅅㅏㅋㅜㄹㅏ"],
+            ["A real Japanese typeface for design work", "A font file (TTF/OTF) to install", "An image rendered in a brush or mincho font"],
+            ["Text as a picture", "A rendered PNG/SVG export", "A downloadable image — works where styled text can't be typed"],
+            ["Invented Japanese-sounding words", "A random word generator", "Made-up names for anime brands or game characters"],
+          ],
+        },
+      },
+      {
+        heading: "What the katakana engine actually does",
+        paragraphs: [
+          "The Japanese-style row on our [Japanese font generator](/japanese-font-generator/) runs a romaji-to-katakana chart. It reads your word as syllables and spells each one with a real katakana character: sa-ku-ra becomes サクラ, hello becomes ヘルロ. Doubled consonants get the small ッ — sakka becomes サッカ — the same rule written Japanese itself uses for foreign loanwords like スカンク (skunk).",
+          "Two boundaries follow from the mechanism. First, it is transliteration, not translation: サクラ spells the sound “sakura,” but typing “hello” gives ヘルロ, a Japanese-readable spelling of an English word — the meaning is still yours, not Japan's. Second, letters with no Japanese sound pass through unchanged: q and x have no katakana syllable of their own, so they stay Latin.",
+        ],
+      },
+      {
+        heading: "What the Korean engine actually does — and why it's different",
+        paragraphs: [
+          "The Korean-style row works nothing like the Japanese one. Instead of spelling sounds, it swaps each Latin letter for a Hangul letter of similar shape: s→ㅅ, a→ㅏ, r→ㄹ, so sarang comes out ㅅㅏㄹㅏㄴㄱ. That string is assembled from real Korean letters (jamo), but it is not a Korean word — a Korean speaker sees loose letters, not 사랑, the actual word for love.",
+          "This shape-based swap is honest decoration: nobody can misread it as real Korean, because it isn't readable as Korean at all. If you want your name spelled so a Korean speaker can pronounce it, you need a real transliteration — 사랑 is the spelling of “sarang,” and it comes from Korean spelling rules, not a font generator. Our [Korean font generator](/korean-font-generator/) does the shape look-alike and says so plainly; treat anything claiming to “translate” a name into Korean with suspicion.",
+        ],
+      },
+      {
+        heading: "Can Japanese and Korean speakers actually read it?",
+        image: {
+          src: "/guides/jpkr-readability.png",
+          alt: "Readability comparison: katakana ヘルロ can be read aloud, fullwidth ｈｅｌｌｏ is just wide Latin, Hangul look-alike ㅅㅏㄹㅏㄴㄱ is loose letters not 사랑",
+          width: 1200,
+          height: 675,
+          caption: "The three engines read very differently to a native speaker — this is the question most generator pages dodge.",
+        },
+        paragraphs: [
+          "Katakana: yes. A Japanese reader sounds out サクラ as “sakura” exactly as intended — that is what katakana is for; Japan uses it daily for foreign names and brands. Your styled name is not secret code, so don't put anything there you wouldn't say out loud.",
+          "Fullwidth text — the ｗｉｄｅ aesthetic style — is also readable: it is your ordinary Latin letters re-drawn wide, borrowed from the same Unicode region as halfwidth katakana, which is why “aesthetic Japanese” and vaporwave text travel together. Anyone literate in English reads ｓａｋｕｒａ without effort; it just looks like it belongs in a Japanese setting.",
+          "Hangul look-alikes: no — and that is by construction. ㅅㅏㄹㅏㄴㄱ is a letter-shape costume, not Korean. If readability matters, the only honest route is real spelling in the real script.",
+        ],
+      },
+      {
+        heading: "Where each style actually works",
+        paragraphs: [
+          "Because all three styles are plain Unicode, the rules are the ones that govern every fancy text style: display names and bios take them, @handles and search fields don't. The Japanese-family styles have one extra advantage — kana glyphs ship on virtually every phone and computer, so they are among the least likely styled text to arrive as boxes □. The detailed per-platform rules live in the [name-length limits guide](/learn/name-length-limits/); the short version:",
+          "One caveat deserves spelling out before the table: game name fields run on anti-impersonation whitelists that only accept characters the game's own font pack knows, and many refuse kana outright with an “invalid characters” error. That refusal is a save-block, not a ban — test in the actual name field before committing anything permanent.",
+        ],
+        table: {
+          head: ["Field", "Katakana", "Fullwidth", "Hangul shapes"],
+          rows: [
+            ["Instagram / TikTok display name", "Works", "Works", "Works"],
+            ["Instagram / TikTok @handle", "Refused — plain letters only", "Refused", "Refused"],
+            ["Discord nickname & server name", "Works", "Works", "Works"],
+            ["WhatsApp / Telegram profile name", "Works", "Works", "Works"],
+            ["Most shooter & mobile game name fields", "Often refused — whitelist", "Mixed", "Mixed"],
+            ["Search, mentions, hashtags", "Mismatch — keep plain spelling somewhere", "Same", "Same"],
+          ],
+        },
+      },
+      {
+        heading: "The awkward asks, answered honestly",
+        bullets: [
+          "Vertical Japanese text: real Japanese is traditionally written top-to-bottom, and you can imitate it with one character per line in a bio or multi-line caption. No generator produces “vertical Unicode” — vertical is layout, not characters. (The autocomplete demand for “japanese font generator vertical” is real, but the honest answer is line breaks.)",
+          "PNG / image export: some sites render your text into a picture. We don't export images — a picture can't be pasted as a name or bio text anyway. If you need an image (video thumbnail, logo mock), screenshot the rendered text or print-to-PDF from the browser.",
+          "Tattoos: do not tattoo generator output. Katakana transliteration is at least phonetically honest, but a permanent mark deserves a real translation checked by a native speaker — generator pages, including ours, are decoration tools.",
+          "Does Japanese have spaces? No — written Japanese normally has none, since kanji and kana boundaries make words self-separating. That's why there is no “spaced Japanese” style, and why fullwidth Latin (which does keep letter boundaries) is the practical stand-in for the aesthetic.",
+          "What does this Japanese writing say? If you received styled katakana and want it back in Latin, reverse the sound: read each character from the chart and type what you hear — サクラ is sa-ku-ra. Fullwidth text needs no decoding at all; Hangul look-alikes decode letter-by-letter through the same shape map that made them.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Is this real Japanese?",
+        a: "The katakana output uses real katakana characters spelling your word phonetically — サクラ genuinely reads sakura. What it is not: a translation. Your meaning stays whatever you typed; only the spelling changed.",
+      },
+      {
+        q: "Can Google Translate read it back?",
+        a: "Katakana often survives a round-trip, because it is real Japanese text spelling a sound — Google Translate may return “sakura” or a phonetic guess. Fullwidth text also translates, since it is ordinary Latin. Hangul look-alikes come back as garbage or not at all: ㅅㅏㄹㅏㄴㄱ is not a Korean word, so there is nothing to translate.",
+      },
+      {
+        q: "Why do some characters show as boxes (□)?",
+        a: "Boxes mean the receiving device lacks the glyph. Katakana and fullwidth Latin ship with virtually every modern OS, so they are among the safest styles; rare small kana and some Hangul jamo renderings on very old devices are the usual exceptions. The full recovery guide is in our boxes explainer.",
+      },
+      {
+        q: "Can I use katakana in my Instagram @handle?",
+        a: "No — handles allow plain letters, digits, periods and underscores only, in every language we tested. Katakana works in your display name and bio. Keep the handle plain so people can find and mention you, and put a plain-text spelling somewhere searchable.",
+      },
+      {
+        q: "Is a Korean look-alike name offensive to Korean speakers?",
+        a: "It reads as decoration, not as a statement — loose jamo aren't words, so there is nothing to misinterpret. The failure is practical, not social: it cannot be read aloud or searched. The same etiquette applies to any script: don't style real religious or national phrases you don't understand.",
+      },
+      {
+        q: "Which style should I pick for a game nickname?",
+        a: "Test first, in the actual name field. Katakana is the most likely to survive (real Japanese glyphs, widest device support), fullwidth is close behind, and many games refuse all three. A refusal is a character whitelist, not a penalty — see the game naming guide for whitelist-friendly fallbacks.",
+      },
+    ],
+    relatedTools: [
+      { href: "/japanese-font-generator/", title: "Japanese font generator", description: "Romaji to katakana, plus fullwidth rows." },
+      { href: "/korean-font-generator/", title: "Korean font generator", description: "Hangul look-alike styles, honestly labeled." },
+      { href: "/aesthetic-fonts/", title: "Aesthetic fonts", description: "The vaporwave and fullwidth family." },
+    ],
+    appearOn: ["japanese-font-generator", "korean-font-generator", "aesthetic-fonts"],
+  },
+  {
+    locale: "en",
+    slug: "best-fancy-font-generator",
+    navName: "Best fancy font generator",
+    h1: "What Makes the Best Fancy Font Generator? A Selection Checklist",
+    title: "Best Fancy Font Generator: an Honest Selection Checklist",
+    description:
+      "What separates a good fancy font generator from a bad one: style depth, live preview, safety, extras and cost — a checklist you can apply to any tool.",
+    published: "2026-11-17",
+    updated: "2026-11-17",
+    intro: [
+      "Search \"fancy font generator\" and you get dozens of tools that all claim to be the best. Here is the uncomfortable truth that makes the comparison honest: they all do the same core trick — swapping your letters for styled Unicode characters. The output characters for 𝓼𝓬𝓻𝓲𝓹𝓽 are identical no matter which site produces them.",
+      "So \"best\" is not about output. It is about everything around the output: how many styles you can browse, whether you see them live as you type, what happens when you need a symbol or an invisible character, whether the tool is safe and whether it costs anything. This page is the checklist we hold every generator to — including [our own](/).",
+    ],
+    sections: [
+      {
+        heading: "The checklist: five things that actually differ",
+        table: {
+          head: ["Criterion", "Weak tool", "Strong tool"],
+          rows: [
+            ["Style depth", "10–20 common styles", "150+ styles including decorated frames, fullwidth, small caps"],
+            ["Workflow", "Type → click convert → read flat list", "Live preview: every style renders as you type"],
+            ["Copying", "Select text manually, no per-style copy", "One-tap copy button on every style card"],
+            ["Toolkit breadth", "Generator only — symbols and cleaners live on other sites", "Symbols, blank characters, glitch cleaner on the same site"],
+            ["Cost & privacy", "Ad-walls, popups, or a paid tier for basic styles", "Free, no sign-up, conversion runs in your browser"],
+          ],
+        },
+      },
+      {
+        heading: "Free vs paid: why paying makes no sense here",
+        paragraphs: [
+          "Fancy text is character substitution — a lookup table from A to 𝔄. There is no server, no rendering engine and no font file involved, so there is nothing meaningful to charge for. Any tool that gates common styles behind a subscription is charging for arithmetic your browser can do for free.",
+          "The legitimate costs in this category are hosting and curation — keeping 180 styles organized, maintaining a symbol library, writing honest platform guides. Most established tools (including LingoJam, and every serious competitor) cover that with unobtrusive ads rather than paywalls. If a generator asks for your social account access or an app install, that is the exit signal — the swap needs neither.",
+        ],
+      },
+      {
+        heading: "How common tools score against the checklist",
+        bullets: [
+          "Two-box translators (LingoJam and cousins): honest and free, but the translate-a-copy workflow fails the live-preview and one-tap-copy rows. Fine for a one-off.",
+          "Platform-branded generators (igfonts, instafonts): same characters with Instagram packaging; style depth is usually mid, toolkit breadth low.",
+          "Symbol libraries (CoolSymbol and similar): win the breadth row for single characters — but they are the wrong category for styling whole words.",
+          "AI text-art and image makers: a different intent — they produce pictures you cannot paste into a nickname field. Exclude them from this comparison entirely.",
+          "[Our generator](/): 180 letter & number styles plus 27 nickname frames, live preview, one-tap copy, free, no sign-up, conversion local to your browser — the rows above are the reasons we built it that way.",
+        ],
+      },
+      {
+        heading: "A 30-second test you can run on any generator",
+        bullets: [
+          "Type a word and watch: do all styles update as you type (live preview) or only after a button press?",
+          "Search the style list for \"fullwidth\" and \"small caps\" — depth test. If both exist, the library is likely curated beyond the top-10 clichés.",
+          "Copy a style into a real Instagram bio draft — does it survive? (It should; if not, the tool is producing images or broken characters.)",
+          "Open the site's symbol or blank-character page, if it has one. A toolkit beats a lone generator the moment you decorate a second thing.",
+          "Check the price: if there is a login wall before you see a single output character, close the tab.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Which fancy font generator is actually the best?",
+        a: "The one whose workflow you like, with enough style depth and a free, no-login experience — because the output characters are identical everywhere. Judge tools on live preview, one-tap copy, toolkit breadth and safety, not on which produces \"better\" bold.",
+      },
+      {
+        q: "Do I need to pay for fancy fonts?",
+        a: "No. Fancy text is Unicode character substitution that runs in your browser; there is nothing to license or render server-side. Every reputable generator in this category is free — be suspicious of paywalls, required logins or apps that ask for social account access.",
+      },
+      {
+        q: "Is it safe to use an online font generator?",
+        a: "Yes, when the conversion happens client-side and the tool never asks for accounts or installs. Your text never needs to leave the browser to be styled — a generator that requests more than that is overreaching.",
+      },
+    ],
+    relatedTools: [
+      { href: "/", title: "Fancy font generator", description: "180 styles + 27 frames, live preview, free." },
+      { href: "/symbols/", title: "Symbols copy and paste", description: "388 symbols with click-to-copy." },
+      { href: "/blank-space/", title: "Blank space copy and paste", description: "Invisible characters for empty names." },
+    ],
+    appearOn: ["cursive-fonts", "symbols", "blank-space", "cool-font-generator"],
+  },
+  {
+    locale: "en",
+    slug: "fancy-text-copy-and-paste",
+    navName: "Copy and paste guide",
+    h1: "Fancy Text Copy and Paste: Why It Works Everywhere (and Where It Doesn't)",
+    title: "Fancy Text Copy and Paste — How It Works, Where It Breaks",
+    description:
+      "How copy-paste fancy text works under the hood, why the style survives pasting into Instagram, TikTok, Discord and games, and the few places it genuinely fails.",
+    published: "2026-11-17",
+    updated: "2026-11-17",
+    intro: [
+      "The whole appeal of fancy text is one sentence: you copy it here, paste it there, and the style comes along. No font install, no image export, no formatting that the destination can strip. This page explains why that works, which destinations accept it, and the short list of places where pasting styled text genuinely fails.",
+      "If you just want the text: [the generator](/) renders 180 styles live — type, tap copy on the card you like, paste anywhere. Everything below is the why.",
+    ],
+    sections: [
+      {
+        heading: "Why the style survives the paste",
+        paragraphs: [
+          "You are not copying a font — you are copying characters. 𝗯𝗼𝗹𝗱 is not the word \"bold\" with formatting applied; it is five entirely different code points from Unicode's mathematical alphanumerics block. When you paste them, the destination receives ordinary text and renders it with whatever glyphs its current font provides.",
+          "That is why no app can \"strip\" the style the way it strips bold or color: to remove the style, it would have to rewrite your characters, and none do. It also means the style counts toward character limits — one styled letter is still one character (strike-through and glitch text are exceptions; their invisible combining marks count too).",
+        ],
+      },
+      {
+        heading: "Where pasting works — and the exact boundaries",
+        table: {
+          head: ["Destination", "Styled text", "Watch out for"],
+          rows: [
+            ["Instagram display name", "Yes", "Styles count toward the ~30-character limit"],
+            ["Instagram bio", "Yes", "~150-character limit; keep hashtags plain"],
+            ["TikTok nickname & bio", "Yes", "Test exotic frames in the real field"],
+            ["Discord nickname & messages", "Yes", "Channel names are slugified — styles only survive in server name, nickname, messages"],
+            ["WhatsApp messages", "Yes", "Some older Android WebView render gaps"],
+            ["Game nicknames (Roblox, Free Fire…)", "Mixed", "Many games whitelist plain characters; a rejection is a filter, not a ban"],
+            ["@handles and hashtags", "No", "Handles allow letters/digits/dots/underscores only; styled hashtags break tag matching"],
+          ],
+        },
+      },
+      {
+        heading: "The paste failures that are actually device gaps",
+        paragraphs: [
+          "When a styled character shows as a box (□) after pasting, the copy-paste did not fail — the receiving device's font lacks a glyph for that code point. Rare mathematical styles fail this way more often than script or bold, which have been in platform fonts for two decades. If your audience skews toward older Android devices, prefer the mainstream families.",
+          "The second real failure is search: styled characters do not match plain-letter queries, so a styled name cannot be found by typing it normally. Keep one searchable plain-text spelling in your bio, and keep the @handle itself plain — that rule fixes both.",
+        ],
+      },
+      {
+        heading: "Copying cleanly: three habits",
+        bullets: [
+          "Use the per-card copy button on the generator instead of hand-selecting — combining marks (in strike and zalgo styles) are invisible and easy to partially select.",
+          "Paste into the destination's plain text field, not into a rich-text box that might auto-link or autocorrect the first characters.",
+          "If a game rejects a name, swap the style family (katakana-based and fullwidth survive most whitelists) rather than resubmitting the same one — see the [Free Fire name styles guide](/learn/free-fire-name-styles/).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Why does fancy text work with copy and paste?",
+        a: "Because styled text is real Unicode characters, not formatting. The destination app receives ordinary text and displays it as-is — there is no style layer for it to keep or drop.",
+      },
+      {
+        q: "Can I paste fancy text into Instagram, TikTok and Discord?",
+        a: "Yes — display names, nicknames, bios and messages all accept styled Unicode. The exceptions are @handles/hashtags (keep them plain) and Discord channel names (slugified to lowercase).",
+      },
+      {
+        q: "Why do some pasted characters show as boxes?",
+        a: "The device you pasted onto lacks a font glyph for those code points. The text itself is intact — pick a more mainstream style family (script, bold, fullwidth) and it will render for virtually all readers.",
+      },
+    ],
+    relatedTools: [
+      { href: "/", title: "Fancy text generator", description: "Type, tap copy, paste anywhere — 180 styles." },
+      { href: "/small-fonts/", title: "Small text", description: "Subscript/superscript sized letters, tap to copy." },
+      { href: "/symbols/", title: "Symbols copy and paste", description: "388 single symbols with click-to-copy." },
+    ],
+    appearOn: ["cursive-fonts", "small-fonts", "symbols", "bold-fonts"],
+  },
+];
