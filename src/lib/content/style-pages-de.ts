@@ -11,7 +11,7 @@ export const stylePagesDe: Record<string, { de: StylePageCopy }> = {
       h1: "Schreibschrift Generator",
       title: "Schreibschrift Generator — Script kopieren & einfügen",
       description:
-        "Verwandle Wörter in schöne Schreibschrift: Script und fettes Script aktualisieren sich beim Tippen — ein Tipp zum Kopieren für Bios, Signaturen und Nicknamen.",
+        "ℋℯ𝓁𝓁ℴ — verwandle Buchstaben in fließende Schreibschrift wie diese. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
       intro: [
         "Tippe unten ein Wort, einen Namen oder eine kurze Phrase ein und die Schreibschrift-Versionen erscheinen in Echtzeit auf jeder Karte. Antippen zum Kopieren — keine Fontdateien, keine Anmeldung, keine Limits.",
         "Diese „Schreibschrift-Fonts“ sind gar keine Fonts: Es sind Unicode-Zeichen aus dem Block „Mathematical Alphanumeric Symbols“, die zufällig handgeschrieben aussehen. Weil es ganz normaler Text ist, überlebt der Stil jedes Kopieren und Einfügen in Nicknames, Bios und Signaturen.",
@@ -64,7 +64,7 @@ export const stylePagesDe: Record<string, { de: StylePageCopy }> = {
       h1: "Fetter Text Generator",
       title: "Fetter Text Generator — Serif, Sans & fett kursiv",
       description:
-        "Wirklich fette Zeichen in vier Stilen: Serif, Sans, fett kursiv und kursiv. Aktualisiert sich beim Tippen — ein Tipp zum Kopieren, überall einsetzbar.",
+        "𝐁𝐨𝐥𝐝 — dick und lesbar, überlebt jede App. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
       intro: [
         "Die meisten Chat-Apps und sozialen Plattformen können kein einzelnes Wort fett setzen — hier sind die Zeichen selbst fett, deshalb überlebt die Betonung jedes Einfügen.",
         "Vier Stärken zur Auswahl: klassisch fett, klare Sans fett, fett kursiv und kursiv. Auch Ziffern bekommen fette Formen, sodass Daten und Nummern funktionieren.",
@@ -117,7 +117,7 @@ export const stylePagesDe: Record<string, { de: StylePageCopy }> = {
       h1: "Fraktur Schrift Generator",
       title: "Fraktur Schrift Generator — Old English Schwarzletter",
       description:
-        "Verwandle Text in Fraktur-Schwarzletter in zwei Schnitten. Live beim Tippen, ein Tipp zum Kopieren — der dunkle Look für IDs, Bandnamen und düstere Bios.",
+        "𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur wie diese, live aus deinem Text. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
       intro: [
         "Gotisch (Fraktur/Schwarzletter) ist die Schrift auf alten Zeitungsköpfen und Metal-Band-Logos. Tippe ein Wort ein und beide Schnitte rendern live — tippe eine Karte an, um zu kopieren.",
         "Kombiniert mit ☠- oder ⚔-Deko hast du einen fertigen dunklen Nickname. Nur lateinische Buchstaben — andere Schriften bleiben unverändert.",
@@ -135,6 +135,16 @@ export const stylePagesDe: Record<string, { de: StylePageCopy }> = {
           "Ein paar Buchstaben (C, H, I, R, Z) haben keinen standardmäßigen Fraktur-Codepunkt, deshalb springen die bekannten dekorativen Ersatz-Zeichen ein — dieselbe Konvention, der jeder Generator folgt.",
         ],
       },
+      extraSections: [
+        {
+          heading: "Fraktur: die deutsche Schrift",
+          paragraphs: [
+            "Was international Gothic oder Old English heißt, heißt auf Deutsch Fraktur — die traditionelle deutsche Buchschrift, die heute auf Metal-Logos, Tattoo-Vorlagen und in Subkulturen weiterlebt. Genau diesen Look liefert der Unicode-Block hier, Buchstabe für Buchstabe.",
+            "Unicode-Fraktur kennt keine Umlaute: In 𝔐𝔲𝔫𝔠𝔥𝔢𝔫 bleibt das ü als einziges Zeichen plain, 𝔅𝔢𝔯𝔩𝔦𝔫 schreibt sich komplett stilisiert. Für den reinsten Eindruck ein umlautfreies Wort wählen — deutsche Städtenamen ohne ä, ö und ü machen das leicht.",
+          ],
+          examples: ["𝔊𝔬𝔱𝔥𝔦𝔠", "𝔅𝔢𝔯𝔩𝔦𝔫", "𝔐𝔲𝔫𝔠𝔥𝔢𝔫"],
+        },
+      ],
       faq: [
         {
           q: "Kann ich Fraktur-Text in Spielen benutzen?",
@@ -159,6 +169,14 @@ export const stylePagesDe: Record<string, { de: StylePageCopy }> = {
         {
           q: "Kann ich ☠ oder ⚔ an einen Fraktur-Namen hängen?",
           a: "Ja — es sind gewöhnliche Unicode-Symbole und passen natürlich zu Schwarzletter. Beide sind weit unterstützt, auch wenn einige sehr alte Geräte weiterhin Kästchen zeigen.",
+        },
+        {
+          q: "Woher kommt der Name Fraktur?",
+          a: "Von lateinisch fractus, „gebrochen“ — nach den gebrochenen Strichen der Schrift. In Deutschland war die Fraktur die Buchschrift schlechthin und stand bis 1941 sogar amtlich im Druck; danach kehrte die Antiqua zurück. Der Name blieb das deutsche Wort für diesen Schwarzletter-Look.",
+        },
+        {
+          q: "Was hat Fraktur mit den Umlaut-Punkten zu tun?",
+          a: "Mehr als du denkst: Historische Fraktur hatte keine Umlaut-Zeichen, Schreiber setzten ein kleines e hinter den Vokal — daraus wurden später die Punkte des ä. Das heutige Unicode-Fraktur kehrt das um und hat gar keine Umlaute: In 𝔐𝔲𝔫𝔠𝔥𝔢𝔫 bleibt das ü plain, also lieber 𝔅𝔢𝔯𝔩𝔦𝔫 kopieren.",
         },
       ],
     },
@@ -276,7 +294,7 @@ export const stylePagesDe: Record<string, { de: StylePageCopy }> = {
       h1: "Süße Schrift Generator",
       title: "Süße Schrift Generator — Herzen, Schleifen & Rahmen",
       description:
-        "Süße Blubber-, Script- und Kreis-Buchstaben, eingehüllt in ♡ ୨୧ ✿-Rahmen. Live-Vorschau, Kopieren mit einem Tipp für weiche, passende Namen.",
+        "🅒🅤🅣🅔 — weiche, runde Buchstaben für Bios und Nicknames. 180+ Stile, ein Tipp zum Kopieren. Gratis.",
       intro: [
         "Blubber-Buchstaben, Herzen, Schleifen und weiche Klammern — das ganze Süß-Werkzeug auf einer Seite. Tippe einen Namen ein und jeder Stil und jede Kombi rendert live; tippen zum Kopieren.",
         "Deko-Kombis wickeln den Gewinner-Stil in ein Symbolpaar — ♡Sweetie♡. Speichere mehrere Varianten und wechsle je nach Laune.",

@@ -1,0 +1,64 @@
+URL: /es/bubble-fonts
+TITLE: Generador de letras burbuja — ⓐ, cuadradas y (paréntesis)
+H1: Generador de letras burbuja
+---
+Inicio 
+ → Estilos de letra 
+ → Burbuja 
+Generador de letras burbuja
+Letras dentro de círculos y cajas: 🅑🅤🅑🅑🅛🅔 burbujas rellenas, ⓑⓤⓑⓑⓛⓔ círculos finos, más variantes entre paréntesis y cuadradas. Escribe, mira la vista previa y toca para copiar.
+ Los cuatro envoltorios cambian de peso: las burbujas son las más gruesas, los círculos finos los más ligeros, los paréntesis los más aireados y los cuadrados los más tipo placa (ojo con el renderizado como emoji).
+ Tu texto Burbuja 7 /120 caracteres 
+Buscar estilos… 🔍 
+Con emoji 
+ Burbuja Letras + números 
+🅑🅤🅡🅑🅤🅙🅐
+Encerrada Letras + números 
+Ⓑⓤⓡⓑⓤⓙⓐ
+Entre paréntesis Algunos caracteres 
+🄑⒰⒭⒝⒰⒥⒜
+Cuadrada Solo letras 
+⚠ A menudo se muestra como emoji a color.
+ 🄱🅄🅁🄱🅄🄹🄰
+Circulada oscura Letras + números 
+⚠ A menudo se muestra como emoji a color.
+ 🅑🅤🅡🅑🅤🅙🅐
+Cuadrada oscura Solo letras 
+⚠ A menudo se muestra como emoji a color.
+ 🅱🆄🆁🅱🆄🅹🅰
+Negrita Letras + números 
+𝐁𝐮𝐫𝐛𝐮𝐣𝐚
+Cursiva Solo letras 
+ℬ𝓊𝓇𝒷𝓊𝒿𝒶
+Ancha Letras + números 
+Ｂｕｒｂｕｊａ
+Monoespaciada Letras + números 
+𝙱𝚞𝚛𝚋𝚞𝚓𝚊
+Cómo usarlo
+ 1 Escribe una palabra: de 2 a 6 letras funciona mejor.
+2 Compara los cuatro envoltorios y elige la densidad que pegue con el contexto.
+3 Copia y pega en un nombre, una tarjeta de grupo o una lista numerada.
+4 Si los cuadrados se vuelven emojis de colores, cambia a burbujas o círculos.
+Dos familias de letras encerradas
+ Las letras de círculo fino vienen del clásico bloque Enclosed Alphanumerics de Unicode (los vecinos de ①②③), que también cubre dígitos circulares del 1 al 20; las burbujas rellenas y los cuadrados vienen del bloque Enclosed más nuevo, donde algunos caracteres tienen presentación emoji.
+ Esa identidad emoji es la razón por la que 🅱 a veces se dibuja a color: es una doble identidad, no un error. Cambia de estilo cuando una plataforma fuerza la versión a color.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Guías relacionadas
+ Por qué salen cuadros
+ Los cuadros (□) significan que al receptor le falta el glifo: la copia no falló. El mecanismo, los estilos de riesgo y cómo arreglarlo.
+Preguntas frecuentes
+ ¿Los dígitos también se envuelven? ＋ Sí: burbujas y círculos cubren del 0 al 9, y los paréntesis cubren del 1 al 20. Listas numeradas como ⓶⓪⓶ funcionan de una.
+ ¿Por qué mi letra cuadrada se puso de colores? ＋ Caracteres como 🅱🅰 tienen identidad emoji y algunas plataformas prefieren ese dibujo. Usa los círculos finos cuando quieras la forma normal en blanco y negro.
+ ¿Las letras burbuja sirven para frases largas? ＋ No: los caracteres encerrados son visualmente densos y se vuelven ruido rápido. Palabras sueltas, números y palabras clave es la dosis correcta.
+ ¿Las letras circulares cuentan como dos caracteres? ＋ Una cada una en la mayoría de los contadores, pero las letras encerradas son anchas: algunas plataformas cuentan el ancho visible como 2. Pega primero y mira el contador propio de la plataforma.
+ ¿Los lectores de pantalla leen bien las letras burbuja? ＋ No con fluidez: muchos anuncian ⓑ como «letra latina minúscula b en círculo». Va bien para un nombre visible; las frases y lo que deba leerse en voz alta, en letras planas.
+ ¿Necesito instalar una fuente burbuja? ＋ No: son caracteres Unicode, no archivos de fuente. Nada que instalar y sin cuenta necesaria; las burbujas viajan dentro del propio texto copiado.
+Prueba otro estilo
+ Tierno
+ 🅒🅤🅣🅔 — letras suaves y redondas para bios y apelidos. 180+ estilos, copia en un toque. Gratis.
+ Números
+ Números bonitos: negrita, contorno, monoespaciada, circulares ① y burbuja ➊. Se ven en vivo al escribir y se copian con un toque, para años y listas.
+ Al revés
+ Letras al revés bonitas: glifos en espejo y orden invertido, en vivo al escribir y copia con un toque. La firma clásica para bromas y comentarios.
+ Corazón
+ Texto con corazón para copiar y pegar: letras script con un corazón ♡ a cada lado, o una fila de flores ✿. Gratis en el navegador, sin instalar nada.

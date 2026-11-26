@@ -1,0 +1,49 @@
+URL: /superscript-subscript-generator
+TITLE: Superscript & Subscript Generator — Small Raised Text
+H1: Superscript & Subscript Generator
+---
+Home 
+ → Font styles 
+ → Superscript 
+Superscript & Subscript Generator
+ᴬ ₐ ᴀ A 
+Type x2 below and the superscript version ˣ² appears on the card — raised letters, lowered letters, no formatting attached. Tap to copy and paste it into a note, a bio, a homework doc or a chat message.
+ These are real Unicode characters, not a font: the small raised ˣ and the small lowered ₂ each have their own code point. That is why they survive copy and paste everywhere — and why a few rare letters simply do not exist and stay normal-size, which we mark instead of hiding.
+ Your text x2 notes 8 /120 characters 
+Search styles… 🔍 
+Superscript Some characters 
+ˣ² ⁿᵒᵗᵉˢ
+Subscript Some characters 
+ₓ₂ ₙₒₜₑₛ
+Small caps Letters only 
+x2 ɴᴏᴛᴇꜱ
+Spaced Any character 
+x 2 n o t e s
+Monospace Letters + digits 
+𝚡𝟸 𝚗𝚘𝚝𝚎𝚜
+How to use
+ 1 Type the letter or formula fragment you need in the box.
+2 Compare the superscript row ˣ² with the subscript row ₓ₂ on the cards.
+3 Tap the card that fits — it copies instantly.
+4 Paste into your note, bio or message and check the glyphs all drew.
+How raised and lowered letters work
+ Unicode ships a small set of raised and lowered Latin letters scattered across legacy blocks — phonetic extensions, superscript digits and a handful of others. A generator swaps each normal letter for the raised or lowered character at the same position, so order, length and case stay identical.
+ Coverage is the honest caveat: every digit and most lowercase letters have a raised form, but the full uppercase alphabet does not — W in particular has no superscript glyph in Unicode. Where a glyph is missing, the letter stays normal-size rather than silently changing your text into something else.
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ Screen reader safety
+ Screen readers may announce 𝗕𝗼𝗹𝗱 as “mathematical bold capital B…” — cool for you, noise for blind users. The real costs and the boundaries.
+FAQ
+ Why do some letters stay normal-size? ＋ Unicode simply has no raised or lowered glyph for every letter — superscript W, for example, does not exist. The generator keeps the original character instead of faking it, so your text stays honest and editable.
+ Is x² here the same as the ² on my keyboard? ＋ The ² key inserts one ready-made superscript digit — fine for digits, useless for letters. This page converts whole words letter by letter, so ˢᵘᵖᵉʳˢᶜʳⁱᵖᵗ is possible, not just ¹²³.
+ Where can I paste raised and lowered text? ＋ Almost anywhere plain text goes — notes apps, bios, chats, document titles. Code editors and terminals usually render them too. When an app lacks the glyph you get a box, same as any rare character.
+ Does superscript text help with SEO or search? ＋ No — raised letters are different code points, so ˢᵘᵖᵉʳ does not match a search for super. Use it for looks, never for keywords, handles or anything people will type into a search box.
+Try another style
+ Small caps
+ Quiet small caps, superscript and subscript for clean bios. Updates as you type, one tap to copy. Honest fancy-text coverage: a few capitals stay unchanged.
+ Tiny
+ Tiny fancy-text generator with superscript and subscript letters. Shrink words to whisper size for bios and side comments — two tiny styles, one tap to copy.
+ Numbers
+ Turn digits into ① 𝟙 ➊ — six fancy digit families for dates, door numbers and IDs. Honest coverage notes; copy in one tap.
+ Bold
+ 𝐁𝐨𝐥𝐝 — thick, readable text that survives every app. 180+ styles, live preview, one-tap copy for names, bios and titles. Free.

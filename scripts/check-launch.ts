@@ -128,7 +128,7 @@ for (const [from, to] of legacyDestinations) {
 }
 
 console.log("— 引擎新样式 —");
-const expected = 180;
+const expected = 182;
 if (textStyles.length === expected) ok(`引擎共 ${expected} 种样式`);
 else fail(`引擎样式数 ${textStyles.length},期望 ${expected}`);
 for (const id of ["sansBoldItalic", "negativeCircled", "negativeSquared", "spaced"] as const) {

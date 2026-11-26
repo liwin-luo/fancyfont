@@ -337,6 +337,7 @@ export function HeaderBand({
   glyphs,
   motif,
   artSrc,
+  artAlt,
   bandClass = "bg-paper",
   className = "",
 }: {
@@ -345,6 +346,8 @@ export function HeaderBand({
   motif?: MotifId;
   /** AI 生成插图(public 路径);存在时替代图案与字形拼贴。 */
   artSrc?: string;
+  /** 插图 alt;传入后图片可被图片搜索收录,缺省仍按纯装饰(aria-hidden)处理。 */
+  artAlt?: string;
   bandClass?: string;
   className?: string;
 }) {
@@ -370,8 +373,8 @@ export function HeaderBand({
       {artSrc ? (
         <img
           src={artSrc}
-          alt=""
-          aria-hidden="true"
+          alt={artAlt ?? ""}
+          aria-hidden={artAlt ? undefined : true}
           width={1200}
           height={675}
           loading="lazy"

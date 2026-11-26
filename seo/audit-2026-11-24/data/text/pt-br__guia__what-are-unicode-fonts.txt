@@ -1,0 +1,38 @@
+URL: /pt-br/guia/what-are-unicode-fonts
+TITLE: O Que São Fontes Unicode? Como o Texto Estilizado Funciona
+H1: O Que São Fontes Unicode? O Princípio em Palavras Simples
+---
+Início 
+ → Guias 
+ → O que são fontes Unicode? 
+O Que São Fontes Unicode? O Princípio em Palavras Simples
+🔤 
+Publicado em 2026.11.07 · Atualizado em 2026.11.07
+Nesta página
+ Um segundo alfabeto dentro da tabela de caracteres 
+ Por que o estilo sobrevive a qualquer colagem 
+ Onde ficam os limites 
+ Toda “fonte estilizada” que você já viu — 𝓱𝓮𝓵𝓵𝓸, ꧁ace꧂ — não é uma fonte. São caracteres comuns da tabela Unicode, exatamente como as letras desta frase: texto, não formatação.
+ Depois que você fixa esse único fato, a maioria dos mistérios se resolve sozinha: por que o estilo sobrevive à colagem, por que alguns aparelhos mostram quadradinhos, por que a busca não acha nomes estilizados e por que @s recusam esses caracteres.
+ Um segundo alfabeto dentro da tabela de caracteres
+ O Unicode é o catálogo global que dá um número a cada caractere de cada sistema de escrita. Por volta de 2001, ele adicionou um conjunto completo de letras latinas estilizadas para diagramação matemática — negrito, itálico, cursiva, vazado e gótica ganharam A–Z e a–z, seguidos depois pelas decorações de bolha, círculo e quadrado.
+ Aquelas letras nasceram para fórmulas, mas como parecem uma tipografia diferente, foram emprestadas para o texto pessoal. Um gerador faz exatamente uma coisa: trocar cada letra comum pelo caractere estilizado da mesma posição. O texto é o mesmo; só os glifos mudam.
+Por que o estilo sobrevive a qualquer colagem
+ Negrito num editor de textos é um sinalizador de formatação — desaparece quando o destino não suporta. Uma letra estilizada simplesmente É negrito : a espessura é propriedade do caractere, não do ambiente. Todo lugar que aceita o texto aceita o estilo. 
+ Também explica a contagem: uma letra estilizada continua sendo um caractere (exceto riscado/zalgo, onde as marcas de combinação invisíveis entram na conta).
+Onde ficam os limites
+ ■ Cobertura limitada: glifos estilizados existem só para letras latinas e dígitos. Outros alfabetos não têm segunda forma — nicknames nesses casos dependem de molduras decorativas. 
+ ■ Busca não casa: caracteres estilizados não são letras simples; busca exata, @menções e hashtags podem falhar. 
+ ■ Exibição depende das fontes: um aparelho sem o glifo mostra um quadradinho — veja o guia dos quadradinhos. 
+ ■ Custo de acessibilidade: leitores de tela podem soletrar o nome completo dos caracteres. Nunca use para informação essencial. 
+Perguntas frequentes
+ Quem lê precisa instalar algo? ＋ Nada para instalar — mas a biblioteca de fontes da pessoa precisa conter os glifos. Sistemas principais cobrem os estilos populares; os símbolos exóticos são a origem dos quadradinhos.
+ Outros alfabetos vão ganhar formas estilizadas? ＋ O Unicode poderia adicioná-las, mas para alfabetos grandes o trabalho nunca saiu do papel. Molduras e decorações em volta do texto são o caminho prático.
+Experimente
+ Gerador de cursiva
+ Experimente a substituição de caracteres você mesmo.
+ Gerador de negrito
+ Veja o negrito no nível do caractere em ação.
+ Cool
+ Abra e experimente enquanto lê.
+← Guias

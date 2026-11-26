@@ -1,0 +1,72 @@
+URL: /korean-font-generator
+TITLE: Korean Font Generator — Hangul-Style Text Copy & Paste
+H1: Korean Font Generator
+---
+Home 
+ → Font styles 
+ → Korean 
+Korean Font Generator
+ㅏ ᴀ 𝐀 Ⓐ 
+Type a word and each letter swaps for a similar-looking Hangul letter — sarang comes out ㅅㅏㄹㅏㄴㄱ, close enough to the real word 사랑 to fool the eye at a glance. Tap any card to copy.
+ The honest note, up front: these are Hangul letters chosen for shape, not sound — ㅅㅏㄹㅏㄴㄱ is not a Korean word and a Korean speaker cannot read it as one. It is decoration that borrows the alphabet&#x27;s look, nothing more.
+ Your text Sarang 6 /120 characters 
+Search styles… 🔍 
+Emoji 
+ Korean jamo (looks-like) Some characters 
+ㅅㅏㄹㅏㄴㄱ
+Small caps Letters only 
+ꜱᴀʀᴀɴɢ
+Bold Letters + digits 
+𝐒𝐚𝐫𝐚𝐧𝐠
+Circled Letters + digits 
+Ⓢⓐⓡⓐⓝⓖ
+Fullwidth Letters + digits 
+Ｓａｒａｎｇ
+Spaced Any character 
+S a r a n g
+Monospace Letters + digits 
+𝚂𝚊𝚛𝚊𝚗𝚐
+Bubble Letters + digits 
+🅢🅐🅡🅐🅝🅖
+Sans italic Letters only 
+𝘚𝘢𝘳𝘢𝘯𝘨
+Cursive Letters only 
+𝒮𝒶𝓇𝒶𝓃ℊ
+Decoration combos
+ Using “Sarang” as the sample: the main style wrapped in each decoration pair. Copy, then swap in your own text.
+ sparkle
+ ✧ㅅㅏㄹㅏㄴㄱ✧
+ Structure : ✧ + … + ✧
+Hearts
+ ♡ㅅㅏㄹㅏㄴㄱ♡
+ Structure : ♡ + … + ♡
+How to use
+ 1 Type the word you want to Korean-ify in the box.
+2 Compare the jamo row with small caps, circled and the other aesthetic styles.
+3 Tap your favorite — it copies instantly. Star a few to compare later.
+4 Paste where it&#x27;s going and check it drew — the boundaries note below covers games and handles.
+How the look-alike mapping works — and where it trips
+ Every letter maps to the Hangul Compatibility Jamo block by shape: B takes ㅂ because the curves match, M takes ㅁ because of the box, R takes ㄹ for the zigzag. A few letters share a look-alike — L and N both take ㄴ — because the Korean alphabet simply has fewer corner shapes than Latin. Spaces, digits and punctuation pass through untouched.
+ The result pastes anywhere Korean text renders, but two things trip: character whitelists in games often refuse jamo outright, and the spelling is shape-based, so it will not read as Korean words. Use it for bios, display names and aesthetic captions — not for anything a Korean speaker needs to read.
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ What are Unicode fonts?
+ Fancy fonts aren&#x27;t font files — they&#x27;re styled Unicode characters. The principle behind them, where they work, where they fail, and what makes them differ.
+ Japanese & Korean style text
+ Katakana transliteration, Hangul look-alikes and fullwidth text: what each engine really does, who can read the output, and where each style survives.
+FAQ
+ Is this real Korean? ＋ No — and the page says so plainly. The letters are genuine Hangul jamo, but they are picked for shape, not sound, so the output is a look-alike pattern, not Korean words. For real Korean, use a translator or type Korean directly.
+ Can Korean speakers read my ㅅㅏㄹㅏㄴㄱ name? ＋ Not as a word — ㅅㅏㄹㅏㄴㄱ is jamo spelled out letter by letter, while real Korean composes them into syllable blocks (사랑). They will recognize the style instantly and read nothing beyond the shapes.
+ Why do games refuse my Korean-style name? ＋ Many games whitelist exactly which characters a name may contain, and jamo letters usually are not on the list — you get an invalid characters error at save. It is a save-block, not a ban: test before you commit.
+ Can I use these letters in my @handle? ＋ No — handles on Instagram, TikTok and X allow plain Latin letters, digits, periods and underscores only. The jamo style belongs in display names and bios; keep your handle searchable.
+ Why do L and N turn into the same letter? ＋ Both take ㄴ, the corner-shaped jamo — Hangul has fewer distinct shapes than the Latin alphabet, so two letters sometimes share one look-alike. The mapping on this page favors the closest shape over uniqueness.
+ Does ㅅㅏㄹㅏㄴㄱ render on phones? ＋ Yes — Hangul ships on every modern phone and computer, and the compatibility jamo block is decades old. Like all styled text, paste a test first if the destination is anything permanent.
+Try another style
+ Japanese
+ Type romaji, get katakana — sakura becomes サクラ — plus vaporwave fullwidth text for bios, usernames and Discord. Honest note: transliteration, not translation.
+ Nicknames
+ Fancy nicknames in one place: styled fonts, ꧁꧂ gamer frames and name ideas — Instagram ~30, Roblox 3–20, Discord ~32. Live preview, favorites, one-tap copy.
+ Aesthetic
+ ＡＥＳＴＨＥＴＩＣ fullwidth letters — the vaporwave fancy-text look — with ✧ ｡ﾟ heart combos. Live preview, one tap to copy for bios and captions.
+ Small caps
+ Quiet small caps, superscript and subscript for clean bios. Updates as you type, one tap to copy. Honest fancy-text coverage: a few capitals stay unchanged.

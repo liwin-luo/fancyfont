@@ -1,0 +1,67 @@
+URL: /es/fancy-numbers
+TITLE: Generador de números especiales — ①𝟙➊ dígitos con estilo
+H1: Generador de números especiales
+---
+Inicio 
+ → Estilos de letra 
+ → Números 
+Generador de números especiales
+①②③ 𝟙𝟚𝟛 ➊➋➌: todos los estilos de dígitos que puedes escribir, en una sola página. Mete un número, una fecha o un número de sala y los estilos se dibujan en vivo.
+ Los estilos de dígitos se mezclan bien con palabras: la clase de 𝟐𝟎𝟐𝟕, ⓿ errores. La página también entrega letras, para que copies etiquetas junto con los números.
+ Tu texto N.º1 2026 9 /120 caracteres 
+Buscar estilos… 🔍 
+Negrita Letras + números 
+𝐍.º𝟏 𝟐𝟎𝟐𝟔
+Contorno Letras + números 
+ℕ.º𝟙 𝟚𝟘𝟚𝟞
+Monoespaciada Letras + números 
+𝙽.º𝟷 𝟸𝟶𝟸𝟼
+Sans negrita Letras + números 
+𝗡.º𝟭 𝟮𝟬𝟮𝟲
+Sans negrita itálica Letras + números 
+𝙉.º𝟭 𝟮𝟬𝟮𝟲
+Encerrada Letras + números 
+Ⓝ.º① ②⓪②⑥
+Burbuja Letras + números 
+🅝.º❶ ❷⓿❷❻
+Circulada oscura Letras + números 
+⚠ A menudo se muestra como emoji a color.
+ 🅝.º❶ ❷⓿❷❻
+Superíndice Algunos caracteres 
+ᴺ.º¹ ²⁰²⁶
+Subíndice Algunos caracteres 
+ₙ.º₁ ₂₀₂₆
+Ancha Letras + números 
+Ｎ.º１　２０２６
+Versalitas Solo letras 
+ɴ.º1 2026
+Cómo usarlo
+ 1 Escribe el número; unidades y letras también valen (como N.º1).
+2 Los dígitos circulares van bien para numerar listas; la negrita, para años.
+3 Copia y pega en posts, títulos o apodos.
+4 Si aparecen cuadros en dispositivos viejos, cambia a negrita o monoespaciada.
+Seis formas para diez dígitos
+ Unicode le da al 0–9 varias familias estilizadas: negrita, contorno y monoespaciada matemáticas en el bloque de mates; dígitos circulares en el bloque clásico de símbolos, junto a ①; burbujas rellenas en el bloque enclosed. La cobertura de fuentes varía por familia: los sistemas viejos pierden los más raros.
+ Un orden aproximado de confiabilidad: negrita simple > monoespaciada > contorno > circular > burbuja. Cuando envíes a dispositivos desconocidos, prefiere la punta de esa lista.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Guías relacionadas
+ ¿Qué son las fuentes Unicode?
+ Las fuentes fancy no son archivos de fuente: son caracteres Unicode con estilo. El principio, dónde funcionan, dónde fallan y qué las hace diferentes.
+ Límites de longitud
+ Límites de nick y bio en Instagram, TikTok, Discord, WhatsApp, Roblox y Free Fire: cómo cuentan los caracteres y qué hacer en el límite.
+Preguntas frecuentes
+ ¿Puedo mandar números de teléfono en dígitos con estilo? ＋ Por favor no. Los códigos de verificación, los números de orden y los teléfonos deben poder leerse como dígitos normales: los dígitos estilizados rompen el reconocimiento.
+ ¿Cuál es la diferencia entre ① y ➊? ＋ ① es un círculo fino del bloque clásico de símbolos; ➊ es una burbuja rellena del bloque enclosed. Orígenes, aspectos y coberturas de fuente distintos. Cámbialos cuando uno se dibuje mal.
+ ¿Un ID de usuario en dígitos con estilo es buscable? ＋ No. La gente no puede escribir dígitos estilizados para encontrarte. Muestra tus datos de contacto en dígitos normales junto a cualquier versión decorada.
+ ¿Por qué los dígitos circulares se ven como cuadros en teléfonos viejos? ＋ Las fuentes antiguas cubren bien la negrita simple y la monoespaciada, pero pierden las familias más raras, como burbujas y contornos rellenos. Cuando envíes a dispositivos desconocidos, empieza por arriba de la lista de confiabilidad: primero negrita, la burbuja al final.
+ ¿Cómo manejan los lectores de pantalla los dígitos estilizados? ＋ Pueden anunciar ① como «dígito uno en círculo» o saltarse el estilo por completo. Nunca los uses para algo que deba leerse en voz alta o marcarse: un año en un post va bien, una dirección no.
+ ¿Este generador es gratis? ＋ Sí: gratis, sin cuenta y sin nada que instalar. Los dígitos estilizados son caracteres Unicode ordinarios que copias como cualquier otro texto.
+Prueba otro estilo
+ Negrita
+ 𝐁𝐨𝐥𝐝 — texto grueso que sobrevive en cualquier app. 180+ estilos, vista en vivo, copia en un toque. Gratis.
+ Burbuja
+ Letras burbuja bonitas: ⓐ circuladas, cuadradas, paréntesis y rellenas. Se ven en vivo al escribir y se copian con un toque, para nombres y numeración.
+ Versalitas
+ Texto pequeño bonito: versalitas, superíndice y subíndice se dibujan en vivo al escribir y se copian con un toque, discretos para bios y firmas.
+ Cool
+ Letras cool para copiar y pegar: negrita gruesa con un rayo ⚡, alas de estrellas ★彡 o corchetes 『』. Gratis en tu navegador: escribe, compara y copia.

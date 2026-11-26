@@ -1,0 +1,64 @@
+URL: /signature-font-generator
+TITLE: Signature Font Generator — Script Styles for Your Name
+H1: Signature Font Generator
+---
+Home 
+ → Font styles 
+ → Signature 
+Signature Font Generator
+𝒜 𝓐 𝐴 𝘈 
+Type your name and watch it become a flowing script signature — 𝒮𝒾𝓃𝒸𝑒𝓇𝑒𝓁𝓎, 𝒜𝓁𝑒𝓍 or 𝕊𝕡𝕒𝕣𝕜 — live on the cards as you type. Tap the one that feels like you and it is on your clipboard.
+ A text signature is plain Unicode, not an image and not a font file: it pastes into email sign-offs, Discord profiles, stream titles and bios anywhere. It will never replace an ink signature on paper — this page is for the fun, everyday kind.
+ Your text Your Name 9 /120 characters 
+Search styles… 🔍 
+Cursive Letters only 
+𝒴ℴ𝓊𝓇 𝒩𝒶𝓂ℯ
+Bold cursive Letters only 
+𝓨𝓸𝓾𝓻 𝓝𝓪𝓶𝓮
+Italic Letters only 
+𝑌𝑜𝑢𝑟 𝑁𝑎𝑚𝑒
+Sans italic Letters only 
+𝘠𝘰𝘶𝘳 𝘕𝘢𝘮𝘦
+Bold italic Letters only 
+𝒀𝒐𝒖𝒓 𝑵𝒂𝒎𝒆
+Small caps Letters only 
+ʏᴏᴜʀ ɴᴀᴍᴇ
+Spaced Any character 
+Y o u r N a m e
+Underline Any character 
+Y̲o̲u̲r̲ ̲N̲a̲m̲e̲
+Circled Letters + digits 
+Ⓨⓞⓤⓡ Ⓝⓐⓜⓔ
+Fullwidth Letters + digits 
+Ｙｏｕｒ　Ｎａｍｅ
+How to use
+ 1 Type the name or initials you sign with in the box.
+2 Compare the flowing script with the bolder script and the italic rows.
+3 Tap the card you like — it copies instantly.
+4 Paste it into your email sign-off, profile bio or chat and check it drew cleanly.
+What a text signature can and cannot be
+ The script looks are Unicode math-alphanumeric letters — the same technology as every cursive style on this site. Because they are plain characters, your signature travels with the text: it survives copy and paste into any app that renders Unicode, with nothing to install and nothing uploaded.
+ What it cannot do is be legally yours: an e-mail sign-off in 𝓈𝒸𝓇𝒾𝓅𝓉 has no more legal weight than typed text. Real signatures — contracts, banks, deliveries — need ink or a proper e-signature service. For everything social and personal, a text signature is the quick middle ground.
+ No image export here, by design: this page produces characters, not pictures, so there is no PNG to download. If you want a copy you can keep, screenshot the card — or paste the signature into a document and use the browser&#x27;s print → Save as PDF, which preserves the styling because it is text.
+Save your signature as an image or PDF
+ Searches for a signature font download usually want an image to drop into an email or a document. This page outputs text, not files — the honest path: convert your name above, screenshot the card you like, and crop it in any image editor.
+ For documents and PDFs, paste the styled name straight into the file instead: it is text, so it prints cleanly and stays sharp at any size. Note the boundary — this is a stylized name for email sign-offs and profiles, not an ink or legally binding signature.
+Cursive Font Generator → 
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ Pick your style
+ Game IDs, social nicknames, work signatures, matching names — different places call for different styles. Six scenarios with ready-made formulas.
+FAQ
+ Can I use this as my legal or email signature? ＋ Legally, no — a styled-text signature carries no more weight than plain typed text, and contracts need ink or a real e-signature tool. For email sign-offs, Discord, bios and stream titles, it works everywhere plain text does.
+ Why does my signature look different on my friend&#x27;s phone? ＋ Every device draws Unicode with its own fonts, so the same script can look slightly bolder, thinner or rounder elsewhere. The characters stay identical — only the rendering changes.
+ Which style looks most like real handwriting? ＋ The flowing script and bold script rows are the closest — keep the name short (first name, or initials) and it reads as a signature rather than a word. Long phrases always look like decorated text, not a signature.
+ Will the signature work in my email client? ＋ Most modern clients render it fine in HTML mode. Plain-text mode and some corporate filters strip it back to normal letters — paste a test mail to yourself before relying on it.
+ Can I download my signature as a PNG or image? ＋ No — the generator outputs styled characters, not images, so there is nothing to download. For a picture, screenshot the card you like; for anything printable, paste the signature into a document and print it to PDF — the style survives because it is text.
+ How do I save or print my signature for later? ＋ Copy your favorite into a note or document and it keeps the look wherever Unicode renders. To file a reusable copy, screenshot it; to put it on paper, paste into any document and use print → Save as PDF — no image file needed.
+Try another style
+ Cursive
+ ℋℯ𝓁𝓁ℴ — turn plain letters into flowing cursive like this. 180+ styles, live preview, one-tap copy for IG, TikTok and game names. Free.
+ Elegant
+ Elegant fancy-text generator for copy-and-paste names: script with a fleur-de-lis ⚜ or floral heart ❦. For bios, captions and formal display names — free.
+ Italic
+ Italic fancy-text generator for slanted copy-and-paste letters: serif italic and clean sans italic. Paste into bios, captions and chats — instant preview.

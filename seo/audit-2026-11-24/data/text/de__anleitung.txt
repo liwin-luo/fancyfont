@@ -1,0 +1,16 @@
+URL: /de/anleitung
+TITLE: Guides — Grundprinzipien, Limits & Kompatibilität
+H1: Guides
+---
+Start 
+ → Guides 
+ Guides
+ Grundprinzipien, Kästchen-Fehlerbehebung, Plattform-Regeln und Stil-Kombis — das Ergebnis ist einfacher Unicode-Text, belegbar.
+ Guide 1 Was sind Zierfonts?
+ Zierfonts sind keine Font-Dateien, sondern gestylte Unicode-Zeichen. Das Prinzip dahinter, wo es funktioniert, wo es scheitert und was es unterscheidet.
+Guide 2 Warum Kästchen erscheinen
+ Kästchen bedeuten: Dem Gerät fehlt das Zeichenbild — kein kaputter Text. Mechanismus, risikoreiche Stile, die sicheren und der Rettungsweg.
+Guide 3 Zeichenlimits
+ Spitznamen- und Bio-Limits für Instagram, TikTok, Discord, WhatsApp, Roblox und Shooter — wie Zierzeichen zählen und was du am Limit tun kannst.
+Guide 4 Account-Sicherheit
+ Gestylte Namen sind normaler Text — sie lösen keine Sperren aus. Wo Plattformen tatsächlich Grenzen ziehen: Whitelists, Suchprobleme und Identitätsmissbrauch.

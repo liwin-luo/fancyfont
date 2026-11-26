@@ -47,6 +47,11 @@ export function Footer({ locale }: { locale: Locale }) {
                       Blank Space
                     </Link>
                   </li>
+                  <li>
+                    <Link href="/fancy-text-editor/" className="text-sm text-paper/70 hover:text-pop-yellow">
+                      Text Editor
+                    </Link>
+                  </li>
                 </>
               )}
             </ul>

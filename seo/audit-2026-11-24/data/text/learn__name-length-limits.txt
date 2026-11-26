@@ -1,0 +1,46 @@
+URL: /learn/name-length-limits
+TITLE: Name Length Limits by Platform — IG, TikTok, Discord & More
+H1: Name Character Limits, Platform by Platform
+---
+Home 
+ → Guides 
+ → Name length limits 
+Name Character Limits, Platform by Platform
+📏 
+Published 2026.11.07 · Updated 2026.11.07
+On this page
+ The quick reference 
+ Two counting traps 
+ When you&#x27;re over the limit 
+ Fancy characters don&#x27;t add visible length (one letter swaps for one character), but decoration frames do — 1–2 symbols per side. Tight platforms need decoration plans that fit the cap.
+ The table below collects common values. Rules shift over time, numbers are “about”, and the input box&#x27;s live counter is always the final judge.
+ The quick reference
+ Platform Name limit (about) Decoration advice 
+ Instagram Name 30 / Bio 150 Name for the style, Bio for a plain-text lookup line 
+ TikTok About 24 (Bio ~80) Single-symbol frames ✧ ⋆ keep room for text 
+ Discord About 32 (display name) Room for double frames ꧁༺༻꧂ 
+ WhatsApp About 25 (About ~139) Thin frames ━ ✧ fit the tight field 
+ Roblox 3–20 display name Validation is strict — plain glyphs pass most often 
+ Shooters (PUBG & co.) About 5–16 Two-letter IDs + ꧁꧂ fit perfectly; count first 
+ Steam About 32 Generous; long frames fit 
+ Telegram About 64 The most generous — anything fits 
+Two counting traps
+ ■ Combining marks count: strike/zalgo add 1–4 invisible symbols per visible character — counters double and strict fields overflow. 
+ ■ Fullwidth counting varies: most platforms count one per letter, some count display width as two — watch the counter after pasting. 
+When you&#x27;re over the limit
+ Shorten the text, not the decoration — the frame is the style&#x27;s core. ꧁starlight꧂ that doesn&#x27;t fit becomes ꧁star꧂, which beats dropping to plain text.
+ Keeping one name across platforms? Design for the strictest game you play and the rest follow. 
+FAQ
+ Where are the official numbers? ＋ Each platform&#x27;s help center documents them. This table is community-maintained “about” values — the input box counter never lies.
+ Why does my count differ from a friend&#x27;s? ＋ Combining-mark counting differs: some platforms count each mark, some merge to grapheme clusters. Trust the counter where you paste.
+ Do fancy characters count as more than one character? ＋ In most profile fields no — each styled letter occupies one code point. The exceptions are mark-adding styles (strikethrough, zalgo), and X posts use weighted counting, so some styled letters count as two there.
+ Why do different sites list different limits? ＋ Platforms set their own numbers and sometimes change them; several are undocumented and only community-measured. Pages here say "about" for exactly that reason, and the app&#x27;s own field is always the final judge.
+ How do I test a limit myself? ＋ Type a long styled string in the app&#x27;s field until the counter stops you, or paste and watch for truncation on save. Do it once per platform — it takes a minute and beats guessing.
+Try it yourself
+ Nickname decorator
+ Pick frames to fit the budget.
+ Fancy numbers
+ Short numbered decorations.
+ blank-space
+ Open it and try it as you read.
+← Guides

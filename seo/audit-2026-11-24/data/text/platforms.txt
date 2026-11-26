@@ -1,0 +1,91 @@
+URL: /platforms
+TITLE: Fancy Fonts for Every Platform
+H1: Fonts by platform
+---
+Home 
+ → By platform 
+ Fonts by platform
+ Each platform page is built for its app: name limits, what renders safely, and ready-made combos. Pick where you&#x27;re posting.
+ Character limits at a glance
+ Approximate field limits, collected from each platform page. Numbers are published values, not tested here — the platform page has the details and the rules.
+ Platform Field Approximate limit 
+ Instagram Display name 30 characters, fancy symbols count in 
+ Instagram Bio 150 characters, supports line breaks & fancy characters 
+ X (Twitter) Display name About 50 characters — the field that takes styles best 
+ X (Twitter) Bio About 160 characters, styled text and line breaks work 
+ TikTok Nickname About 24 characters — trust the edit screen&#x27;s counter 
+ TikTok Bio About 80 characters, fancy symbols count in 
+ Facebook Profile name About 50 characters — fancy characters may count as more than one 
+ Facebook Intro About 101 characters on the short intro line 
+ YouTube Channel name About 100 characters — the field that runs out first 
+ YouTube @handle About 30 characters, plain lowercase letters/digits/underscores/periods 
+ WhatsApp Profile name About 25 characters 
+ WhatsApp About About 139 characters 
+ Discord Display name About 32 characters 
+ Discord Server nickname About 32 characters, set per server 
+ Games Typical nickname About 6–16 characters per game — trust the in-game counter 
+ Games Rename cost Cards or currency in most games; preview before spending 
+ Minecraft Username Java: 3–16 characters, plain a–z 0–9 _ only — set at Microsoft account level 
+ Minecraft In-game chat & nametags Vanilla font renders plain and accented letters — styled A–Z draw as boxes 
+ Pokémon Pokémon GO nickname Goes through a strict name filter — plain letters and digits are the safe zone, styled letters risk rejection 
+ Pokémon Console game names Typed on the console&#x27;s on-screen keyboard — styled characters cannot be entered at all 
+ Roblox Display name 3–20 characters; changes may be rate-limited 
+ Roblox @username 3–20 characters, letters/digits/underscore only 
+ PUBG Nickname About 5–16 characters depending on version 
+ PUBG Rename cost Rename card or in-game currency — preview before spending 
+ Fortnite Display name About 16 characters — the in-game field is the final judge 
+ Fortnite Name changes Changed from your Epic account settings; rate-limited by Epic 
+ Call of Duty Player name About 16 characters in many titles — the cap varies by game 
+ Call of Duty Clan tag About 2–4 characters, plain text — a styled name won&#x27;t fit 
+ Adopt Me! Display name About 20 characters (Roblox announced 3–20) — every heart counts 
+ Adopt Me! @username 3–20 characters, letters/digits/one underscore — plain only 
+ Berry Avenue Display name About 20 characters (Roblox announced 3–20) — bows and hearts count 
+ Berry Avenue @username Plain letters/digits/one underscore — fonts don&#x27;t go here 
+ Free Fire Nickname About 6–12 characters — every decoration counts toward it 
+ Free Fire Rename cost Usually diamonds — preview here before spending 
+How costly is a mistake?
+ Before you commit a fancy name, know what changing it later costs. This comparison is the short version — each platform page has the exact steps.
+ Platform Changing your name Takeaway 
+ Discord Free, any time The best place to experiment — try risky styles here first. 
+ Instagram Free, limited rate Safe to style, but space changes out before switching back repeatedly. 
+ Roblox Free, moderate rate Fine for display names; the username itself is the expensive part. 
+ Fortnite Bound to Epic account One careful choice — Epic-level changes are the slowest to undo. 
+ Call of Duty / Warzone Costs COD Points Treat renames as purchases: test the exact string in Discord first. 
+Social platforms
+ In Instagram fonts
+ Ⓘⓝⓢⓣⓐ — fancy fonts for your Instagram bio and captions. 180+ Unicode styles, live preview, one-tap copy. Free, no sign-up.
+ X X (Twitter)
+ Fonts for Twitter and X: style your display name (50 characters) and bio (160) with real Unicode, preview live, copy in one tap. The @handle stays plain.
+ Ti TikTok fonts
+ 𝗧𝗶𝗸𝗧𝗼𝗸 fonts that stand out in captions and bios. 180+ Unicode styles, live preview, one-tap copy. Free, works in the app.
+ Fa Facebook
+ Facebook fonts for your profile name and intro — real Unicode characters with live preview and one-tap copy. Name fits ~50 characters; the username stays plain.
+ Yo YouTube
+ YouTube fonts for your channel name and description — style it here, preview live, copy, then paste into YouTube Studio and check. The @handle stays plain.
+ Wh WhatsApp fonts
+ Unicode fonts for the WhatsApp profile name (about 25 characters) and About line (about 139). Styles survive messages end to end — copy in one tap.
+ Di Discord fonts
+ 𝗗𝗶𝘀𝗰𝗼𝗿𝗱 fonts for server nicknames and messages like this. Markdown tips included, 180+ styles, live preview, one-tap copy. Free.
+Games
+ Ga Game names
+ 𝓖𝓪𝓶𝓮𝓻 — build game names like this, decorations included. 180+ styles, live preview, one-tap copy for any game ID. Free.
+ Mi Minecraft
+ Minecraft renders a fixed font, so most fancy letters turn to boxes in-game. Style your server Discord, clan tag and video titles instead — copy in one tap.
+ Po Pokémon
+ The Pokémon logo is custom lettering, not a font — style your Discord server, stream titles and fan-community names instead. Copy in one tap, honest limits.
+ Ro Roblox names
+ Roblox display name styles (about 20 characters, filter-validated) and the @username rule: 3–20 plain characters. Star two candidates, then commit.
+ PU PUBG names
+ Stylish PUBG IDs with ꧁꧂ frames — nicknames run about 5–16 characters and renames cost a card. Star two candidates, paste-test, then commit.
+ Fo Fortnite
+ 𝐕𝐢𝐜𝐭𝐨𝐫𝐲 — Fortnite names like this, built for the ~16-character limit. 180+ styles, live preview, one-tap copy. Free.
+ Ca COD
+ Stylish COD names for Call of Duty — the player name fits about 16 characters and the clan tag stays short and plain. Preview, copy, test in game.
+ Ad Adopt Me
+ Adopt Me fonts that fit your Roblox display name — preppy hearts and cute bows near the ~20 character limit. Preview, copy, then save on Roblox.
+ Be Berry Avenue
+ Free Berry Avenue fonts for your Roblox display name — bows, script and small caps near the ~20 limit. Preview, copy, paste. Not for the @username.
+ Fr Free Fire
+ Stylish Free Fire nicknames — ꧁꧂ frames, fonts and symbols sized for the 6–12 field. Live preview, favorites, copy in one tap. Honest box-risk notes.
+More tools
+ Symbols → Blank space →

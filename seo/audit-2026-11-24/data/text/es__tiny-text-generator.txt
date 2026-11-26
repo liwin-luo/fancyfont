@@ -1,0 +1,60 @@
+URL: /es/tiny-text-generator
+TITLE: Generador de letras pequeñas — superíndice y subíndice
+H1: Generador de letras pequeñas
+---
+Inicio 
+ → Estilos de letra 
+ → Pequeñas 
+Generador de letras pequeñas
+Encoge tus palabras a tamaño susurro. El superíndice flota tu texto sobre la línea; el subíndice lo hunde debajo. Ambos se copian como texto plano, directo a bios, notas al pie y comentarios discretos.
+ El texto tiny usa letras modificadoras en superíndice y subíndice de Unicode — los mismos caracteres con los que se arman las notas al pie y las fórmulas químicas. Es el estilo más parcial del sitio: la mayoría de las minúsculas se convierte, pero algunas no tienen forma tiny, y las honestas se quedan en tamaño normal.
+ Tu texto Textito 7 /120 caracteres 
+Buscar estilos… 🔍 
+Superíndice Algunos caracteres 
+ᵀᵉˣᵗⁱᵗᵒ
+Subíndice Algunos caracteres 
+ₜₑₓₜᵢₜₒ
+Versalitas Solo letras 
+ᴛᴇxᴛɪᴛᴏ
+Espaciada Cualquier carácter 
+T e x t i t o
+Monoespaciada Letras + números 
+𝚃𝚎𝚡𝚝𝚒𝚝𝚘
+Encerrada Letras + números 
+Ⓣⓔⓧⓣⓘⓣⓞ
+Entre paréntesis Algunos caracteres 
+🄣⒠⒳⒯⒤⒯⒪
+Burbuja Letras + números 
+🅣🅔🅧🅣🅘🅣🅞
+Ancha Letras + números 
+Ｔｅｘｔｉｔｏ
+Sans itálica Solo letras 
+𝘛𝘦𝘹𝘵𝘪𝘵𝘰
+Cómo usarlo
+ 1 Escribe la palabra o el apunte que quieras hacer tiny — susurro, H2O, nota:.
+2 Elige superíndice para un look levantado o subíndice para uno hundido; los dígitos tiny están cubiertos por completo.
+3 Copia y pega en una bio, un apunte estilo nota al pie o un comentario discreto.
+4 Si los huecos donde la letra queda normal te molestan, las versalitas dan una sensación parecida con cobertura completa.
+Tamaño susurro, huecos honestos
+ Todo lo que no tenga forma tiny se queda en tamaño normal: la mayoría de las mayúsculas, la q en superíndice, y b, c, d, f, g, q, w, y y z en subíndice — por eso los resultados mixtos son lo normal aquí. El generador no finge las letras que faltan con sustitutos que pueden no verse. Los dígitos son la excepción: los superíndices y subíndices están completos, del ⁰ al ⁹ y del ₀ al ₉.
+ Mejor encaje: apuntes estilo nota al pie en bios — ella/ella, créditos mini —, química y mates al revés en cuentas de estudio, y comentarios discretos al lado de texto más llamativo. Va mejor con una o dos palabras, no con frases, y nunca para información que alguien deba poder leer.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Guías relacionadas
+ ¿Qué son las fuentes Unicode?
+ Las fuentes fancy no son archivos de fuente: son caracteres Unicode con estilo. El principio, dónde funcionan, dónde fallan y qué las hace diferentes.
+Preguntas frecuentes
+ ¿Por qué unas letras son grandes y otras pequeñas? ＋ Unicode no tiene forma de superíndice o subíndice para todas las letras. Las que faltan quedan en tamaño normal — es el precio conocido del estilo, no un fallo del generador.
+ ¿Puedo escribir números tiny? ＋ Sí — los dígitos en superíndice y subíndice están completos, del ⁰ al ⁹ y del ₀ al ₉. Por eso el H₂O sale perfecto.
+ ¿Se lee bien el texto tiny? ＋ En tamaño de bio, casi. Va mejor con una o dos palabras, no con frases — y nunca para información que deba ser accesible.
+ ¿Puedo usar texto tiny en mi bio de Instagram? ＋ Sí: las letras en superíndice y subíndice se pegan en bios y nombres visibles de Instagram. Cuentan como caracteres normales en el límite, así que deja la parte tiny en una o dos palabras.
+ ¿Es accesible el texto tiny? ＋ La verdad, no mucho. Los lectores de pantalla pueden saltarse las letras modificadoras o leerlas en desorden, y el tamaño cansa a escala de bio. Úsalo para el sabor, nunca para lo sustancioso.
+ ¿Por qué el texto tiny se ve desparejo en algunos teléfonos? ＋ Cada fuente dibuja las letras modificadoras a un tamaño un poco distinto, y donde falta una letra, la original en tamaño normal crea huecos. Las versalitas son la opción más estable si la mezcla te molesta.
+Prueba otro estilo
+ Versalitas
+ Texto pequeño bonito: versalitas, superíndice y subíndice se dibujan en vivo al escribir y se copian con un toque, discretos para bios y firmas.
+ Números
+ Números bonitos: negrita, contorno, monoespaciada, circulares ① y burbuja ➊. Se ven en vivo al escribir y se copian con un toque, para años y listas.
+ Estética
+ Letras estéticas bonitas: fullwidth ＶＡＰＯＲＷＡＶＥ con adornos ✧ y ｡ﾟ. Se ven en vivo al escribir y se copian con un toque, para bios y descripciones.
+ Burbuja
+ Letras burbuja bonitas: ⓐ circuladas, cuadradas, paréntesis y rellenas. Se ven en vivo al escribir y se copian con un toque, para nombres y numeración.

@@ -1,0 +1,62 @@
+URL: /upside-down-text
+TITLE: Upside Down Text Generator — Flip Letters & Marks
+H1: Upside Down Text Generator
+---
+Home 
+ → Font styles 
+ → Upside down 
+Upside Down Text Generator
+ʇı dᴉlℲ — mirror every letter, then run the string backwards, and the whole line reads upside down. Type, preview, copy.
+ Letters, digits 1–9 and common punctuation all have upside-down forms. Chinese has none and passes through, so mixed text flips halfway — which is its own kind of fun.
+ Your text Flip it 7 /120 characters 
+Search styles… 🔍 
+Upside down Letters + digits 
+ʇᴉ dᴉlℲ
+Spaced Any character 
+F l i p i t
+Strikethrough Any character 
+F̶l̶i̶p̶ ̶i̶t̶
+Slashed Any character 
+F̸l̸i̸p̸ ̸i̸t̸
+Circled Letters + digits 
+Ⓕⓛⓘⓟ ⓘⓣ
+Bubble Letters + digits 
+🅕🅛🅘🅟 🅘🅣
+Small caps Letters only 
+ꜰʟɪᴘ ɪᴛ
+Monospace Letters + digits 
+𝙵𝚕𝚒𝚙 𝚒𝚝
+Bold Letters + digits 
+𝐅𝐥𝐢𝐩 𝐢𝐭
+Fullwidth Letters + digits 
+Ｆｌｉｐ　ｉｔ
+How to use
+ 1 Type the English phrase to flip.
+2 Check the preview — punctuation flips too.
+3 Copy and paste into a signature or comment.
+4 Want the Chinese part to look odd too? Add a frame or spacing from the decorator.
+It&#x27;s not rotation — it&#x27;s substitution
+ Upside-down text isn&#x27;t a graphic effect: the engine swaps each letter for a Unicode lookalike (a→ɐ, e→ǝ) and then reverses the string, so reading order runs right-to-left and the line looks inverted.
+ The map covers both cases, digits and common punctuation; characters without an upside-down form (like W or Chinese) stay put. It&#x27;s still ordinary text — copy, paste and counters all behave.
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ What are Unicode fonts?
+ Fancy fonts aren&#x27;t font files — they&#x27;re styled Unicode characters. The principle behind them, where they work, where they fail, and what makes them differ.
+FAQ
+ Does flipped text display fine on phones? ＋ Yes — the mirror characters are ordinary letters covered by mainstream system fonts. A few shapes look slightly odd by nature.
+ Why didn&#x27;t the Chinese flip? ＋ Unicode has no mirrored Han glyphs, so Chinese passes through. Frame it or space it out for the “something&#x27;s off” effect.
+ How do I read it back? ＋ Paste it back into the box and flip again — the transform is its own inverse.
+ Will screen readers understand flipped text? ＋ No — they read the mirrored letters as written, which sounds like gibberish, and the reversal scrambles the order further. Flip only short, decorative lines.
+ Why did some letters stay upright? ＋ A few characters have no upside-down lookalike — W is the famous one — so they&#x27;re left as typed. It&#x27;s a gap in Unicode&#x27;s mirror table, not a bug in the generator.
+ Can I use upside-down text in a username? ＋ Display names usually take it; strict @handles and login fields typically reject the mirrored characters. Test in the real field first — and remember nobody can type it to search for you.
+Try another style
+ Zalgo
+ Stack cursed fancy-text marks in three intensities on any character. Copy in one tap, or strip corruption with the built-in cleaner. Screen readers skip it.
+ Bubble
+ Wrap every letter in fancy bubbles: filled bubbles, thin circles, parentheses and squared badges. Live preview, one tap to copy for names and numbering.
+ Strikethrough
+ Strike, slash or underline any fancy text — Chinese and emoji included. Copy in one tap; screen readers still read the base text, counters may double.
+ Crazy
+ Crazy font generator for bios, game names and chats: zalgo, upside-down, slashed and spaced fancy styles in one place. Copy in a tap — free, no sign-up.
+ Stranger Things
+ Flip text Upside Down and copy eerie Stranger Things-style looks — plus the real logo story: ITC Benguiat, its stretched S and R, why Unicode can&#x27;t copy it.

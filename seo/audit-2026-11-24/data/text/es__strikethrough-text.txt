@@ -1,0 +1,58 @@
+URL: /es/strikethrough-text
+TITLE: Generador de texto tachado — subrayado y barras
+H1: Generador de texto tachado
+---
+Inicio 
+ → Estilos de letra 
+ → Tachado 
+Generador de texto tachado
+Las apps de chat no dejan tachar una palabra; aquí la línea va integrada en los propios caracteres, así que sobrevive a cualquier pegado y funciona con cualquier alfabeto.
+ Tachado para chistes y correcciones, subrayado para énfasis; seis variantes desde la línea simple hasta el doble subrayado.
+ Tu texto Tachado 7 /120 caracteres 
+Buscar estilos… 🔍 
+Tachado Cualquier carácter 
+T̶a̶c̶h̶a̶d̶o̶
+Con barra Cualquier carácter 
+T̸a̸c̸h̸a̸d̸o̸
+Negrita tachada Letras + números 
+𝐓̶𝐚̶𝐜̶𝐡̶𝐚̶𝐝̶𝐨̶
+Subrayado Cualquier carácter 
+T̲a̲c̲h̲a̲d̲o̲
+Doble subrayado Cualquier carácter 
+T̳a̳c̳h̳a̳d̳o̳
+Negrita subrayada Letras + números 
+𝐓̲𝐚̲𝐜̲𝐡̲𝐚̲𝐝̲𝐨̲
+Itálica subrayada Solo letras 
+𝑇̲𝑎̲𝑐̲𝑕̲𝑎̲𝑑̲𝑜̲
+Negrita Letras + números 
+𝐓𝐚𝐜𝐡𝐚𝐝𝐨
+Monoespaciada Letras + números 
+𝚃𝚊𝚌𝚑𝚊𝚍𝚘
+Glitch suave Cualquier carácter 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ T̀a̽c̥̾h̩̋äd̙̃o
+Cómo usarlo
+ 1 Escribe la palabra o la frase que quieras rayar.
+2 El tachado se lee como «eliminado»; el subrayado se lee como énfasis.
+3 Copia y pega en un chat, una bio o un comentario.
+4 La alineación de la línea depende de la fuente de quien lee: pequeños desniveles son normales.
+Cómo los signos combinantes dibujan líneas
+ Las líneas no son gráficos: son signos combinantes de Unicode (U+0336 y compañeros) apilados sobre cada carácter. Al renderizar, la línea se dibuja a través del glifo anterior, y por eso el truco también funciona con el chino y los emojis.
+ El costo: el texto copiado cuenta casi el doble, porque cada carácter visible carga una marca invisible. Vigila el contador en los campos con validación estricta.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Preguntas frecuentes
+ ¿El tachado funciona en chino? ＋ Sí: cada carácter han recibe su línea también. Algunas fuentes la dibujan más fina sobre glifos CJK; el efecto varía según la plataforma.
+ ¿Por qué se duplicó mi conteo de caracteres? ＋ Cada carácter visible carga una marca combinante invisible que los contadores sí incluyen. El texto tachado mide casi el doble de lo que parece.
+ ¿Puedo usar texto subrayado como nombre de juego? ＋ Depende del juego. La mayoría acepta signos combinantes; las validaciones antitrampas estrictas pueden rechazarlos. Prueba en el diálogo de cambio de nombre antes de gastar una tarjeta.
+ ¿Los lectores de pantalla siguen leyendo el texto tachado? ＋ Sí: las marcas combinantes no cambian los caracteres base, así que las palabras llegan completas. Eso sí, la broma del «tachado» se pierde para quien escucha; no confíes en la línea para transmitir significado.
+ ¿Cómo quito un tachado más adelante? ＋ Borra el texto y escríbelo de nuevo: las marcas son parte de los caracteres y nada puede desactivarlas. Una herramienta que elimine signos combinantes (como el limpiador de zalgo) también lo deshace.
+ ¿Puedo tachar emojis también? ＋ Sí: las marcas combinantes se apilan sobre cualquier carácter, emojis incluidos. El dibujo varía: algunas apps trazan la línea limpia, otras la desplazan o la omiten sobre el glifo del emoji.
+Herramientas relacionadas
+ Negrita
+ 𝐁𝐨𝐥𝐝 — texto grueso que sobrevive en cualquier app. 180+ estilos, vista en vivo, copia en un toque. Gratis.
+ Zalgo
+ Texto zalgo llamativo en 3 intensidades y limpiador incluido. Se ve en vivo al escribir y se copia con un toque; lectores de pantalla y contadores sufren.
+ Números
+ Números bonitos: negrita, contorno, monoespaciada, circulares ① y burbuja ➊. Se ven en vivo al escribir y se copian con un toque, para años y listas.
+ Itálica
+ Texto itálico para copiar y pegar en cualquier parte: itálica serif clásica y sans limpia, con vista previa al instante para bios, captions y chats.

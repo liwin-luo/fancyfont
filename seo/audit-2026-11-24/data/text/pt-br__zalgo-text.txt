@@ -1,0 +1,65 @@
+URL: /pt-br/zalgo-text
+TITLE: Gerador de Texto Zalgo — glitch amaldiçoado e limpador
+H1: Gerador de Texto Zalgo
+---
+Início 
+ → Estilos de letra 
+ → Zalgo 
+Gerador de Texto Zalgo
+Zalgo empilha marcas de combinação sobre os caracteres até o texto sangrar. Três intensidades, do levemente estranho ao totalmente amaldiçoado — digite, veja a prévia, copie.
+ O limpador no fim da página fecha o ciclo: cole qualquer texto corrompido e remova todas as marcas até voltar ao original limpo.
+ Seu texto Amaldiçoado 11 /120 caracteres 
+Buscar estilos… 🔍 
+Com emoji 
+ Glitch leve Qualquer caractere 
+⚠ Símbolos densos podem confundir alguns apps e leitores de tela.
+ Amã̠ld̬iç̠o̪adŏ
+Glitch médio Qualquer caractere 
+⚠ Símbolos densos podem confundir alguns apps e leitores de tela.
+ Ä̭̼m͇̓á̩̇l̫̘̋d̪̩̂i̼͌ç̥̼̽ŏ̫ä̬̼́̾d̻̾̽ő̺
+Glitch forte Qualquer caractere 
+⚠ Símbolos em excesso podem quebrar o layout ou a cópia em alguns apps.
+ À̬͍̹͈̈́m̮̪̄͌̽a̺̮̰̓͋l̺̖̈́͋̾ḋ͇̺͇́i̥̥͈̻͊̌ç̢̇̆̌̌ͅo̡̠̠͊̈́̆a̗̱̋̇̌d̮̫̮̖͂̽͂̊o̱̙̭͌̓̌̈
+De cabeça pra baixo Letras + números 
+opɐoçᴉplɐɯ∀
+Com barra Qualquer caractere 
+A̸m̸a̸l̸d̸i̸ç̸o̸a̸d̸o̸
+Riscado Qualquer caractere 
+A̶m̶a̶l̶d̶i̶ç̶o̶a̶d̶o̶
+Negrito riscado Letras + números 
+𝐀̶𝐦̶𝐚̶𝐥̶𝐝̶𝐢̶ç̶𝐨̶𝐚̶𝐝̶𝐨̶
+Gótica Só letras 
+𝔄𝔪𝔞𝔩𝔡𝔦ç𝔬𝔞𝔡𝔬
+Negrito Letras + números 
+𝐀𝐦𝐚𝐥𝐝𝐢ç𝐨𝐚𝐝𝐨
+Espaçada Qualquer caractere 
+A m a l d i ç o a d o
+Limpador zalgo
+ Cole o texto danificado aqui e remova os símbolos sobrepostos num toque. Tudo roda no seu navegador.
+ Cole o texto danificado Aguardando texto
+Como usar
+ 1 Digite uma frase — zalgo funciona em qualquer caractere, emoji incluído.
+2 Escolha a intensidade: leve combina com assinaturas; pesada é para trechos curtos de horror.
+3 Toque em copiar e cole em um nome, bio ou post assustador.
+4 Se arrependeu? Jogue o texto no limpador abaixo e recupere.
+Marcas de combinação levadas ao extremo
+ Letras e emoji são caracteres comuns — e o Unicode traz centenas de marcas de combinação sem largura própria, desenhadas empilhadas sobre o glifo anterior. O zalgo enfia de 2 a 8 delas depois de cada caractere.
+ Quanto mais densa a pilha, mais os motores de layout sofrem: linhas cortadas, contadores explodindo e leitores de tela recitando cada marca. Zalgo pesado pertence apenas a trechos curtos — nunca em nada importante.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ Por que aparecem quadradinhos
+ Quadradinhos (□) significam que o receptor não tem o glifo: a cópia não veio quebrada. O mecanismo, estilos de risco e como resolver.
+Perguntas frequentes
+ Texto zalgo pode danificar minha conta? ＋ Não — é texto comum, sem código nenhum embutido. Os riscos são de exibição: layout quebrado, salvamento recusado em alguns jogos. Teste com intensidade leve primeiro; o limpador sempre restaura.
+ Por que aparece como marquinhas ou quadradinhos em outro lugar? ＋ As fontes do aparelho não têm esses glifos de combinação. Uma intensidade menor costuma sobreviver; por isso a pesada é só para trechos curtos.
+ Como limpo um zalgo que alguém me mandou? ＋ Cole tudo no limpador desta página — ele remove cada marca de combinação e seletor de variação, deixando só os caracteres base, tudo localmente no seu navegador.
+ O texto zalgo fica quanto mais comprido? ＋ Muito — cada caractere carrega de 2 a 8 marcas invisíveis, então uma maldição pesada pode triplicar o comprimento e estourar contadores rígidos. Zalgo leve cabe em um nome de 30 caracteres; o pesado raramente cabe.
+ Zalgo é legível para leitores de tela? ＋ Basicamente não — eles recitam cada marca de combinação e transformam um nome em minutos de ruído. É o estilo menos acessível do site; reserve para trechos curtos feitos para os olhos, não para os ouvidos.
+ Onde dá para postar texto zalgo de verdade? ＋ Bios, nomes de exibição e comentários — espaços curtos e decorativos. Campos rígidos (logins, @usuários, formulários) recusam as marcas ou cortam a pilha, e jogos com filtro de nome costumam rejeitar de cara.
+Teste outro estilo
+ Gótica
+ 𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur como esta, ao vivo do seu texto. 180+ estilos, copie num toque. Grátis.
+ Riscado
+ Risque, sublinhe ou corte qualquer texto bonito, até emoji; renderiza ao digitar e copia com um toque. Atenção: a contagem de caracteres quase dobra.
+ Maluca
+ Gerador de letras malucas para bios, nomes de jogo e chats: zalgo, texto de cabeça para baixo e letras espaçadas num lugar só. Copie em um toque — grátis.

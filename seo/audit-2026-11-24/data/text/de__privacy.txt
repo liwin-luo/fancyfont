@@ -1,0 +1,18 @@
+URL: /de/privacy
+TITLE: Datenschutz — FancyFont
+H1: Datenschutzerklärung
+---
+Start 
+ → Datenschutz 
+ Datenschutzerklärung
+ Zuletzt aktualisiert: 2026-11-18. Die Kurzfassung: Dein Text bleibt auf deinem Gerät.
+ Was wir verarbeiten
+ Der Text, den du umwandelst, wird ausschließlich im Speicher deines Browsers verarbeitet. Er wird nie an einen Server gesendet, dort protokolliert oder gespeichert — die Seiten haben kein Backend, das ihn empfangen könnte.
+ Favoriten und letzte Kopien werden im localStorage deines Browsers gespeichert, existieren nur auf deinem Gerät und verschwinden, wenn du die Browserdaten löschst. Wir können weder darauf zugreifen noch sie wiederherstellen.
+Was wir nicht tun
+ Keine Tracking-Cookies, keine Analyse-Tools von Drittanbietern oder Werbe-Skripte, kein Kontosystem, kein Fingerprinting.
+ Unser Hosting-Anbieter kann im Rahmen der Auslieferung standardmäßige anonyme Zugriffsprotokolle aufzeichnen (IP, Zeitstempel); diese Leitung ist von der Textumwandlung getrennt, die die Seite nie verlässt.
+Verweise auf Drittanbieter
+ Die Ratgeber nennen Plattformen namentlich, ausschließlich als Kompatibilitätskontext; es werden keine Ressourcen von Drittanbietern eingebettet. Falls sich das jemals ändert, steht es in diesem Abschnitt.
+Änderungen
+ Wesentliche Änderungen aktualisieren diese Seite und ihr Datum. Bedeutende Änderungen werden mindestens 14 Tage lang auf der Startseite angekündigt.

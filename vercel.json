@@ -1,0 +1,1772 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/zhinan",
+      "destination": "/zh/zhinan/",
+      "permanent": true
+    },
+    {
+      "source": "/zhinan/",
+      "destination": "/zh/zhinan/",
+      "permanent": true
+    },
+    {
+      "source": "/zhinan/:path*",
+      "destination": "/zh/zhinan/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/zhinan/:path*/",
+      "destination": "/zh/zhinan/:path*/",
+      "permanent": true
+    },
+    {
+      "source": "/decorated-nicknames",
+      "destination": "/zh/decorated-nicknames/",
+      "permanent": true
+    },
+    {
+      "source": "/decorated-nicknames/",
+      "destination": "/zh/decorated-nicknames/",
+      "permanent": true
+    },
+    {
+      "source": "/douyin-fonts",
+      "destination": "/zh/douyin-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/douyin-fonts/",
+      "destination": "/zh/douyin-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/xiaohongshu-fonts",
+      "destination": "/zh/xiaohongshu-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/xiaohongshu-fonts/",
+      "destination": "/zh/xiaohongshu-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/weibo-fonts",
+      "destination": "/zh/weibo-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/weibo-fonts/",
+      "destination": "/zh/weibo-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/wechat-fonts",
+      "destination": "/zh/wechat-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/wechat-fonts/",
+      "destination": "/zh/wechat-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/qq-fonts",
+      "destination": "/zh/qq-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/qq-fonts/",
+      "destination": "/zh/qq-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/bilibili-fonts",
+      "destination": "/zh/bilibili-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/bilibili-fonts/",
+      "destination": "/zh/bilibili-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn",
+      "destination": "/zh/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/",
+      "destination": "/zh/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/about",
+      "destination": "/zh/about/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/about/",
+      "destination": "/zh/about/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/contact",
+      "destination": "/zh/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/contact/",
+      "destination": "/zh/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/privacy",
+      "destination": "/zh/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/privacy/",
+      "destination": "/zh/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/terms",
+      "destination": "/zh/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/terms/",
+      "destination": "/zh/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/id",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/id/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/id/about",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/id/about/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/id/contact",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/id/contact/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/id/privacy",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/id/privacy/",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/id/terms",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/id/terms/",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/adopt-me-fonts",
+      "destination": "/adopt-me-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/adopt-me-fonts/",
+      "destination": "/adopt-me-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/adopt-me-fonts",
+      "destination": "/adopt-me-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/adopt-me-fonts/",
+      "destination": "/adopt-me-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/berry-avenue-fonts",
+      "destination": "/berry-avenue-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/berry-avenue-fonts/",
+      "destination": "/berry-avenue-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/berry-avenue-fonts",
+      "destination": "/berry-avenue-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/berry-avenue-fonts/",
+      "destination": "/berry-avenue-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/cod-name-generator",
+      "destination": "/cod-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/cod-name-generator/",
+      "destination": "/cod-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cod-name-generator",
+      "destination": "/cod-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cod-name-generator/",
+      "destination": "/cod-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/fortnite-name-generator",
+      "destination": "/fortnite-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/fortnite-name-generator/",
+      "destination": "/fortnite-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/fortnite-name-generator",
+      "destination": "/fortnite-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/fortnite-name-generator/",
+      "destination": "/fortnite-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/facebook-fonts",
+      "destination": "/facebook-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/facebook-fonts/",
+      "destination": "/facebook-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/facebook-fonts",
+      "destination": "/facebook-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/facebook-fonts/",
+      "destination": "/facebook-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/youtube-fonts",
+      "destination": "/youtube-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/youtube-fonts/",
+      "destination": "/youtube-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/youtube-fonts",
+      "destination": "/youtube-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/youtube-fonts/",
+      "destination": "/youtube-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/cool-font-generator",
+      "destination": "/cool-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/cool-font-generator/",
+      "destination": "/cool-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cool-font-generator",
+      "destination": "/cool-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cool-font-generator/",
+      "destination": "/cool-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/elegant-font-generator",
+      "destination": "/elegant-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/elegant-font-generator/",
+      "destination": "/elegant-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/elegant-font-generator",
+      "destination": "/elegant-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/elegant-font-generator/",
+      "destination": "/elegant-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/dark-font-generator",
+      "destination": "/dark-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/dark-font-generator/",
+      "destination": "/dark-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/dark-font-generator",
+      "destination": "/dark-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/dark-font-generator/",
+      "destination": "/dark-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/heart-font-generator",
+      "destination": "/heart-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/heart-font-generator/",
+      "destination": "/heart-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/heart-font-generator",
+      "destination": "/heart-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/heart-font-generator/",
+      "destination": "/heart-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/coquette-font-generator",
+      "destination": "/coquette-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/coquette-font-generator/",
+      "destination": "/coquette-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/coquette-font-generator",
+      "destination": "/coquette-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/coquette-font-generator/",
+      "destination": "/coquette-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/chicano-font-generator",
+      "destination": "/chicano-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/chicano-font-generator/",
+      "destination": "/chicano-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/chicano-font-generator",
+      "destination": "/chicano-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/chicano-font-generator/",
+      "destination": "/chicano-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/preppy-font-generator",
+      "destination": "/preppy-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/preppy-font-generator/",
+      "destination": "/preppy-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/preppy-font-generator",
+      "destination": "/preppy-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/preppy-font-generator/",
+      "destination": "/preppy-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/crazy-font-generator",
+      "destination": "/crazy-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/crazy-font-generator/",
+      "destination": "/crazy-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/crazy-font-generator",
+      "destination": "/crazy-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/crazy-font-generator/",
+      "destination": "/crazy-font-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/italic-text-generator",
+      "destination": "/italic-text-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/italic-text-generator/",
+      "destination": "/italic-text-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/italic-text-generator",
+      "destination": "/italic-text-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/italic-text-generator/",
+      "destination": "/italic-text-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/tiny-text-generator",
+      "destination": "/tiny-text-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/tiny-text-generator/",
+      "destination": "/tiny-text-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/tiny-text-generator",
+      "destination": "/tiny-text-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/tiny-text-generator/",
+      "destination": "/tiny-text-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/es/symbols",
+      "destination": "/symbols/",
+      "permanent": true
+    },
+    {
+      "source": "/es/symbols/",
+      "destination": "/symbols/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/symbols",
+      "destination": "/symbols/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/symbols/",
+      "destination": "/symbols/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/symbols",
+      "destination": "/symbols/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/symbols/",
+      "destination": "/symbols/",
+      "permanent": true
+    },
+    {
+      "source": "/id/symbols",
+      "destination": "/symbols/",
+      "permanent": true
+    },
+    {
+      "source": "/id/symbols/",
+      "destination": "/symbols/",
+      "permanent": true
+    },
+    {
+      "source": "/es/blank-space",
+      "destination": "/blank-space/",
+      "permanent": true
+    },
+    {
+      "source": "/es/blank-space/",
+      "destination": "/blank-space/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/blank-space",
+      "destination": "/blank-space/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/blank-space/",
+      "destination": "/blank-space/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/blank-space",
+      "destination": "/blank-space/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/blank-space/",
+      "destination": "/blank-space/",
+      "permanent": true
+    },
+    {
+      "source": "/id/blank-space",
+      "destination": "/blank-space/",
+      "permanent": true
+    },
+    {
+      "source": "/id/blank-space/",
+      "destination": "/blank-space/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/instagram-fonts",
+      "destination": "/zh/instagram-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/instagram-fonts/",
+      "destination": "/zh/instagram-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/tiktok-fonts",
+      "destination": "/tiktok-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/tiktok-fonts/",
+      "destination": "/tiktok-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/discord-fonts",
+      "destination": "/discord-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/discord-fonts/",
+      "destination": "/discord-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/whatsapp-fonts",
+      "destination": "/whatsapp-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/whatsapp-fonts/",
+      "destination": "/whatsapp-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/pubg-name-generator",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/pubg-name-generator/",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/roblox-name-generator",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/roblox-name-generator/",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pubg-name-generator",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pubg-name-generator/",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/es/roblox-name-generator",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/es/roblox-name-generator/",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/pubg-name-generator",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/pubg-name-generator/",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/discord-fonts",
+      "destination": "/discord-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/discord-fonts/",
+      "destination": "/discord-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/instagram-fonts",
+      "destination": "/instagram-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/instagram-fonts/",
+      "destination": "/instagram-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/tiktok-fonts",
+      "destination": "/tiktok-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/tiktok-fonts/",
+      "destination": "/tiktok-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/discord-fonts",
+      "destination": "/discord-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/discord-fonts/",
+      "destination": "/discord-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/whatsapp-fonts",
+      "destination": "/whatsapp-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/whatsapp-fonts/",
+      "destination": "/whatsapp-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/pubg-name-generator",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/pubg-name-generator/",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/roblox-name-generator",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/roblox-name-generator/",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/free-fire-name-generator",
+      "destination": "/es/free-fire-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/free-fire-name-generator/",
+      "destination": "/es/free-fire-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/fancy-text-generator",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/fancy-text-generator/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/id/fancy-text-generator",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/id/fancy-text-generator/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fancy-text-generator",
+      "destination": "/es/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fancy-text-generator/",
+      "destination": "/es/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/fancy-text-generator",
+      "destination": "/pt-br/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/fancy-text-generator/",
+      "destination": "/pt-br/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/fancy-text-generator",
+      "destination": "/zh/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/fancy-text-generator/",
+      "destination": "/zh/",
+      "permanent": true
+    },
+    {
+      "source": "/gaming-name-generator",
+      "destination": "/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/gaming-name-generator/",
+      "destination": "/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/gaming-name-generator",
+      "destination": "/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/gaming-name-generator/",
+      "destination": "/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/mcp",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/mcp/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/id/mcp",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/id/mcp/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/es/mcp",
+      "destination": "/es/",
+      "permanent": true
+    },
+    {
+      "source": "/es/mcp/",
+      "destination": "/es/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/mcp",
+      "destination": "/pt-br/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/mcp/",
+      "destination": "/pt-br/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/mcp",
+      "destination": "/zh/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/mcp/",
+      "destination": "/zh/",
+      "permanent": true
+    },
+    {
+      "source": "/cursive-text-generator",
+      "destination": "/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/cursive-text-generator/",
+      "destination": "/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cursive-text-generator",
+      "destination": "/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cursive-text-generator/",
+      "destination": "/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/cursive-text-generator",
+      "destination": "/es/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/cursive-text-generator/",
+      "destination": "/es/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/cursive-text-generator",
+      "destination": "/pt-br/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/cursive-text-generator/",
+      "destination": "/pt-br/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/cursive-text-generator",
+      "destination": "/zh/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/cursive-text-generator/",
+      "destination": "/zh/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/gothic-text-generator",
+      "destination": "/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/gothic-text-generator/",
+      "destination": "/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/gothic-text-generator",
+      "destination": "/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/gothic-text-generator/",
+      "destination": "/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/gothic-text-generator",
+      "destination": "/es/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/gothic-text-generator/",
+      "destination": "/es/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/gothic-text-generator",
+      "destination": "/pt-br/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/gothic-text-generator/",
+      "destination": "/pt-br/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/gothic-text-generator",
+      "destination": "/zh/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/gothic-text-generator/",
+      "destination": "/zh/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/bold-text-generator",
+      "destination": "/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/bold-text-generator/",
+      "destination": "/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/bold-text-generator",
+      "destination": "/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/bold-text-generator/",
+      "destination": "/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/bold-text-generator",
+      "destination": "/es/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/bold-text-generator/",
+      "destination": "/es/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/bold-text-generator",
+      "destination": "/pt-br/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/bold-text-generator/",
+      "destination": "/pt-br/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/bold-text-generator",
+      "destination": "/zh/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/bold-text-generator/",
+      "destination": "/zh/bold-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/bubble-letters-generator",
+      "destination": "/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/bubble-letters-generator/",
+      "destination": "/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/bubble-letters-generator",
+      "destination": "/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/bubble-letters-generator/",
+      "destination": "/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/bubble-letters-generator",
+      "destination": "/es/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/bubble-letters-generator/",
+      "destination": "/es/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/bubble-letters-generator",
+      "destination": "/pt-br/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/bubble-letters-generator/",
+      "destination": "/pt-br/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/bubble-letters-generator",
+      "destination": "/zh/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/bubble-letters-generator/",
+      "destination": "/zh/bubble-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/small-caps-generator",
+      "destination": "/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/small-caps-generator/",
+      "destination": "/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/small-caps-generator",
+      "destination": "/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/small-caps-generator/",
+      "destination": "/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/small-caps-generator",
+      "destination": "/es/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/small-caps-generator/",
+      "destination": "/es/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/small-caps-generator",
+      "destination": "/pt-br/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/small-caps-generator/",
+      "destination": "/pt-br/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/small-caps-generator",
+      "destination": "/zh/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/small-caps-generator/",
+      "destination": "/zh/small-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/strikethrough-text-generator",
+      "destination": "/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/strikethrough-text-generator/",
+      "destination": "/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/id/strikethrough-text-generator",
+      "destination": "/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/id/strikethrough-text-generator/",
+      "destination": "/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/es/strikethrough-text-generator",
+      "destination": "/es/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/es/strikethrough-text-generator/",
+      "destination": "/es/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/strikethrough-text-generator",
+      "destination": "/pt-br/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/strikethrough-text-generator/",
+      "destination": "/pt-br/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/strikethrough-text-generator",
+      "destination": "/zh/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/strikethrough-text-generator/",
+      "destination": "/zh/strikethrough-text/",
+      "permanent": true
+    },
+    {
+      "source": "/glitch-text-generator",
+      "destination": "/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/glitch-text-generator/",
+      "destination": "/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/id/glitch-text-generator",
+      "destination": "/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/id/glitch-text-generator/",
+      "destination": "/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/es/glitch-text-generator",
+      "destination": "/es/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/es/glitch-text-generator/",
+      "destination": "/es/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/glitch-text-generator",
+      "destination": "/pt-br/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/glitch-text-generator/",
+      "destination": "/pt-br/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/glitch-text-generator",
+      "destination": "/zh/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/glitch-text-generator/",
+      "destination": "/zh/zalgo-text/",
+      "permanent": true
+    },
+    {
+      "source": "/upside-down-text-generator",
+      "destination": "/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/upside-down-text-generator/",
+      "destination": "/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/id/upside-down-text-generator",
+      "destination": "/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/id/upside-down-text-generator/",
+      "destination": "/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/es/upside-down-text-generator",
+      "destination": "/es/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/es/upside-down-text-generator/",
+      "destination": "/es/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/upside-down-text-generator",
+      "destination": "/pt-br/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/upside-down-text-generator/",
+      "destination": "/pt-br/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/upside-down-text-generator",
+      "destination": "/zh/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/upside-down-text-generator/",
+      "destination": "/zh/upside-down-text/",
+      "permanent": true
+    },
+    {
+      "source": "/aesthetic-text-generator",
+      "destination": "/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/aesthetic-text-generator/",
+      "destination": "/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/aesthetic-text-generator",
+      "destination": "/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/aesthetic-text-generator/",
+      "destination": "/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/aesthetic-text-generator",
+      "destination": "/es/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/aesthetic-text-generator/",
+      "destination": "/es/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/aesthetic-text-generator",
+      "destination": "/pt-br/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/aesthetic-text-generator/",
+      "destination": "/pt-br/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/aesthetic-text-generator",
+      "destination": "/zh/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/aesthetic-text-generator/",
+      "destination": "/zh/aesthetic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/cute-font-generator",
+      "destination": "/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/cute-font-generator/",
+      "destination": "/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cute-font-generator",
+      "destination": "/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cute-font-generator/",
+      "destination": "/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/cute-font-generator",
+      "destination": "/es/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/cute-font-generator/",
+      "destination": "/es/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/cute-font-generator",
+      "destination": "/pt-br/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/cute-font-generator/",
+      "destination": "/pt-br/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/cute-font-generator",
+      "destination": "/zh/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/cute-font-generator/",
+      "destination": "/zh/cute-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/unicode-fonts-vs-real-fonts",
+      "destination": "/learn/what-are-unicode-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/unicode-fonts-vs-real-fonts/",
+      "destination": "/learn/what-are-unicode-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/unicode-fonts-vs-real-fonts",
+      "destination": "/learn/what-are-unicode-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/unicode-fonts-vs-real-fonts/",
+      "destination": "/learn/what-are-unicode-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fancy-fonts-in-username",
+      "destination": "/learn/fancy-text-usernames/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fancy-fonts-in-username/",
+      "destination": "/learn/fancy-text-usernames/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fancy-fonts-in-username",
+      "destination": "/learn/fancy-text-usernames/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fancy-fonts-in-username/",
+      "destination": "/learn/fancy-text-usernames/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fancy-fonts-character-limit",
+      "destination": "/learn/name-length-limits/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fancy-fonts-character-limit/",
+      "destination": "/learn/name-length-limits/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fancy-fonts-character-limit",
+      "destination": "/learn/name-length-limits/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fancy-fonts-character-limit/",
+      "destination": "/learn/name-length-limits/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fancy-fonts-accessibility",
+      "destination": "/learn/screen-reader-safety/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fancy-fonts-accessibility/",
+      "destination": "/learn/screen-reader-safety/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fancy-fonts-accessibility",
+      "destination": "/learn/screen-reader-safety/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fancy-fonts-accessibility/",
+      "destination": "/learn/screen-reader-safety/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fonts-on-discord",
+      "destination": "/learn/discord-fonts-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fonts-on-discord/",
+      "destination": "/learn/discord-fonts-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fonts-on-discord",
+      "destination": "/learn/discord-fonts-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fonts-on-discord/",
+      "destination": "/learn/discord-fonts-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fonts-for-your-instagram",
+      "destination": "/learn/instagram-bio-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fonts-for-your-instagram/",
+      "destination": "/learn/instagram-bio-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fonts-for-your-instagram",
+      "destination": "/learn/instagram-bio-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fonts-for-your-instagram/",
+      "destination": "/learn/instagram-bio-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fonts-for-social-media",
+      "destination": "/learn/name-length-limits/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fonts-for-social-media/",
+      "destination": "/learn/name-length-limits/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fonts-for-social-media",
+      "destination": "/learn/name-length-limits/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fonts-for-social-media/",
+      "destination": "/learn/name-length-limits/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fancy-fonts-on-tiktok",
+      "destination": "/tiktok-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/fancy-fonts-on-tiktok/",
+      "destination": "/tiktok-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fancy-fonts-on-tiktok",
+      "destination": "/tiktok-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/fancy-fonts-on-tiktok/",
+      "destination": "/tiktok-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/cursive-fonts",
+      "destination": "/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/cursive-fonts/",
+      "destination": "/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/cursive-fonts",
+      "destination": "/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/cursive-fonts/",
+      "destination": "/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/learn/cursive-fonts",
+      "destination": "/es/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/learn/cursive-fonts/",
+      "destination": "/es/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/learn/cursive-fonts",
+      "destination": "/pt-br/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/learn/cursive-fonts/",
+      "destination": "/pt-br/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/learn/cursive-fonts",
+      "destination": "/zh/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/learn/cursive-fonts/",
+      "destination": "/zh/cursive-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/gothic-blackletter-fonts",
+      "destination": "/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/gothic-blackletter-fonts/",
+      "destination": "/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/gothic-blackletter-fonts",
+      "destination": "/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/gothic-blackletter-fonts/",
+      "destination": "/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/learn/gothic-blackletter-fonts",
+      "destination": "/es/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/es/learn/gothic-blackletter-fonts/",
+      "destination": "/es/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/learn/gothic-blackletter-fonts",
+      "destination": "/pt-br/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/learn/gothic-blackletter-fonts/",
+      "destination": "/pt-br/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/learn/gothic-blackletter-fonts",
+      "destination": "/zh/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/learn/gothic-blackletter-fonts/",
+      "destination": "/zh/gothic-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/change-instagram-bio-font",
+      "destination": "/learn/instagram-bio-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/change-instagram-bio-font/",
+      "destination": "/learn/instagram-bio-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/change-instagram-bio-font",
+      "destination": "/learn/instagram-bio-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/change-instagram-bio-font/",
+      "destination": "/learn/instagram-bio-fonts/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/pubg-free-fire-stylish-name",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/pubg-free-fire-stylish-name/",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/pubg-free-fire-stylish-name",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/pubg-free-fire-stylish-name/",
+      "destination": "/pubg-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/roblox-display-name-rules",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/roblox-display-name-rules/",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/roblox-display-name-rules",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/roblox-display-name-rules/",
+      "destination": "/roblox-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/twitch-display-name-fancy-text",
+      "destination": "/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/twitch-display-name-fancy-text/",
+      "destination": "/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/twitch-display-name-fancy-text",
+      "destination": "/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/id/learn/twitch-display-name-fancy-text/",
+      "destination": "/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/es/gaming-name-generator",
+      "destination": "/es/free-fire-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/es/gaming-name-generator/",
+      "destination": "/es/free-fire-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/gaming-name-generator",
+      "destination": "/pt-br/free-fire-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/gaming-name-generator/",
+      "destination": "/pt-br/free-fire-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/gaming-name-generator",
+      "destination": "/zh/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/gaming-name-generator/",
+      "destination": "/zh/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/free-fire-name-generator",
+      "destination": "/zh/game-name-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-cn/free-fire-name-generator/",
+      "destination": "/zh/game-name-generator/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/google824e0769c16d7fbd.html",
+      "destination": "/google824e0769c16d7fbd/"
+    }
+  ]
+}

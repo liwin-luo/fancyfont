@@ -1,0 +1,47 @@
+URL: /es/small-fonts
+TITLE: Generador de letras pequeñas — versalitas, super y sub
+H1: Generador de texto pequeño
+---
+Inicio 
+ → Estilos de letra 
+ → Versalitas 
+Generador de texto pequeño
+¿Necesitas una segunda línea discreta en tu bio? Las versalitas convierten las letras en mayúsculas en miniatura, el superíndice sube el texto y el subíndice lo baja. Vista previa en vivo, toca para copiar.
+ Los tres estilos comparten una cualidad: no gritan. Una línea en versalitas dentro de una fila de estilos ruidosos crea jerarquía al instante.
+ Tu texto Letras 6 /120 caracteres 
+Buscar estilos… 🔍 
+Versalitas Solo letras 
+ʟᴇᴛʀᴀꜱ
+Espaciada Cualquier carácter 
+L e t r a s
+Monoespaciada Letras + números 
+𝙻𝚎𝚝𝚛𝚊𝚜
+Encerrada Letras + números 
+Ⓛⓔⓣⓡⓐⓢ
+Entre paréntesis Algunos caracteres 
+🄛⒠⒯⒭⒜⒮
+Ancha Letras + números 
+Ｌｅｔｒａｓ
+Cómo usarlo
+ 1 Escribe la frase que quieres encoger.
+2 Las versalitas van bien para líneas completas; superíndice y subíndice mejor para una o dos palabras.
+3 Copia y pega en tu bio, tu firma o una nota.
+4 Algunas mayúsculas no tienen glifo en versalitas y quedan tal cual: es normal.
+Los límites de hacer el texto pequeño
+ El juego de versalitas de Unicode no tiene X (y la Q usa una muy parecida), y a la tabla de superíndices le faltan varias mayúsculas. El motor es honesto: los caracteres sin forma estilizada quedan como se escribieron, sin fingir.
+ «Pequeño» aquí significa caracteres distintos, no un cambio de tamaño de fuente: el interlineado y el espaciado siguen bajo control de la plataforma, y el texto se mantiene legible en pantallas chicas.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Preguntas frecuentes
+ ¿Por qué algunas letras no cambiaron? ＋ Unicode no trae glifos en versalitas para todas las letras: la X no tiene ninguno. Todos los generadores tienen los mismos huecos.
+ ¿Para qué sirven los dígitos en superíndice? ＋ Insignias de año como ²⁰²⁶, notas al pie y bromas de fórmulas; también combinan bien con texto normal a modo de anotaciones.
+ ¿El texto pequeño es más difícil de leer? ＋ Las formas de letra son ordinarias; solo cambia el tamaño visual. Pero los lectores de pantalla pueden anunciar «superíndice» por cada carácter, así que evítalo para lo que deba leerse en voz alta.
+ ¿Las versalitas cuentan igual en mi bio? ＋ Sí: un carácter estilizado por cada letra ordinaria, así que el conteo no cambia. Las versalitas cambian el aspecto, no el largo.
+ ¿Por qué las letras en superíndice se ven como cuadros en dispositivos viejos? ＋ La tabla de superíndices es uno de los conjuntos más incompletos de Unicode, y a las fuentes viejas les falta buena parte. Si aparecen cuadros, pasa a versalitas: de los tres estilos es el de mejor cobertura.
+ ¿Puedo escribir toda mi bio en versalitas? ＋ Puedes: las versalitas van mejor para líneas completas que el superíndice o el subíndice. Pero una bio en un solo estilo uniforme pierde jerarquía; deja la línea principal normal y estiliza la segunda.
+Herramientas relacionadas
+ Negrita
+ 𝐁𝐨𝐥𝐝 — texto grueso que sobrevive en cualquier app. 180+ estilos, vista en vivo, copia en un toque. Gratis.
+ Números
+ Números bonitos: negrita, contorno, monoespaciada, circulares ① y burbuja ➊. Se ven en vivo al escribir y se copian con un toque, para años y listas.
+ Pequeñas
+ Encoge tu texto con superíndices y subíndices Unicode. Dos estilos tiny para bios y comentarios, vista previa al instante y copia con un toque.

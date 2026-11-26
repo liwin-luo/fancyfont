@@ -1,0 +1,17 @@
+URL: /pt-br/about
+TITLE: Sobre — FancyFont
+H1: Sobre o FancyFont
+---
+Início 
+ → Sobre 
+ Sobre o FancyFont
+ FancyFont é um kit de ferramentas de texto estilizado: transforma letras e números em caracteres Unicode decorados e embrulha nicknames com molduras de símbolos. Toda conversão roda no seu navegador — nada do que você digita chega a um servidor.
+ Como produzimos o conteúdo
+ Cada página de estilo, página de plataforma e guia é escrito à mão a partir de uma base de fatos compartilhada: o resultado é texto comum; glifos estilizados cobrem apenas letras latinas e dígitos; as regras das plataformas mudam sem aviso.
+ Onde quer que limites de plataforma apareçam, marcamos como “aproximados” e apontamos para o contador ao vivo da própria plataforma — não fazemos afirmações que não dá para verificar e não falamos em nome de nenhuma plataforma.
+Rotulagem honesta
+ Estilos que renderizam mal em aparelhos antigos ou fontes raras carregam uma nota de risco ⚠ visível no próprio cartão — não escondida numa página de ajuda. A origem dos símbolos, os limites de cobertura e as peculiaridades de contagem são explicados na página onde você os usa.
+ Este site é independente e não tem vínculo com nenhuma plataforma, jogo ou app mencionado; todas as marcas pertencem aos seus donos.
+Notas técnicas
+ O site é totalmente estático: sem contas, sem cookies de rastreamento. Favoritos e cópias recentes vivem no localStorage do seu navegador e pertencem apenas ao seu aparelho.
+ Achou um bug ou quer um estilo novo? A página de contato tem o nosso e-mail.

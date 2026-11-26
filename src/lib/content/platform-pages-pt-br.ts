@@ -13,7 +13,7 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
       h1: "Gerador de Fontes para Instagram",
       title: "Gerador de Fontes para Instagram — nome 30 e bio 150",
       description:
-        "Fontes bonitas para o Instagram: 𝓈𝓊𝓃𝓈ℯ𝓉, ｖａｐｏｒｗａｖｅ e mais aparecem ao digitar; copie com um toque. Nome de 30 e bio de 150 caracteres; o @ fica simples.",
+        "Ⓘⓝⓢⓣⓐ — letras fancy para sua bio e legendas do Instagram. 180+ estilos Unicode, prévia ao vivo, copie num toque. Grátis.",
       platform: "Instagram",
       intro: [
         "O nome de exibição e a bio do Instagram aceitam caracteres Unicode estilizados — 𝓈𝓊𝓃𝓈ℯ𝓉 e ｖａｐｏｒｗａｖｅ são clássicos da IG. Digite abaixo, veja a prévia ao vivo, toque para copiar.",
@@ -36,6 +36,20 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         "Gere as candidatas aqui — cursiva e fullwidth são os clássicos da IG.",
         "Cole e confira os contadores de 30/150 caracteres.",
         "Depois de salvar, faça uma busca por você mesmo — mantenha uma versão simples na bio para ser encontrado.",
+      ],
+
+      extraSections: [
+        {
+          heading: "Nomes com acento: José, Vitória e a regra do A ao Z",
+          paragraphs: [
+            "No Brasil, tudo tem acento — José, Vitória, Conceição, até cidade tipo São Paulo — e aqui mora o detalhe: os alfabetos estilizados (cursiva, negrito, gótico) só cobrem as letras de A a Z sem acento. Na conversão, o é cai fora e José vira Jose; às vezes o acento reaparece torto sobre outra letra. Não é defeito do gerador: o Unicode simplesmente não tem versão estilizada para letra acentuada.",
+            "Resolve de três jeitos. Um: nome em texto comum com decoração em volta — ✦José✦ guarda o acento porque as letras são normais. Dois: soltar o acento e ficar com Jose, praxe antiga em apelido brasileiro na internet. Três, o híbrido que a gente recomenda: Nome do perfil estilizado sem acento e a grafia completa na bio, para quem procura te encontrar.",
+          ],
+          links: [
+            { slug: "cursive-fonts", label: "Fontes cursivas para testar com nomes sem acento" },
+            { slug: "aesthetic-fonts", label: "Estilos aesthetic para a bio completa" },
+          ],
+        },
       ],
       faq: [
         {
@@ -61,6 +75,14 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         {
           q: "Essa ferramenta de fontes para Instagram é grátis?",
           a: "Sim — grátis, sem cadastro, e nada é instalado ou conectado à sua conta. Você copia os caracteres aqui e cola você mesmo no Instagram.",
+        },
+        {
+          q: "Por que o acento do meu nome some quando eu estilizo?",
+          a: "Porque os alfabetos estilizados só cobrem as 26 letras sem acento — não existe É cursivo nem Ã em negrito. O conversor troca letra por letra e o acento fica sem assento. Para não perder, decore o texto normal (✦Vitória✦) ou adote a versão sem acento, que é o padrão em nickname por aqui.",
+        },
+        {
+          q: "E o ç de Conceição? Também some na conversão?",
+          a: "Some junto — a cedilha não tem versão estilizada nesses alfabetos. Vale a mesma saída do José: símbolos em volta do texto normal preservam o ç, e Conceicao sem cedilha é coisa comum em @ e nickname. Se o ç for inegociável, deixe o nome simples e invista o estilo em outra parte da bio.",
         },
       ],
     },
@@ -95,6 +117,20 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         "Cole no campo e salve.",
         "Pergunte a um contato como ficou — Androids antigos são os campeões dos quadradinhos.",
       ],
+
+      extraSections: [
+        {
+          heading: "Brasil, país do WhatsApp: bom dia, grupos da família e recado",
+          paragraphs: [
+            "O Brasil é o maior mercado do WhatsApp do planeta — o app virou canal de família, da igreja e do trabalho ao mesmo tempo. Daí a cena mais brasileira que existe: a rodada de bom dia com figurinha brilhante e texto enfeitado. Um ✧bom dia✧ estilizado ou um nome de perfil decorado conversa com essa cultura, porque o estilo viaja no próprio caractere e chega inteiro do outro lado.",
+            "Para estilizar o nome do grupo — ✨Família Amor Eterno✨, por exemplo — só quem é admin pode editar as informações do grupo. Não é o seu caso? Gere aqui a versão pronta e mande para um admin colar. Já nos grupos de trabalho, vale o contrário: seu nome de perfil reconhecível e texto puro nas mensagens, estilo guardado para o recado.",
+          ],
+          links: [
+            { slug: "cute-fonts", label: "Estilos fofos para o grupo da família" },
+            { slug: "bold-fonts", label: "Negrito e estilos firmes para avisos" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Fontes estilizadas funcionam nas mensagens do WhatsApp?",
@@ -120,6 +156,14 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
           q: "Leitores de tela leem nomes estilizados do WhatsApp?",
           a: "Eles tentam, mas 𝓂𝒾𝓁𝓀 𝓉𝑒𝒶 pode sair como uma lista de letras “cursivas”. Reserve os estilos para o nome do perfil e o recado; escreva mensagens que precisam ser entendidas em texto comum.",
         },
+        {
+          q: "Quem pode colocar fonte estilizada no nome do grupo?",
+          a: "Só um admin do grupo — a edição das informações é restrita a quem tem o cargo. Para renomear o grupo da família para ✨Família Amor Eterno✨, gere a versão aqui e mande um admin colar. Em grupo de trabalho, sugira manter o nome como o RH criou e deixe a decoração para o seu recado.",
+        },
+        {
+          q: "O bom dia estilizado chega bonito para todo mundo do grupo?",
+          a: "Chega — o estilo está nos próprios caracteres, então a mensagem renderiza decorada em qualquer celular que conheça os glifos. Com tia e vovó no grupo, prefira molduras leves (✧ ★ ♡), que renderizam bem até em aparelho mais velho, e mantenha o recado do perfil limpo para quem precisar te identificar rápido.",
+        },
       ],
     },
   },
@@ -129,7 +173,7 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
       h1: "Gerador de Fontes para TikTok",
       title: "Gerador de Fontes para TikTok — nickname ~24 e bio ~80",
       description:
-        "Fontes bonitas para o TikTok: ꧁molduras꧂ e mais aparecem ao digitar, copie com um toque. Nickname com cerca de 24 e bio com cerca de 80; o @ fica simples.",
+        "𝗧𝗶𝗸𝗧𝗼𝗸 — letras que se destacam em legendas e bios. 180+ estilos, prévia ao vivo, copie num toque. Grátis.",
       platform: "TikTok",
       intro: [
         "Nicknames do TikTok aceitam caracteres Unicode estilizados, e a bio aceita a maioria dos estilos. Digite seu nickname abaixo — molduras gamer, cursiva, fullwidth — e toque para copiar.",
@@ -152,6 +196,20 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         "Gere as candidatas aqui e favorite duas ou três.",
         "Cole no campo de nome e acompanhe o contador.",
         "Salve e abra seu perfil em outro aparelho para conferir a renderização.",
+      ],
+
+      extraSections: [
+        {
+          heading: "Fandom brasileiro: bio enfeitada, nickname curto e a regra do acento",
+          paragraphs: [
+            "O Brasil está entre os maiores mercados do TikTok do mundo, e a cultura de fandom transborda para a bio: coração, estrela, versalete e o nome do idol com moldura. Com cerca de 24 caracteres de nickname, estilo bom é estilo compacto — ♡nome♡ e letras pequenas rendem mais do que molduras compridas que devoram metade do espaço.",
+            "Vale a regra do acento para os nomes daqui: Vitória estilizada perde o é e vira Vitoria, porque os alfabetos estilizados só cobrem A a Z sem acento; Sofia, que não tem acento, passa limpa. Ou entregue o apelido sem acento — leitura natural por aqui — ou preserve a grafia completa na bio, com símbolos em volta do texto normal.",
+          ],
+          links: [
+            { slug: "cute-fonts", label: "Estilos fofos para bio de fandom" },
+            { slug: "small-fonts", label: "Letras pequenas que economizam os 24 caracteres" },
+          ],
+        },
       ],
       faq: [
         {
@@ -177,6 +235,14 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         {
           q: "De quanto em quanto tempo posso trocar meu nickname no TikTok?",
           a: "A edição de nickname tem limite de frequência, então um salvamento que falha pode te deixar esperando por um tempo. Decida aqui primeiro, favorite duas candidatas e cole só a que você mais confia.",
+        },
+        {
+          q: "Vitória estilizada vira o quê? E nome sem acento tipo Sofia?",
+          a: "Vitória perde o acento e vira Vitoria — cursiva, negrito e companhia só cobrem letras de A a Z limpas. Sofia já nasce pronta: todas as letras existem nos alfabetos estilizados e nada se perde. Se o acento for marca registrada, deixe Vitória em texto comum na bio, decorada com ♡ ★, e use a versão curta no nickname.",
+        },
+        {
+          q: "Fan account pode usar nome estilizado?",
+          a: "Pode — caracteres estilizados são texto comum e não infringem regra nenhuma da plataforma. O cuidado é de espaço e de busca: com cerca de 24 caracteres, molduras de fandom grandes comem o nome do idol, e um nickname todo decorado pode dificultar o pessoal de te achar. Deixe uma pista simples na bio.",
         },
       ],
     },
@@ -211,6 +277,20 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         "Cole, passe no filtro, salve.",
         "Se recusar, passe para a próxima candidata em vez de fuçar nos símbolos.",
       ],
+
+      extraSections: [
+        {
+          heading: "O maior cenário do Roblox mora no Brasil: @ travado, exibição livre",
+          paragraphs: [
+            "O Brasil tem uma das maiores comunidades de Roblox do mundo, e o primeiro limite é o @usuário: só letras, números e sublinhado, de 3 a 20 caracteres — nem caractere estilizado, nem acento. O @ não aceita João, aceita joao. Tudo o que brilha fica para o nome de exibição, o “Exibir Como” da conta, que é o que aparece para a galera nos servidores.",
+            "É lá que os estilos entram, junto com os nomes dos grupos. Nas comunidades BR de roleplay — as famílias do Berry Avenue são o exemplo clássico — o grupo inteiro combina o mesmo estilo para pai, mãe e filhos. Como o filtro do Roblox recusa decoração exótica, valide aqui antes e deixe candidatas simples de reserva.",
+          ],
+          links: [
+            { slug: "bold-fonts", label: "Negrito e gótico que passam com frequência no filtro" },
+            { slug: "cute-fonts", label: "Estilos fofos para família de roleplay" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Por que meu nome estilizado foi rejeitado?",
@@ -235,6 +315,14 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         {
           q: "Essa ferramenta pede meu login do Roblox?",
           a: "Não — nunca pede credenciais e não se conecta a nada. Você gera e copia os nomes aqui e cola você mesmo na tela de configurações do Roblox.",
+        },
+        {
+          q: "Consigo acento no @ do Roblox, tipo joãozinho?",
+          a: "Não — o @usuário aceita apenas letras sem acento, números e sublinhado, então João vira joao já no cadastro. O acento só existe em texto comum, e mesmo no nome de exibição os estilos não o acompanham. Por isso nick brasileiro no Roblox roda sem acento mesmo, e ninguém estranha.",
+        },
+        {
+          q: "E no Berry Avenue e nas famílias de roleplay, vale nome estilizado?",
+          a: "Vale nas mesmas frentes de sempre: nome de exibição e nome do grupo, nunca no @. O filtro do Roblox manda em todo servidor, então negrito, cursiva e vazado são a aposta mais segura. Combine o padrão da família no chat do grupo e cada membro cola a versão aprovada no próprio perfil.",
         },
       ],
     },
@@ -269,6 +357,20 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         "Cole a primeira candidata; se o filtro recusar, use a reserva.",
         "Entre na squad e peça para um colega conferir seu nome na lista.",
       ],
+
+      extraSections: [
+        {
+          heading: "Free Fire no Brasil: tag de clã, nick curto e a lista branca da Garena",
+          paragraphs: [
+            "O Free Fire é fenômeno nacional — o Brasil está entre os maiores mercados do jogo no mundo — e a cultura de clã explica boa parte do visual do nick por aqui. A tag entre colchetes na frente do nome, tipo [𝐌𝐅], é tradição que identifica a squad no lobby e na lista de abates. Com nick de cerca de 6–12 caracteres, a fórmula clássica é tag curta + nome curto + moldura.",
+            "Dois avisos de quem joga por aqui: a Garena ajusta a lista branca de caracteres a cada atualização, então símbolo que validava no mês passado pode dar recusa hoje; e acento não tem vez no nick estilizado — Líder entra como 𝐋𝐢𝐝𝐞𝐫 sem acento ou Lider em texto comum. Favorite suas candidatas e reteste depois de cada update antes de gastar diamantes.",
+          ],
+          links: [
+            { slug: "gothic-fonts", label: "Negrito e gótico para a tag do clã" },
+            { slug: "fancy-numbers", label: "Números estilizados para tag e ID" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Nome estilizado dá ban?",
@@ -281,6 +383,14 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         {
           q: "A troca de nome custa mesmo diamantes?",
           a: "A troca usa moeda do jogo, então veja a prévia aqui antes de gastar e leve uma candidata reserva para não queimar a tentativa.",
+        },
+        {
+          q: "Como coloco a tag do clã no nick?",
+          a: "Colchetes + letras estilizadas antes do nome, no estilo [𝐌𝐅]ACE. Cada símbolo conta no limite de 6–12 caracteres, então tag curta sobra espaço para o nick de verdade. Se o clã já tem tag definida, gere aqui as variações em negrito e gótico e passe para os membros colarem no jogo.",
+        },
+        {
+          q: "Meu nick validava antes e agora dá recusa — foi update da Garena?",
+          a: "Provavelmente sim — a lista branca de caracteres é ajustada a cada atualização, e símbolo que passava ontem pode ser barrado hoje. O nome salvo em geral continua, mas a próxima troca passa pelo filtro novo. Reteste as candidatas aqui antes de gastar a troca de nome.",
         },
       ],
     },
@@ -316,6 +426,20 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         "Se o filtro recusar, teste a próxima — não brigue com a whitelist.",
         "Peça para um companheiro conferir como seu ID aparece na lista.",
       ],
+
+      extraSections: [
+        {
+          heading: "Como o Brasil busca: nomes estéticos, nomes para ff e nomes de times",
+          paragraphs: [
+            "No Brasil, a caça ao nick tem três apelidos famosos. “Nomes estéticos” puxa para o lado suave e limpo — coração, versalete, letras pequenas. “Nomes para ff” é o universo Free Fire, com molduras ꧁꧂ e tag de clã. “Nomes de times” é a squad querendo visual igual para todo mundo. O mesmo gerador atende os três; o que muda é a família de estilo que você favorita.",
+            "A regra de ouro segue de pé: desenhe o nick para o jogo mais rigoroso da sua lista — limite mais curto, lista branca mais dura — e ele entra nos outros sem ajuste. E não estranhe a falta de acento: nick de jogo no Brasil já nasce sem acento, então Tóxico vira Toxico e ninguém sente falta. Para times, feche a moldura e varie as letras — ꧁REY꧂, ꧁MAX꧂, ꧁LEO꧂.",
+          ],
+          links: [
+            { slug: "free-fire-name-generator", label: "Nomes para ff com moldura e tag de clã" },
+            { slug: "aesthetic-fonts", label: "Estilos aesthetic para nomes estéticos" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Por que alguns jogos recusam nomes estilizados?",
@@ -340,6 +464,14 @@ export const platformPagesPtBr: Record<string, { [L in Locale]?: PlatformPageCop
         {
           q: "Quais estilos combinam com jogos de anime ou fofos?",
           a: "Molduras suaves — ♡nome♡, ✿nome✿, versalete — combinam melhor com essa arte do que as pilhas pesadas de shooter. Validam igual a qualquer outro caractere; a diferença é puramente estética.",
+        },
+        {
+          q: "Como faço nomes de times iguais para a squad toda?",
+          a: "Feche o visual primeiro: uma moldura combinada e o nome de cada membro dentro dela — ꧁REY꧂, ꧁MAX꧂, ꧁LEO꧂. Respeite o limite do jogo mais apertado da galera: se o mais exigente só aceita 6 caracteres, moldura + nome precisa caber nele. Gere a série aqui e mande cada um colar a sua no jogo.",
+        },
+        {
+          q: "Nome estético é outra coisa diferente de nome gamer?",
+          a: "No vocabulário daqui, “nome estético” aponta para o estilo suave — coração, versalete, letras pequenas e espaçadas — enquanto “nome para ff” remete às molduras de shooter. Nos bastidores é a mesma tecnologia: caracteres Unicode que validam igual em qualquer campo. Escolha pelo clima da squad, não por regra diferente.",
         },
       ],
     },

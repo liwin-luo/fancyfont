@@ -1,0 +1,65 @@
+URL: /de/zalgo-text
+TITLE: Glitch Text Generator — Zalgo in 3 Stufen & Cleaner
+H1: Zalgo Text Generator
+---
+Start 
+ → Schriftstile 
+ → Zalgo 
+Zalgo Text Generator
+Zalgo stapeelt kombinierende Zeichen auf Buchstaben, bis der Text blutet. Drei Intensitäten von leicht verstellt bis komplett verflucht — tippen, Vorschau, kopieren.
+ Der Cleaner am Ende der Seite schließt den Kreis: Füge überallher verhexten Text ein und strippe jede Markierung zurück zum sauberen Original.
+ Dein Text Verflucht 9 /120 Zeichen 
+Stile suchen… 🔍 
+Mit Emoji 
+ Glitch leicht Beliebige Zeichen 
+⚠ Dichte Symbole können manche Apps und Screenreader verwirren.
+ V̡̾e̫r̬f̊lŭ̺c̘̽ȟ͎t̊
+Glitch mittel Beliebige Zeichen 
+⚠ Dichte Symbole können manche Apps und Screenreader verwirren.
+ V̠̌̈́ĕ͎̾ŕ̫͈͋f̜͂l̡̼̈ű̡̹̓č̰͊h̹̽ṱ̓̌ͅ
+Glitch stark Beliebige Zeichen 
+⚠ Zu viele Symbole können Layout oder Kopieren in manchen Apps stören.
+ V͎̮̾̀͋ė̡̘̬̾̄r̡͍̤̓̈́́f̹̺̖̬̃͊l̼̤͊̋̈́u̖͍͋̋c͈̫̤͇̽͋ẖ̬̦͌̌͊̀ť͈̹̮̰̾
+Kopfüber Buchstaben + Zahlen 
+ʇɥɔnlɟɹǝɅ
+Schrägstrich Beliebige Zeichen 
+V̸e̸r̸f̸l̸u̸c̸h̸t̸
+Durchgestrichen Beliebige Zeichen 
+V̶e̶r̶f̶l̶u̶c̶h̶t̶
+Fett durchgestrichen Buchstaben + Zahlen 
+𝐕̶𝐞̶𝐫̶𝐟̶𝐥̶𝐮̶𝐜̶𝐡̶𝐭̶
+Fraktur Nur Buchstaben 
+𝔙𝔢𝔯𝔣𝔩𝔲𝔠𝔥𝔱
+Fett Buchstaben + Zahlen 
+𝐕𝐞𝐫𝐟𝐥𝐮𝐜𝐡𝐭
+Mit Abständen Beliebige Zeichen 
+V e r f l u c h t
+Zalgo-Reiniger
+ Füge hier kaputten Text ein und entferne die gestapelten Zeichen mit einem Tipp. Alles läuft in deinem Browser.
+ Kaputten Text einfügen Warte auf Eingabe
+So funktioniert’s
+ 1 Tippe eine Phrase ein — Zalgo funktioniert auf jedem Zeichen, Chinesisch und Emoji inklusive.
+2 Wähle die Intensität: Leicht passt zu Signaturen, Schwer ist für kurzen Horror-Text.
+3 Tippe auf Kopieren und füge in einen Namen, ein Bio oder einen Gruselpost ein.
+4 Bereust du es? Wirf den Text in den Cleaner unten und stelle ihn wieder her.
+Kombinierende Zeichen, zu weit getrieben
+ Buchstaben, Han-Zeichen und Emoji sind alle gewöhnliche Zeichen — und Unicode liefert hunderte kombinierende Zeichen ohne eigene Breite, die gestapelt auf dem vorherigen Glyph gezeichnet werden. Zalgo stopft 2–8 davon nach jedem Zeichen.
+ Je dichter der Stapel, desto mehr kämpfen Layout-Engines: Zeilen werden abgeschnitten, Zähler explodieren, und Screenreader rezitieren jede Markierung. Schwerer Zalgo gehört nur in kurzen Text — nie in etwas Wichtiges.
+Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
+Weitere Guides
+ Warum Kästchen erscheinen
+ Kästchen bedeuten: Dem Gerät fehlt das Zeichenbild — kein kaputter Text. Mechanismus, risikoreiche Stile, die sicheren und der Rettungsweg.
+FAQ
+ Kann Zalgo-Text meinem Konto schaden? ＋ Nein — es ist plain text ohne jeden Code. Die Risiken liegen auf Anzeigenebene: kaputtes Layout, verweigertes Speichern in manchen Spielen. Teste zuerst kurz; der Cleaner stellt immer wieder her.
+ Warum rendert er woanders als Mini-Striche oder Quadrate? ＋ Den Fonts des Geräts fehlen diese kombinierenden Glyphen. Eine leichtere Intensität überlebt meist; deshalb ist Schwer nur für kurzen Text.
+ Wie bereinige ich Zalgo, den mir jemand geschickt hat? ＋ Füge alles in den Cleaner auf dieser Seite ein — er stript jedes kombinierende Zeichen und jeden Variation Selector und behält nur Basiszeichen, komplett lokal in deinem Browser.
+ Wie viel länger wird Zalgo-Text? ＋ Deutlich — jedes Zeichen trägt 2–8 unsichtbare Markierungen, ein schwerer Fluch kann die Länge verdreifachen und strenge Zähler sprengen. Leichter Zalgo passt in einen 30-Zeichen-Namen; schwerer selten.
+ Ist Zalgo für Screenreader lesbar? ＋ Im Wesentlichen nein — Screenreader rezitieren jede Markierung und machen aus einem Namen Minuten von Lärm. Es ist der unzugänglichste Stil auf dieser Seite; halte ihn bei kurzen Texten für Augen, nicht für Ohren.
+ Wo kann ich Zalgo-Text überhaupt posten? ＋ Bios, Anzeigenamen und Kommentare — kurze, dekorative Stellen. Strenge Felder (Logins, Handles, Formulare) lehnen die Markierungen ab oder schneiden den Stapel, und Spiele mit Namensfiltern lehnen ihn oft ganz ab.
+Anderen Stil ausprobieren
+ Fraktur
+ 𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur wie diese, live aus deinem Text. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+ Durchgestrichen
+ Durchstreichen, Slash oder Unterstreichen für jeden Text — Chinesisch und Emoji inklusive. Ein Tipp zum Kopieren; Screenreader lesen den Basistext noch.
+ Verrückt
+ Verrückter Schriftgenerator für Bios, Spielnamen und Chats: Zalgo, umgedreht, Fraktur und gespreizte wilde Stile. Ein Tipp zum Kopieren — kostenlos.

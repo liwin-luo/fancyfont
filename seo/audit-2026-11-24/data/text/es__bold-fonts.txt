@@ -1,0 +1,65 @@
+URL: /es/bold-fonts
+TITLE: Generador de texto en negrita — sans, cursiva e itálica
+H1: Generador de texto en negrita
+---
+Inicio 
+ → Estilos de letra 
+ → Negrita 
+Generador de texto en negrita
+La mayoría de las apps de chat no permiten poner en negrita una sola palabra; aquí los caracteres ya nacen en negrita, así que el énfasis sobrevive a cualquier pegado.
+ Tienes cuatro grosores para elegir: negrita clásica, negrita sans limpia, negrita cursiva e itálica. Los dígitos también tienen su versión en negrita, así que fechas y números funcionan.
+ Tu texto Texto 2026 10 /120 caracteres 
+Buscar estilos… 🔍 
+Negrita Letras + números 
+𝐓𝐞𝐱𝐭𝐨 𝟐𝟎𝟐𝟔
+Sans negrita Letras + números 
+𝗧𝗲𝘅𝘁𝗼 𝟮𝟬𝟮𝟲
+Negrita itálica Solo letras 
+𝑻𝒆𝒙𝒕𝒐 2026
+Itálica Solo letras 
+𝑇𝑒𝑥𝑡𝑜 2026
+Sans negrita itálica Letras + números 
+𝙏𝙚𝙭𝙩𝙤 𝟮𝟬𝟮𝟲
+Sans itálica Solo letras 
+𝘛𝘦𝘹𝘵𝘰 2026
+Contorno Letras + números 
+𝕋𝕖𝕩𝕥𝕠 𝟚𝟘𝟚𝟞
+Monoespaciada Letras + números 
+𝚃𝚎𝚡𝚝𝚘 𝟸𝟶𝟸𝟼
+Cuadrada Solo letras 
+⚠ A menudo se muestra como emoji a color.
+ 🅃🄴🅇🅃🄾 2026
+Subrayado Cualquier carácter 
+T̲e̲x̲t̲o̲ ̲2̲0̲2̲6̲
+Cómo usarlo
+ 1 Escribe la palabra, la frase o el número que quieres destacar.
+2 Compara los cuatro grosores: negrita para títulos, itálica para acentos.
+3 Copia y pega en un chat, una firma o un título.
+4 Si la app de destino lo dibuja raro, cambia a la negrita sans.
+Negrita a nivel de carácter
+ Esta negrita no es la del procesador de textos: no es una marca de formato, es un cambio al bloque Matemático en Negrita de Unicode. El grosor vive dentro del propio carácter, sin depender de ningún motor de diseño.
+ El precio es la accesibilidad: los lectores de pantalla pueden anunciar 𝗕𝗼𝗹𝗱 como «B matemática sans bold…», un ruido molesto para usuarios con discapacidad visual. Úsala en frases cortas, nunca en párrafos.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Guías relacionadas
+ ¿Qué son las fuentes Unicode?
+ Las fuentes fancy no son archivos de fuente: son caracteres Unicode con estilo. El principio, dónde funcionan, dónde fallan y qué las hace diferentes.
+ Riesgos de baneo
+ Los nombres con estilo son texto ordinario: no provocan baneos. Dónde trazan la línea las plataformas: listas blancas, búsqueda que no coincide y suplantación.
+Preguntas frecuentes
+ ¿La negrita funciona en apps de chat como WhatsApp o Discord? ＋ Sí: la negrita es parte de los caracteres, así que las burbujas de chat la conservan sin necesidad de sintaxis de formato.
+ ¿Puedo mezclar negrita con chino o emojis? ＋ Sí. El chino y los emojis no tienen forma en negrita y pasan sin cambios mientras las partes latinas se ponen en negrita; el texto mixto funciona bien.
+ ¿Puedo usar caracteres en negrita en hashtags? ＋ Mejor no. Los hashtags coinciden con letras normales; un #Negrita estilizado no se indexa ni es clicable. Deja los hashtags en caracteres ordinarios.
+ ¿Los lectores de pantalla manejan bien los caracteres en negrita? ＋ Regular: pueden anunciar 𝗕 como «B matemática sans bold» en vez de solo B. Pon en negrita una o dos palabras como máximo, y deja en texto plano lo que deba leerse en voz alta.
+ ¿Por qué las letras en negrita se ven como cuadros en algunos celulares? ＋ A las fuentes del dispositivo que recibe le faltan los glifos del bloque matemático; es raro, pero pasa sobre todo en sistemas muy antiguos. Quien envía no puede arreglarlo: si ocurre, reenvía en texto plano.
+ ¿La negrita sobrevive al pegar en Word o Google Docs? ＋ Sí: la negrita vive en los propios caracteres, así que sobrevive a documentos, hojas de cálculo y correos. Incluso se mantiene en negrita donde el formato propio de la app se perdería.
+Prueba otro estilo
+ Tachado
+ Tacha o subraya cualquier texto bonito, incluso en chino y emojis; se dibuja en vivo al escribir y se copia con un toque. Ojo: el contador casi se duplica.
+ Números
+ Números bonitos: negrita, contorno, monoespaciada, circulares ① y burbuja ➊. Se ven en vivo al escribir y se copian con un toque, para años y listas.
+ Cursiva
+ ℋℯ𝓁𝓁ℴ — convierte texto en cursiva fluida como esta. 180+ estilos, vista en vivo, copia en un toque. Gratis.
+ Cool
+ Letras cool para copiar y pegar: negrita gruesa con un rayo ⚡, alas de estrellas ★彡 o corchetes 『』. Gratis en tu navegador: escribe, compara y copia.
+ Itálica
+ Texto itálico para copiar y pegar en cualquier parte: itálica serif clásica y sans limpia, con vista previa al instante para bios, captions y chats.

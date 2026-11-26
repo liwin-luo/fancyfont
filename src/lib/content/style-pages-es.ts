@@ -12,7 +12,7 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
       h1: "Generador de letras cursivas",
       title: "Generador de letras cursivas — script, negrita y adornos",
       description:
-        "Letras cursivas bonitas: script claro, script en negrita y adornos con ♡ y ✧. Se dibujan en vivo al escribir y se copian con un toque, para bios y apodos.",
+        "ℋℯ𝓁𝓁ℴ — convierte texto en cursiva fluida como esta. 180+ estilos, vista en vivo, copia en un toque. Gratis.",
       intro: [
         "Escribe una palabra, un nombre o una frase corta aquí abajo y las versiones cursivas aparecen en todas las tarjetas en tiempo real. Toca para copiar: sin archivos de fuente, sin registro, sin límites.",
         "Estas «letras cursivas» no son fuentes: son caracteres Unicode del bloque de Símbolos Alfanuméricos Matemáticos que por casualidad parecen escritos a mano. Como son texto común, el estilo sobrevive a cualquier copiar y pegar en apodos, bios y firmas.",
@@ -30,6 +30,16 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
           "Como cada letra necesita su glifo correspondiente, la cursiva solo cubre de la A a la Z. El chino, el japonés y el árabe no tienen formas estilizadas en Unicode; por eso esos apodos se adornan con marcos de símbolos en su lugar.",
         ],
       },
+      extraSections: [
+        {
+          heading: "Cursiva para firmas y dedicatorias",
+          paragraphs: [
+            "En español la cursiva vive en las dedicatorias: el libro prestado, el regalo del amigo secreto, la carta de diciembre. La misma gramática funciona en digital: la firma corta bajo el estado de WhatsApp, el nombre al pie de la foto, la frase favorita en la bio — 𝓈𝒾𝓃 𝓅𝓇𝒾𝓈𝒶 𝓎 𝓈𝒾𝓃 𝓅𝒶𝓊𝓈𝒶 cabe completa porque ninguna palabra lleva tilde.",
+            "Si la frase lleva tilde («así», «aquí», «Sofía»), recuerda el límite del alfabeto: la cursiva de Unicode no trae tildes, así que la palabra acentuada va en texto normal y el adorno cursivo la rodea — «✎ Sofía» conserva la ortografía perfecta y el aire manuscrito lo pone el símbolo. Es el mismo truco de las firmas reales: lo ornamental va aparte de lo que debe leerse impecable.",
+          ],
+          examples: ["𝓢𝓸𝓯𝓲𝓪", "𝓈𝒾𝓃 𝓅𝓇𝒾𝓈𝒶 𝓎 𝓈𝒾𝓃 𝓅𝒶𝓊𝓈𝒶", "𝓛𝓾𝓼 ✧"],
+        },
+      ],
       faq: [
         {
           q: "¿Dónde puedo pegar texto cursivo?",
@@ -55,6 +65,14 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
           q: "¿El generador es gratis? ¿Necesito una cuenta o instalar una fuente?",
           a: "Gratis, sin registro y sin nada que instalar: las letras cursivas son caracteres Unicode, no archivos de fuente. El estilo viaja dentro del propio texto copiado.",
         },
+        {
+          q: "¿Sirve la cursiva para firmar documentos?",
+          a: "No: esta cursiva es decorativa — caracteres Unicode bonitos para bios, estados y dedicatorias. Tu firma legal sigue siendo la de siempre: bancos y contratos no aceptan caracteres estilizados como firma. Para WhatsApp y las redes, adelante.",
+        },
+        {
+          q: "¿Cómo escribo «Sofía» o «así» en cursiva sin perder la tilde?",
+          a: "La cursiva de Unicode no trae tildes: «Sofía» convertida queda «Sofia» estilizada — en apodos es lo aceptado. Si la tilde te importa, deja el nombre en texto normal y rodealo de adornos: «✎ Sofía ✎» conserva la ortografía intacta con el mismo aire manuscrito.",
+        },
       ],
     },
   },
@@ -64,7 +82,7 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
       h1: "Generador de texto en negrita",
       title: "Generador de texto en negrita — sans, cursiva e itálica",
       description:
-        "Letras bonitas en negrita de verdad: clásica, sans, cursiva e itálica. Se ven en vivo al escribir y se copian con un toque, para bios y chats.",
+        "𝐁𝐨𝐥𝐝 — texto grueso que sobrevive en cualquier app. 180+ estilos, vista en vivo, copia en un toque. Gratis.",
       intro: [
         "La mayoría de las apps de chat no permiten poner en negrita una sola palabra; aquí los caracteres ya nacen en negrita, así que el énfasis sobrevive a cualquier pegado.",
         "Tienes cuatro grosores para elegir: negrita clásica, negrita sans limpia, negrita cursiva e itálica. Los dígitos también tienen su versión en negrita, así que fechas y números funcionan.",
@@ -116,7 +134,7 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
       h1: "Generador de letras góticas",
       title: "Generador de letras góticas — blackletter Old English",
       description:
-        "Letras góticas bonitas estilo Old English: dos grosores de fraktur, en vivo al escribir y copia con un toque, para nombres gamer y firmas oscuras.",
+        "𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur como esta, en vivo desde tu texto. 180+ estilos, copia en un toque. Gratis.",
       intro: [
         "La gótica (fraktur o blackletter) es la letra de las cabeceras de periódicos antiguos y de los logos de bandas de metal. Escribe una palabra y los dos grosores se dibujan en vivo; toca una tarjeta para copiar.",
         "Combínala con adornos de ☠ o ⚔ y tienes un apodo oscuro listo para usar. Solo letras latinas: los demás alfabetos pasan sin cambios.",
@@ -238,6 +256,16 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
           "Las combinaciones de adornos usan caracteres de la misma familia de ancho, así que el ritmo se mantiene parejo en vez de volverse ruidoso, como pasa con los emojis puestos al azar.",
         ],
       },
+      extraSections: [
+        {
+          heading: "ｅｓｔｅｔｉｃａ: fullwidth en textos con tildes",
+          paragraphs: [
+            "El fullwidth ＶＡＰＯＲＷＡＶＥ sorprende al español con una regla: solo trae la A a la Z sin tildes — «ｍｕｓｉｃａ» existe, pero la forma con tilde no está en el bloque. La solución de las bios estéticas en español es la mezcla por capas: la palabra decorativa va fullwidth sin tilde (el look manda) y las palabras acentuadas de la frase van en texto normal.",
+            "El otro truco local: los adornos finos ✧・｡ﾟ son neutrales de idioma y no pelean con ninguna tilde, así que son la única decoración recomendada cuando la bio lleva palabras como «imaginación» o «código». El fullwidth nació para el ancho japonés — por eso brilla alternando palabras estéticas con texto normal acentuado: ｄｒｅａｍｓ ✧ ｎｏｃｈｅ ✧ México.",
+          ],
+          examples: ["ｅｓｔｅｔｉｃａ", "ｖｉｂｒａｓ ✧ ｎｏｃｈｅ", "ｍｕｓｉｃａ ・｡ﾟ"],
+        },
+      ],
       faq: [
         {
           q: "¿Cuántos caracteres cuenta cada letra fullwidth?",
@@ -263,6 +291,14 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
           q: "¿Necesito descargar una fuente vaporwave?",
           a: "No: las letras fullwidth son caracteres Unicode estándar, no archivos de fuente. No hay nada que instalar ni cuenta que crear; el aspecto viaja con el texto copiado.",
         },
+        {
+          q: "¿Por qué «ｅｓｔéｔｉｃａ» no existe en fullwidth?",
+          a: "Porque el bloque de Formas Fullwidth solo cubre la A a la Z sin tildes: la «é» no tiene versión ensanchada. La costumbre en las bios es «ｅｓｔｅｔｉｃａ» sin tilde, o «estética» en texto normal cuando la palabra va dentro de una frase que se lee entera.",
+        },
+        {
+          q: "¿Qué estilos combinan bien con tildes y eñes?",
+          a: "Ninguna letra estilizada trae tildes ni ñ — la regla es la misma para cursiva, gótica y fullwidth. Lo que sí combina es rodear el texto acentuado con adornos neutrales: ✧ y ｡ﾟ alrededor de «imaginación» mantienen la ortografía intacta y el estilo completo.",
+        },
       ],
     },
   },
@@ -272,7 +308,7 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
       h1: "Generador de letras tiernas",
       title: "Generador de letras tiernas — corazones, moños y ♡",
       description:
-        "Letras tiernas y bonitas: burbuja, cursiva y circulares con adornos ♡ ୨୧ ✿. Se ven en vivo al escribir y se copian con un toque, para nombres suaves.",
+        "🅒🅤🅣🅔 — letras suaves y redondas para bios y apelidos. 180+ estilos, copia en un toque. Gratis.",
       intro: [
         "Letras burbuja, corazones, moños y corchetes suaves: todo el kit dulce en una sola página. Escribe un nombre y cada estilo y combinación se dibuja en vivo; toca para copiar.",
         "Las combinaciones decoradas envuelven el estilo ganador en un par de símbolos: ♡Dulce♡. Guarda varias variantes y cambia según tu estado de ánimo.",

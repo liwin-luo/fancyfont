@@ -12,7 +12,7 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
       h1: "Generador de fuentes para Instagram",
       title: "Generador de fuentes para Instagram — nombre 30 y bio 150",
       description:
-        "Fuentes bonitas para Instagram: 𝓈𝓊𝓃𝓈ℯ𝓉, ｖａｐｏｒｗａｖｅ y más, en vivo al escribir y copia con un toque. Nombre 30 y bio 150; el @usuario queda plano.",
+        "Ⓘⓝⓢⓣⓐ — letras fancy para tu bio y captions de Instagram. 180+ estilos Unicode, vista en vivo, copia en un toque. Gratis.",
       platform: "Instagram",
       intro: [
         "El nombre visible y la bio de Instagram aceptan caracteres Unicode con estilo: 𝓈𝓊𝓃𝓈ℯ𝓉 y ｖａｐｏｒｗａｖｅ son clásicos de IG. Escribe abajo, mira la vista previa y toca para copiar.",
@@ -29,12 +29,22 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
         "Texto de Stories/Reels: usa el sistema de fuentes de la app — no tiene que ver con los estilos de caracteres",
         "Hashtags: los caracteres con estilo rompen la coincidencia de la etiqueta — deja los tags planos",
       ],
-      examples: ["𝓈𝓊𝓃𝓈ℯ𝓉", "ｖａｐｏｒｗａｖｅ", "♡reina♡", "⋆t_r_a_v_e_l⋆", "ᴍɪʟᴋ ᴛᴇᴀ"],
+      examples: ["𝓈𝓊𝓃𝓈ℯ𝓉", "ｖａｐｏｒｗａｖｅ", "♡reina♡", "⋆t_r_a_v_e_l⋆", "ᴍɪʟᴋ ᴛᴇᴀ", "✦Sofía✦", "𝐒𝐚𝐧𝐭𝐢𝐚𝐠𝐨"],
       steps: [
         "Abre Instagram → Editar perfil → Nombre o Bio.",
         "Genera candidatas aquí: cursiva y fullwidth son los clásicos de IG.",
         "Pega y revisa los contadores de 30/150 caracteres.",
         "Después de guardar, búscate una vez: deja una versión plana en la bio para que te encuentren.",
+      ],
+      extraSections: [
+        {
+          heading: "Tildes y eñes: cómo escribir Sofía, José y Muñoz con estilo",
+          paragraphs: [
+            "El detalle que nadie te cuenta: las letras con estilo de Unicode (cursiva, negrita, gótica) solo cubren la A a la Z, sin tildes ni eñes. Si conviertes «Sofía» a cursiva, la tilde se cae; «Muñoz» se queda sin eñe, porque la ñ no existe en ningún bloque de letras estilizadas.",
+            "Tres salidas que sí funcionan: el @usuario va plano de todas formas, así que el problema solo existe en el nombre visible y la bio. Ahí puedes dejar el texto normal con adornos — «✦Sofía✦» conserva la tilde intacta y se ve igual de decorado; aceptar el apodo sin tilde («Sofia», «Jose»), que es lo habitual en nicks; o mezclar: nombre estilizado sin tilde (𝐒𝐚𝐧𝐭𝐢𝐚𝐠𝐨) y la versión completa en la bio, donde la ortografía sí se lee perfecta.",
+          ],
+          links: [{ slug: "cursive-fonts", label: "Letras cursivas" }],
+        },
       ],
       faq: [
         {
@@ -61,6 +71,14 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
           q: "¿Esta herramienta de fuentes para Instagram es gratis?",
           a: "Sí: gratis, sin registro y sin nada que instalar ni que conectar a tu cuenta. Copias los caracteres aquí y los pegas tú mismo en Instagram.",
         },
+        {
+          q: "¿Por qué «Sofía» pierde la tilde cuando la paso a cursiva?",
+          a: "Porque el alfabeto estilizado de Unicode solo trae la A a la Z: la «í» con tilde no tiene versión cursiva, ni negrita, ni gótica. El generador entrega la «i» estilizada y la tilde se queda fuera. Para nombres con tilde, texto normal con adornos (✦Sofía✦) o la forma sin tilde.",
+        },
+        {
+          q: "¿Se ven igual las fuentes en México, Argentina y España?",
+          a: "Sí: los caracteres Unicode se renderizan igual en todos los países — lo que manda es el teléfono y la versión de la app, no el país. Como en Latinoamérica hay muchos Android de gama media, prueba tu nombre en un teléfono así antes de quedártelo: cursiva, negrita y marcos comunes (♡ ★ ꧁꧂) funcionan en casi todos.",
+        },
       ],
     },
   },
@@ -70,7 +88,7 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
       h1: "Generador de fuentes para TikTok",
       title: "Generador de fuentes para TikTok — apodo ~24 y bio ~80",
       description:
-        "Fuentes bonitas para TikTok: ꧁marcos꧂, 𝓈𝓊𝓃𝓈ℯ𝓉 y más, en vivo al escribir y copia con un toque. Apodo de unos 24 y bio de unos 80; el @handle queda plano.",
+        "𝗧𝗶𝗸𝗧𝗼𝗸 — letras que destacan en captions y bios. 180+ estilos, vista en vivo, copia en un toque. Gratis.",
       platform: "TikTok",
       intro: [
         "Los apodos de TikTok aceptan caracteres Unicode con estilo, y la bio recibe la mayoría también. Escribe tu apodo abajo — marcos gamer, cursiva, fullwidth — y toca para copiar.",
@@ -93,6 +111,16 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
         "Genera candidatas aquí y guarda dos o tres con estrella.",
         "Pega en el campo de nombre y vigila el contador.",
         "Guarda y mira tu perfil desde otro dispositivo para revisar el renderizado.",
+      ],
+      extraSections: [
+        {
+          heading: "Fandoms y bios: cómo se estiliza TikTok en español",
+          paragraphs: [
+            "La bio de TikTok en español tiene su propia gramática: separadores finos tipo ⋆｡°✩, el alias en versalitas, una línea de ciudad o de fandom, y los hashtags al final siempre planos. Con unos 80 caracteres, cada símbolo cuenta: dos separadores y una palabra estilizada ya son una bio completa.",
+            "El apodo (unos 24) es territorio de cursiva o de marcos suaves ꧁꧂, con una regla local: si tu nombre lleva tilde («Sebastián», «Romina»), la va a perder al estilizarse — las letras con estilo no traen tildes. Usa el apodo sin tilde y guarda la versión completa para la bio, o adorna el texto normal: ⋆Romina⋆.",
+          ],
+          links: [{ slug: "cursive-fonts", label: "Letras cursivas" }],
+        },
       ],
       faq: [
         {
@@ -119,6 +147,14 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
           q: "¿Cada cuánto puedo cambiar mi apodo de TikTok?",
           a: "Los cambios de apodo tienen límite de frecuencia: un guardado fallido puede dejarte bloqueado un rato. Decide aquí primero, guarda dos candidatas con estrella y pega solo aquella en la que realmente confíes.",
         },
+        {
+          q: "¿Por qué «Sebastián» se convierte en «Sebastian» estilizado?",
+          a: "Las letras con estilo de Unicode solo cubren la A a la Z: no existe la cursiva de «á», ni de la ñ. Al convertir, la tilde se cae. Para un apodo con tilde, adorna el texto normal (⋆Sebastián⋆) o usa la forma sin tilde, que es lo corriente en los nicks.",
+        },
+        {
+          q: "¿Qué estilos pegan más en las bios de TikTok en español?",
+          a: "Los que no fallan en teléfonos de gama media: versalitas, cursiva en negrita y separadores finos (⋆ ｡ ° ✩). Los estilos pesados con marcas combinantes pueden verse rotos justo en la parte de tu audiencia que usa Android viejo — y en TikTok eso es mucha gente.",
+        },
       ],
     },
   },
@@ -128,7 +164,7 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
       h1: "Generador de fuentes para Discord",
       title: "Letras para Discord — nombres de unos 32 caracteres",
       description:
-        "Fuentes bonitas para Discord: nombres de unos 32, apodos por servidor y mensajes de 2000. En vivo al escribir y copia con un toque; @menciones quedan planas.",
+        "𝗗𝗶𝘀𝗰𝗼𝗿𝗱 — letras para apodos de servidor y mensajes. 180+ estilos, copia en un toque. Gratis.",
       platform: "Discord",
       intro: [
         "Los nombres visibles, los apodos por servidor y los mensajes de Discord aceptan Unicode con estilo: no hace falta Nitro, porque son caracteres, no fuentes. Escribe abajo y toca para copiar.",
@@ -210,6 +246,16 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
         "Pega en el campo y guarda.",
         "Pregúntale a un contacto cómo se ve: los teléfonos Android viejos son los culpables clásicos de los cuadros.",
       ],
+      extraSections: [
+        {
+          heading: "Grupos de familia y estados: dónde brillan las fuentes",
+          paragraphs: [
+            "En Latinoamérica WhatsApp es la casa digital de la familia: los grupos de «Familia Pérez» son instituciones, y ahí las fuentes hacen magia — «✦Familia Pérez✦» para el grupo de los abuelos, «𝐋𝐨𝐬 𝐏𝐚𝐧𝐚𝐬» para el partido de los domingos. Como solo el administrador edita el nombre del grupo, elígelo con calma: los grupos de trabajo y de escuela piden texto plano.",
+            "Los estados de 24 horas también aceptan texto con estilo, y la Info de unos 139 caracteres es el lugar perfecto para una frase que lleve tildes — ahí el texto normal con adornos gana: «✧ Sin prisa, sin pausa ✧» conserva la ortografía intacta y se lee bien en cualquier teléfono.",
+          ],
+          links: [{ slug: "cursive-fonts", label: "Letras cursivas" }],
+        },
+      ],
       faq: [
         {
           q: "¿Las fuentes bonitas funcionan en los mensajes de WhatsApp?",
@@ -234,6 +280,14 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
         {
           q: "¿Los lectores de pantalla pueden leer nombres de WhatsApp con estilo?",
           a: "Lo intentan, pero 𝓂𝒾𝓁𝓀 𝓉𝑒𝒶 puede salir como una lista de nombres de letras «script». Reserva el estilo para el nombre de perfil y la Info; los mensajes que deban entenderse, escríbelos en texto ordinario.",
+        },
+        {
+          q: "¿Puedo poner tildes y eñes en un nombre con estilo?",
+          a: "Las letras estilizadas (cursiva, negrita, gótica) solo cubren la A a la Z: «José» pasa a ser «Jose» estilizado y «Muñoz» se queda sin eñe. La solución clásica es texto normal con adornos — «✦José✦» conserva todo y se ve igual de decorado.",
+        },
+        {
+          q: "¿Cambiar el nombre del grupo por uno con estilo rompe algo?",
+          a: "No: el nombre del grupo es solo texto visible — las menciones, los mensajes antiguos y los silenciados siguen igual. Único consejo: en grupos grandes avisa antes de redecorar, que siempre hay alguien que pregunta qué pasó.",
         },
       ],
     },
@@ -268,6 +322,16 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
         "Pega la primera candidata; si el filtro la rechaza, usa la de respaldo.",
         "Arma squad y pide a un compañero que revise tu nombre en la lista.",
       ],
+      extraSections: [
+        {
+          heading: "Clanes, tildes y el filtro del juego",
+          paragraphs: [
+            "La cultura de clanes de Free Fire en Latinoamérica tiene su propio código: etiqueta entre corchetes y nombre estilizado — «[𝐌𝐅] 𝗦𝗛𝗔𝗗𝗢𝗪», «༺𝘴𝘰𝘤𝘪𝘦𝘥𝘢𝘥༻». Con unos 6–12 caracteres de nick, la etiqueta y el nombre compiten por espacio: muchos jugadores llevan la etiqueta completa en el Discord del clan y reservan el nick para el estilo.",
+            "Dos avisos de la región: primero, las letras estilizadas no traen tildes ni eñes — los nicks de FF van sin tilde de fábrica, y si el tilde te importa, este no es el lugar. Segundo, tras cada actualización el filtro de caracteres se ajusta: un nombre que ayer entraba puede rechazarse hoy. Guarda aquí dos candidatas con estrella para tener repuesto cuando eso pase.",
+          ],
+          links: [{ slug: "game-name-generator", label: "Nombres para juegos" }],
+        },
+      ],
       faq: [
         {
           q: "¿Me pueden banear por un nombre con estilo?",
@@ -280,6 +344,14 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
         {
           q: "¿Los nombres de torneo permiten estilos?",
           a: "No: los nombres registrados en competencias siguen las reglas del torneo, normalmente letras y dígitos planos. Deja los estilos para tu ID de emparejamiento.",
+        },
+        {
+          q: "¿Puedo usar ñ o tildes en mi nick de Free Fire?",
+          a: "El campo acepta texto normal con ñ y tildes, pero los alfabetos estilizados no las incluyen: «Sofía» convertida pasa a «Sofia» estilizada. En FF lo normal es el nick sin tilde; si la ortografía te importa, déjala para el nombre del clan en Discord y decora el nick plano con marcos ꧁꧂.",
+        },
+        {
+          q: "Tras una actualización mi nombre dejó de validar, ¿qué hago?",
+          a: "Pasa seguido: los parches ajustan la lista blanca de caracteres y algún símbolo que entraba deja de entrar. No es baneo ni error tuyo. Genera dos candidatas nuevas con marcos comunes (꧁꧂ ༺༻ ★) y cambia cuando el juego lo permita — el cambio cuesta diamantes, así que valida bien la primera vez.",
         },
       ],
     },
@@ -315,6 +387,16 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
         "Si el filtro la rechaza, prueba la siguiente — no discutas con la whitelist.",
         "Pide a un compañero que confirme cómo se ve tu ID en la lista.",
       ],
+      extraSections: [
+        {
+          heading: "Chidos, pro o guapos: el mismo nick en cada país",
+          paragraphs: [
+            "El español juega en todo el continente y cada país busca lo mismo con otra palabra: en México son «nombres chidos para juegos», en Argentina «nombres pro», en Colombia «nombres gamer con símbolos», en España «nombres guapos» — y todos terminan necesitando lo mismo: ꧁ ꧂, versalitas y una palabra corta que sobreviva al filtro del juego.",
+            "Lo que sí cambia por región es el peso de cada juego: Free Fire manda en Latinoamérica, Roblox entre los más chicos, y el esports de PC pide nicks planos por regla de torneo. Diseña el nick para el juego más estricto de tu rotación y los demás lo aceptarán sin quejarse.",
+          ],
+          links: [{ slug: "free-fire-name-generator", label: "Nombres de Free Fire" }],
+        },
+      ],
       faq: [
         {
           q: "¿Por qué algunos juegos rechazan nombres con estilo?",
@@ -339,6 +421,14 @@ export const platformPagesEs: Record<string, { [L in Locale]?: PlatformPageCopy 
         {
           q: "¿Qué estilos quedan bien en juegos anime o bonitos?",
           a: "Marcos suaves — ♡nombre♡, ✿nombre✿, versalitas — combinan mejor con ese arte que las pilas pesadas de shooter. Validan igual que cualquier otro carácter; la diferencia es puramente estética.",
+        },
+        {
+          q: "¿Los símbolos funcionan igual en todos los juegos?",
+          a: "No: los juegos móviles suelen ser flexibles (Free Fire y Roblox aceptan los marcos comunes), mientras que varios títulos de PC con matchmaking validan con lista blanca estricta. Regla práctica: arma el nick aquí y pruébalo en el juego más estricto que juegues antes de gastar tarjetas de cambio.",
+        },
+        {
+          q: "¿Cómo escribo un nick con tilde, como «Ángel» o «Josué»?",
+          a: "Los alfabetos estilizados solo cubren la A a la Z sin tildes: «Ángel» pasa a «Angel» estilizado. En los IDs eso va de fábrica — casi nadie lleva tilde en el nick. Si el tilde es parte de tu marca, déjalo en la bio o el perfil social en texto normal, que ahí sí se conserva.",
         },
       ],
     },

@@ -1,0 +1,43 @@
+URL: /pt-br/guia/name-length-limits
+TITLE: Limites de Caracteres por Plataforma: TikTok, IG e mais
+H1: Limites de Caracteres para Nomes, Plataforma por Plataforma
+---
+Início 
+ → Guias 
+ → Limites de caracteres 
+Limites de Caracteres para Nomes, Plataforma por Plataforma
+📏 
+Publicado em 2026.11.07 · Atualizado em 2026.11.07
+Nesta página
+ A consulta rápida 
+ Duas pegadinhas de contagem 
+ Quando você estoura o limite 
+ Caracteres estilizados não aumentam o comprimento visível (uma letra troca por um caractere), mas molduras decorativas aumentam — 1–2 símbolos por lado. Plataformas apertadas pedem um plano de decoração que caiba no teto.
+ A tabela abaixo reúne os valores mais comuns. As regras mudam com o tempo, os números são “aproximados” e o contador ao vivo da caixa de texto é sempre o juiz final.
+ A consulta rápida
+ Plataforma Limite do nome (aprox.) Dica de decoração 
+ Instagram Nome 30 / Bio 150 Nome para o estilo, Bio para uma linha de busca em texto simples 
+ WhatsApp Cerca de 25 (Recado ~139) Molduras finas ━ ✧ cabem no campo apertado 
+ TikTok Cerca de 24 (Bio ~80) Molduras de um símbolo só ✧ ⋆ deixam espaço para o texto 
+ Discord Cerca de 32 (nome de exibição) Espaço para molduras duplas ꧁༺༻꧂ 
+ Roblox 3–20 no nome de exibição A validação é rígida — glifos simples passam mais vezes 
+ Free Fire Aprox. 6–12 IDs de duas letras + ꧁꧂ encaixam perfeito; conte antes 
+ Shooters em geral Cerca de 5–16 Conte primeiro; a moldura consome quase metade do teto 
+ Telegram Cerca de 64 O mais generoso — cabe qualquer coisa 
+Duas pegadinhas de contagem
+ ■ Marcas de combinação contam: riscado/zalgo adicionam 1–4 símbolos invisíveis por caractere visível — o contador dobra e campos rígidos estouram. 
+ ■ A contagem de fullwidth varia: a maioria das plataformas conta um por letra, algumas contam a largura de exibição como dois — observe o contador depois de colar. 
+Quando você estoura o limite
+ Encurte o texto, não a decoração — a moldura é o coração do estilo. Um ꧁starlight꧂ que não cabe vira ꧁star꧂, o que é melhor do que cair no texto simples.
+ Quer um nome igual em todas as plataformas? Projete para o jogo mais rígido que você joga e os outros se encaixam sozinhos. 
+Perguntas frequentes
+ Onde estão os números oficiais? ＋ Na central de ajuda de cada plataforma. Esta tabela reúne valores “aproximados” mantidos pela comunidade — o contador da caixa de texto nunca mente.
+ Por que minha contagem difere da de um amigo? ＋ A contagem de marcas de combinação varia: algumas plataformas contam cada marca, outras agrupam em clusters. Confie no contador onde você colar.
+Experimente
+ Números estilizados
+ Decorações numeradas e curtas.
+ Texto riscado
+ Veja como marcas invisíveis dobram a contagem.
+ Fortnite
+ Abra e experimente enquanto lê.
+← Guias

@@ -10,10 +10,10 @@ import { legalContent } from "@/lib/content/legal";
 import { guidesFor, getGuide, guidePath, guideBase } from "@/lib/guides";
 import { getPlatformPageFor, platformPages } from "@/lib/platform-pages";
 import { getStylePageFor, stylePages } from "@/lib/style-pages";
-import { pageMetadata } from "@/lib/metadata";
-import { localePath, ACTIVE_LOCALES, type Locale } from "@/lib/i18n";
+import { pageMetadata, withAsciiKeyword } from "@/lib/metadata";
+import { localePath, ACTIVE_LOCALES, defaultLocale, type Locale } from "@/lib/i18n";
 import { JsonLd, Breadcrumbs } from "@/components/sections";
-import { breadcrumbJsonLd } from "@/lib/schema";
+import { articleId, breadcrumbJsonLd, guideHubId } from "@/lib/schema";
 import Link from "next/link";
 import { getUi } from "@/lib/ui-strings";
 
@@ -38,6 +38,9 @@ function ogForPage(slug: string, art?: string): { ogImage?: string } {
 }
 
 export async function slugMetadata(locale: Locale, slug: string) {
+  // EN 页的 description 若缺 ASCII 主关键词(文案以花体字形开头时),由 slug 短语补齐。
+  const phrase = slug.replace(/-/g, " ");
+  const desc = (d: string) => (locale === defaultLocale ? withAsciiKeyword(d, phrase) : d);
   const stylePage = getStylePageFor(slug, locale);
   if (stylePage) {
     const copy = stylePage.copy[locale]!;
@@ -45,7 +48,7 @@ export async function slugMetadata(locale: Locale, slug: string) {
     return pageMetadata(
       locale,
       `/${slug}/`,
-      { title: copy.title, description: copy.description },
+      { title: copy.title, description: desc(copy.description) },
       siblings,
       undefined,
       ogForPage(slug, stylePage.theme?.art),
@@ -57,7 +60,7 @@ export async function slugMetadata(locale: Locale, slug: string) {
   return pageMetadata(
     locale,
     `/${slug}/`,
-    { title: copy.title, description: copy.description },
+    { title: copy.title, description: desc(copy.description) },
     platformPageLocales(platformPage),
     undefined,
     ogForPage(slug, platformPage.theme?.art),
@@ -86,6 +89,22 @@ export function GuideIndexPage({ locale }: { locale: Locale }) {
   const accent = ["bg-pop-yellow", "bg-pop-pink text-paper", "bg-pop-blue text-paper", "bg-pop-green text-paper"];
   return (
     <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
+      <JsonLd
+        data={{
+          // 指南 hub 作为 CollectionPage:hasPart 反向引用每篇指南的 Article @id,
+          // 与指南页的 isPartOf 构成双向实体图。
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": guideHubId(locale),
+          name: ui.guideIndex.h1,
+          description: ui.guideIndex.intro,
+          hasPart: guides.map((guide) => ({
+            "@type": "Article",
+            "@id": articleId(locale, guide.slug),
+            headline: guide.h1,
+          })),
+        }}
+      />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: ui.breadcrumb.home, path: localePath(locale, "/") },
@@ -172,7 +191,13 @@ export function guideParams(locale: Locale): { slug: string }[] {
 
 /** 法务/信息页。 */
 export function LegalPage({ locale, kind }: { locale: Locale; kind: "about" | "contact" | "privacy" | "terms" }) {
-  return <ProsePageTemplate locale={locale} content={legalContent[locale][kind]} />;
+  return (
+    <ProsePageTemplate
+      locale={locale}
+      content={legalContent[locale][kind]}
+      jsonLd={kind === "about" ? organizationJsonLd() : undefined}
+    />
+  );
 }
 
 export function legalMetadata(locale: Locale, kind: "about" | "contact" | "privacy" | "terms") {
@@ -186,6 +211,7 @@ export function legalMetadata(locale: Locale, kind: "about" | "contact" | "priva
   });
 }
 
+import { organizationJsonLd } from "@/lib/schema";
 import { siteName } from "@/lib/site";
 
 /** 404 页。 */
@@ -224,26 +250,26 @@ const HOME_SEO: Record<Locale, { title: string; description: string }> = {
   en: {
     title: `Fancy Font Generator — ${textStyles.length} Styles & ${cjkStyles.length} Nickname Frames`,
     description:
-      `Type once: ${textStyles.length} fancy font styles for letters & numbers plus ${cjkStyles.length} nickname decorations. Update as you type, copy in one tap. Runs locally — nothing uploaded.`,
+      `ℱ𝒶𝓃𝒸𝔂 — type once, get ${textStyles.length} fancy font styles for letters & numbers plus ${cjkStyles.length} nickname frames. Live preview, one-tap copy. Free, local.`,
   },
   "zh-cn": {
     title: `花式字体生成器 — ${textStyles.length} 种字体样式 + ${cjkStyles.length} 种昵称装饰`,
     description:
-      `输入即出结果:${textStyles.length} 种英文字体样式、${cjkStyles.length} 种中文昵称装饰,实时预览、一键复制。浏览器本地转换,文本不上传,免注册。`,
+      `ℱ𝒶𝓃𝒸𝔂 —— 输入即出 ${textStyles.length} 种字体样式 + ${cjkStyles.length} 种中文装饰,实时预览,一键复制。免费免安装,纯本地。`,
   },
   es: {
     title: `Generador de letras bonitas — ${textStyles.length} estilos y ${cjkStyles.length} marcos`,
     description:
-      `Escribe una vez: ${textStyles.length} estilos fancy para letras y números y ${cjkStyles.length} marcos para apodos. Se actualizan al escribir, copia en un toque. Todo local en tu navegador.`,
+      `ℱ𝒶𝓃𝒸𝔂 — escribe una vez: ${textStyles.length} estilos fancy para letras y números y ${cjkStyles.length} marcos para apodos. Copia en un toque. Gratis y local.`,
   },
   "pt-br": {
     title: `Gerador de letras diferentes — ${textStyles.length} estilos e ${cjkStyles.length} molduras`,
     description:
-      `Digite uma vez: ${textStyles.length} estilos fancy para letras e números e ${cjkStyles.length} molduras para apelidos. Atualizam ao digitar, copie num toque. Tudo local no navegador.`,
+      `ℱ𝒶𝓃𝒸𝔂 — digite uma vez: ${textStyles.length} estilos fancy para letras e números e ${cjkStyles.length} molduras para apelidos. Copie num toque. Grátis e local.`,
   },
   de: {
     title: `Zierfont Generator — ${textStyles.length} Stile & ${cjkStyles.length} Nickname-Rahmen`,
-    description: `Einmal tippen: ${textStyles.length} Zierfonts für Buchstaben & Zahlen plus ${cjkStyles.length} Nickname-Dekorationen. Live-Vorschau, ein Tipp zum Kopieren. Läuft lokal — nichts wird hochgeladen.`,
+    description: `ℱ𝒶𝓃𝒸𝔂 — einmal tippen: ${textStyles.length} Zierfonts für Buchstaben & Zahlen plus ${cjkStyles.length} Nickname-Dekorationen. Live-Vorschau, ein Tipp zum Kopieren. Gratis, lokal.`,
   },
 };
 

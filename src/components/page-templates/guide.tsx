@@ -14,7 +14,7 @@ import { HeaderBand, SquiggleDivider } from "@/components/illustrations";
 import { guidePath, type GuideDef, type GuideImage } from "@/lib/guides";
 import { parseInlineLinks } from "@/lib/inline-links";
 import { localePath, type Locale } from "@/lib/i18n";
-import { breadcrumbJsonLd, workMeta } from "@/lib/schema";
+import { articleId, breadcrumbJsonLd, guideHubId, workMeta } from "@/lib/schema";
 import { getUi } from "@/lib/ui-strings";
 
 /** 每篇指南的插图表情(竞品式分区图标,新粗野贴纸呈现)。 */
@@ -63,6 +63,9 @@ export function GuidePageTemplate({ locale, guide }: { locale: Locale; guide: Gu
         data={{
           "@context": "https://schema.org",
           "@type": "Article",
+          // 实体图:本篇挂到指南 hub 下,publisher 引用全局 Organization。
+          "@id": articleId(locale, guide.slug),
+          isPartOf: { "@id": guideHubId(locale) },
           headline: guide.h1,
           description: guide.description,
           ...workMeta(),
@@ -97,6 +100,21 @@ export function GuidePageTemplate({ locale, guide }: { locale: Locale; guide: Gu
         {ui.datePublished} {formatDate(guide.published)} · {ui.dateUpdated} {formatDate(guide.updated)}
       </p>
       <SquiggleDivider className="mt-4" />
+
+      {guide.sections.length >= 3 ? (
+        <nav aria-label={ui.sections.toc} className="mt-4 text-sm">
+          <p className="font-black">{ui.sections.toc}</p>
+          <ol className="mt-2 list-decimal space-y-1 pl-5 text-ink-soft">
+            {guide.sections.map((section) => (
+              <li key={section.heading}>
+                <a href={`#sec-${section.heading}`} className="hover:underline">
+                  {section.heading}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      ) : null}
 
       <article>
         {guide.intro.map((paragraph) => (

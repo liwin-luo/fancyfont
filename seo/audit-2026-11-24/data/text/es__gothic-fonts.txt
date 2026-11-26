@@ -1,0 +1,68 @@
+URL: /es/gothic-fonts
+TITLE: Generador de letras góticas — blackletter Old English
+H1: Generador de letras góticas
+---
+Inicio 
+ → Estilos de letra 
+ → Gótica 
+Generador de letras góticas
+La gótica (fraktur o blackletter) es la letra de las cabeceras de periódicos antiguos y de los logos de bandas de metal. Escribe una palabra y los dos grosores se dibujan en vivo; toca una tarjeta para copiar.
+ Combínala con adornos de ☠ o ⚔ y tienes un apodo oscuro listo para usar. Solo letras latinas: los demás alfabetos pasan sin cambios.
+ Tu texto Caballero 9 /120 caracteres 
+Buscar estilos… 🔍 
+Con emoji 
+ Gótica Solo letras 
+ℭ𝔞𝔟𝔞𝔩𝔩𝔢𝔯𝔬
+Gótica negrita Solo letras 
+𝕮𝖆𝖇𝖆𝖑𝖑𝖊𝖗𝖔
+Contorno Letras + números 
+ℂ𝕒𝕓𝕒𝕝𝕝𝕖𝕣𝕠
+Negrita Letras + números 
+𝐂𝐚𝐛𝐚𝐥𝐥𝐞𝐫𝐨
+Negrita tachada Letras + números 
+𝐂̶𝐚̶𝐛̶𝐚̶𝐥̶𝐥̶𝐞̶𝐫̶𝐨̶
+Con barra Cualquier carácter 
+C̸a̸b̸a̸l̸l̸e̸r̸o̸
+Glitch suave Cualquier carácter 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ Ca̽ball̂e̾ͅr̃o
+Monoespaciada Letras + números 
+𝙲𝚊𝚋𝚊𝚕𝚕𝚎𝚛𝚘
+Negrita subrayada Letras + números 
+𝐂̲𝐚̲𝐛̲𝐚̲𝐥̲𝐥̲𝐞̲𝐫̲𝐨̲
+Circulada oscura Letras + números 
+⚠ A menudo se muestra como emoji a color.
+ 🅒🅐🅑🅐🅛🅛🅔🅡🅞
+Combinaciones decorativas
+ Usando «Caballero» como ejemplo: el estilo principal envuelto en cada par decorativo. Copia y cambia el texto por el tuyo.
+ Calaveras
+ ☠ℭ𝔞𝔟𝔞𝔩𝔩𝔢𝔯𝔬☠
+ Estructura : ☠ + … + ☠
+Espadas
+ ⚔ℭ𝔞𝔟𝔞𝔩𝔩𝔢𝔯𝔬⚔
+ Estructura : ⚔ + … + ⚔
+Cómo usarlo
+ 1 Escribe tu apodo, el nombre de tu banda o una frase corta.
+2 Compara los dos grosores: el de negrita se lee mejor en tamaños chicos.
+3 Copia, pega en el campo de nombre y publica una prueba para revisar cómo se ve.
+4 Si aparecen cuadros en dispositivos viejos, cambia al grosor en negrita o a la cursiva.
+Letra de periódico hecha Unicode
+ El bloque de Símbolos Alfanuméricos Matemáticos de Unicode incluye un fraktur de la A a la Z. Su legibilidad es baja de por sí, así que limítalo a dos o tres palabras: apodos y títulos, nunca frases completas.
+ Algunas letras (C, H, I, R, Z) no tienen punto de código fraktur estándar, así que las ocupan los sustitutos decorativos de siempre: la misma convención que sigue cualquier generador.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Preguntas frecuentes
+ ¿Puedo usar letras góticas en juegos? ＋ La mayoría de los juegos acepta apodos Unicode y el blackletter suele pasar. Los juegos con validación de lista blanca pueden rechazarlo: si ves un error de «caracteres no válidos», ahí solo quedan las letras normales.
+ ¿La gótica es lo mismo que Old English? ＋ Coloquialmente sí: «letra Old English» casi siempre se refiere al blackletter fraktur, no al idioma inglés antiguo de verdad.
+ ¿Por qué algunas letras se ven distintas? ＋ Unicode solo trae glifos fraktur para parte del alfabeto; C, H, I, R y Z usan sustitutos decorativos. Todos los generadores producen el mismo resultado.
+ ¿El texto gótico ocupa más caracteres? ＋ No: es un cambio de letra por letra, así que 𝔊𝔬𝔱𝔥𝔦𝔠 cuenta igual que «gothic». Los adornos como ☠ suman sus propios caracteres, uno cada uno.
+ ¿El blackletter es legible para los lectores de pantalla? ＋ No de forma natural: suelen anunciarlo como letras «fraktur» o «matemáticas». Deja la gótica para apodos y títulos; nunca la uses en una frase que alguien necesite escuchar.
+ ¿Puedo agregar ☠ o ⚔ a un nombre gótico? ＋ Sí: son símbolos Unicode ordinarios y combinan de forma natural con el blackletter. Ambos tienen muy buen soporte, aunque algunos dispositivos muy viejos pueden seguir mostrando cuadros.
+Herramientas relacionadas
+ Zalgo
+ Texto zalgo llamativo en 3 intensidades y limpiador incluido. Se ve en vivo al escribir y se copia con un toque; lectores de pantalla y contadores sufren.
+ Cursiva
+ ℋℯ𝓁𝓁ℴ — convierte texto en cursiva fluida como esta. 180+ estilos, vista en vivo, copia en un toque. Gratis.
+ Oscura
+ Nombres oscuros para copiar y pegar: letra gótica con una calavera ☠ o espadas cruzadas ⚔. Para bios y nombres emo — no es una fuente para descargar.
+ Chicana
+ Texto de estilo chicano para copiar y pegar: gótica con un adorno por fila, más una línea script. Gratis en el navegador. No es una fuente ni un esténcil.

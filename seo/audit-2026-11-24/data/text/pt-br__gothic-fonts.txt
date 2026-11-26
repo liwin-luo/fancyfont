@@ -1,0 +1,68 @@
+URL: /pt-br/gothic-fonts
+TITLE: Gerador de Fonte Gótica — blackletter Old English
+H1: Gerador de Fonte Gótica
+---
+Início 
+ → Estilos de letra 
+ → Gótica 
+Gerador de Fonte Gótica
+A gótica (fraktur/blackletter) é a letra dos jornais antigos e dos logos de bandas de metal. Digite uma palavra e os dois pesos aparecem ao vivo — toque em um cartão para copiar.
+ Combine com decorações ☠ ou ⚔ e você tem um nickname dark pronto. Apenas letras latinas — outros alfabetos passam sem mudança.
+ Seu texto Cavaleiro 9 /120 caracteres 
+Buscar estilos… 🔍 
+Com emoji 
+ Gótica Só letras 
+ℭ𝔞𝔳𝔞𝔩𝔢𝔦𝔯𝔬
+Gótica negrito Só letras 
+𝕮𝖆𝖛𝖆𝖑𝖊𝖎𝖗𝖔
+Contorno Letras + números 
+ℂ𝕒𝕧𝕒𝕝𝕖𝕚𝕣𝕠
+Negrito Letras + números 
+𝐂𝐚𝐯𝐚𝐥𝐞𝐢𝐫𝐨
+Negrito riscado Letras + números 
+𝐂̶𝐚̶𝐯̶𝐚̶𝐥̶𝐞̶𝐢̶𝐫̶𝐨̶
+Com barra Qualquer caractere 
+C̸a̸v̸a̸l̸e̸i̸r̸o̸
+Glitch leve Qualquer caractere 
+⚠ Símbolos densos podem confundir alguns apps e leitores de tela.
+ Ca̽v͂ale̋ir̃o
+Monoespaçada Letras + números 
+𝙲𝚊𝚟𝚊𝚕𝚎𝚒𝚛𝚘
+Negrito sublinhado Letras + números 
+𝐂̲𝐚̲𝐯̲𝐚̲𝐥̲𝐞̲𝐢̲𝐫̲𝐨̲
+Circulada escura Letras + números 
+⚠ Costuma aparecer como emoji colorido.
+ 🅒🅐🅥🅐🅛🅔🅘🅡🅞
+Combinações decorativas
+ Usando “Cavaleiro” como exemplo: o estilo principal envolto em cada par decorativo. Copie e troque pelo seu texto.
+ Caveiras
+ ☠ℭ𝔞𝔳𝔞𝔩𝔢𝔦𝔯𝔬☠
+ Estrutura : ☠ + … + ☠
+Espadas
+ ⚔ℭ𝔞𝔳𝔞𝔩𝔢𝔦𝔯𝔬⚔
+ Estrutura : ⚔ + … + ⚔
+Como usar
+ 1 Digite seu nickname, o nome da banda ou uma frase curta.
+2 Compare os dois pesos — o negrito continua legível em tamanho pequeno.
+3 Copie, cole no campo de nome e publique um teste para conferir a renderização.
+4 Se aparecerem quadradinhos em aparelhos antigos, troque para o peso negrito ou para a cursiva.
+A letra dos jornais antigos virou Unicode
+ O bloco de Símbolos Alfanuméricos Matemáticos do Unicode inclui um fraktur A–Z. A legibilidade é naturalmente baixa, então limite-se a duas ou três palavras — nicknames e títulos, nunca frases inteiras.
+ Algumas letras (C, H, I, R, Z) não têm ponto de código fraktur padrão, então entram os substitutos decorativos conhecidos — a mesma convenção que todo gerador segue.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Perguntas frequentes
+ Posso usar texto gótico em jogos? ＋ A maioria dos jogos aceita nicknames Unicode, e o blackletter costuma passar. Jogos com validação por lista branca podem recusar — se aparecer erro de “caracteres inválidos”, só resta texto simples ali.
+ Gótica é a mesma coisa que Old English? ＋ No dia a dia, sim — “fonte Old English” quase sempre quer dizer blackletter fraktur, e não a língua inglesa antiga de verdade.
+ Por que algumas letras parecem diferentes? ＋ O Unicode só traz glifos fraktur para parte do alfabeto; C, H, I, R e Z usam substitutos decorativos. Todos os geradores produzem o mesmo resultado.
+ Texto gótico ocupa mais caracteres? ＋ Não — a troca é uma letra por uma, então 𝔊𝔬𝔱𝔥𝔦𝔠 conta igual a “gothic”. Decorações como ☠ adicionam caracteres próprios, um cada.
+ Blackletter é legível para leitores de tela? ＋ Não naturalmente — eles costumam anunciar as letras como “fraktur” ou “matemáticas”. Reserve a gótica para nicknames e títulos; nunca use em uma frase que alguém precise ouvir.
+ Posso adicionar ☠ ou ⚔ a um nome gótico? ＋ Pode — são símbolos Unicode comuns e combinam naturalmente com o blackletter. Os dois têm bom suporte, embora aparelhos muito antigos ainda possam mostrar quadradinhos.
+Ferramentas relacionadas
+ Zalgo
+ Texto zalgo chamativo em 3 intensidades e limpador incluído: aparece ao digitar e copia com um toque; leitores de tela e contadores sofrem.
+ Cursiva
+ ℋℯ𝓁𝓁ℴ — transforme texto em cursiva fluida como esta. 180+ estilos, prévia ao vivo, copie num toque. Grátis.
+ Sombria
+ Gerador de letras sombrias para copiar e colar: gótica com uma caveira ☠ ou adagas cruzadas ⚔. Para bios dark e nomes emo — não é uma fonte para baixar.
+ Chicana
+ Gerador de letra chicana para copiar e colar: gótica com um enfeite por linha, mais uma linha script. Grátis no navegador — não é uma fonte nem um estêncil.

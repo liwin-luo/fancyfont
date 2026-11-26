@@ -1,0 +1,84 @@
+URL: /es/styles
+TITLE: Todos los estilos de letra
+H1: Todos los estilos
+---
+Inicio 
+ → Estilos de letra 
+ Todos los estilos
+ Todos los generadores de FancyFont agrupados por estilo. Abre uno, escribe y copia: cada página incluye los 182 estilos completos.
+ ¿Qué estilo encaja con tu objetivo?
+ Elección rápida: piensa dónde vas a publicar y elige el estilo que sobrevive ahí. Los detalles están en cada página.
+ Dónde publicas Empieza con Por qué 
+ Bio de Instagram o TikTok Letras cursivas Se leen elegantes en tamaño pequeño y mantienen las letras contables dentro del límite. 
+ Nombre de juego (Free Fire, Roblox) Letras góticas Los estilos oscuros destacan en el lobby — revisa antes las reglas de cambio de nombre. 
+ Nombre en apps de chat Letras en negrita El Unicode en negrita sobrevive al formato de WhatsApp y Discord sin perderse. 
+ Usuario discreto y minimalista Letras pequeñas Small caps y superíndices se leen sutiles — mira los caracteres faltantes en la página de texto pequeño. 
+ Perfil estético y tierno Letras bonitas / cute Letras redondeadas y decoradas; combinan bien con símbolos de corazones y destellos. 
+Cursiva y script
+ Cursiva 𝒜 
+ Generador de letras cursivas
+ ℋℯ𝓁𝓁ℴ — convierte texto en cursiva fluida como esta. 180+ estilos, vista en vivo, copia en un toque. Gratis.
+ Elegante 𝒜 
+ Generador de letras elegantes
+ Cursiva elegante para copiar y pegar: script grueso con una flor de lis ⚜ o un corazón floral ❦. Para bios, captions y nombres formales — gratis.
+ Coquette 𝒜 
+ Letras coquette para copiar y pegar
+ Letras coquette gratis con lazo ୨୧. Copia y pega script para el nombre de Instagram o el apodo de Discord. No es un archivo de fuente para instalar.
+ Corazón 𝒜 
+ Generador de letras con corazón
+ Texto con corazón para copiar y pegar: letras script con un corazón ♡ a cada lado, o una fila de flores ✿. Gratis en el navegador, sin instalar nada.
+Gótica y oscura
+ Gótica 𝔄 
+ Generador de letras góticas
+ 𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur como esta, en vivo desde tu texto. 180+ estilos, copia en un toque. Gratis.
+ Oscura 𝔄 
+ Generador de letras oscuras
+ Nombres oscuros para copiar y pegar: letra gótica con una calavera ☠ o espadas cruzadas ⚔. Para bios y nombres emo — no es una fuente para descargar.
+ Chicana 𝔄 
+ Generador de letra chicana
+ Texto de estilo chicano para copiar y pegar: gótica con un adorno por fila, más una línea script. Gratis en el navegador. No es una fuente ni un esténcil.
+Mono y estética
+ Tierno 🅐 
+ Generador de letras tiernas
+ 🅒🅤🅣🅔 — letras suaves y redondas para bios y apelidos. 180+ estilos, copia en un toque. Gratis.
+ Burbuja 🅐 
+ Generador de letras burbuja
+ Letras burbuja bonitas: ⓐ circuladas, cuadradas, paréntesis y rellenas. Se ven en vivo al escribir y se copian con un toque, para nombres y numeración.
+ Preppy ᴀ 
+ Generador de letras preppy
+ Las letras preppy son versalitas Unicode limpias con un corazón ordenado. Genera, copia y pega en tu bio, nombre de TikTok o Adopt Me — gratis, sin registro.
+ Estética Ａ 
+ Generador de letras estéticas
+ Letras estéticas bonitas: fullwidth ＶＡＰＯＲＷＡＶＥ con adornos ✧ y ｡ﾟ. Se ven en vivo al escribir y se copian con un toque, para bios y descripciones.
+Negrita y cool
+ Negrita 𝐀 
+ Generador de texto en negrita
+ 𝐁𝐨𝐥𝐝 — texto grueso que sobrevive en cualquier app. 180+ estilos, vista en vivo, copia en un toque. Gratis.
+ Itálica 𝐴 
+ Generador de letras itálicas
+ Texto itálico para copiar y pegar en cualquier parte: itálica serif clásica y sans limpia, con vista previa al instante para bios, captions y chats.
+ Cool 𝐀 
+ Generador de letras cool
+ Letras cool para copiar y pegar: negrita gruesa con un rayo ⚡, alas de estrellas ★彡 o corchetes 『』. Gratis en tu navegador: escribe, compara y copia.
+ Números 𝐀 
+ Generador de números especiales
+ Números bonitos: negrita, contorno, monoespaciada, circulares ① y burbuja ➊. Se ven en vivo al escribir y se copian con un toque, para años y listas.
+ Tachado A̶ 
+ Generador de texto tachado
+ Tacha o subraya cualquier texto bonito, incluso en chino y emojis; se dibuja en vivo al escribir y se copia con un toque. Ojo: el contador casi se duplica.
+Pequeñas y raras
+ Versalitas ᴀ 
+ Generador de texto pequeño
+ Texto pequeño bonito: versalitas, superíndice y subíndice se dibujan en vivo al escribir y se copian con un toque, discretos para bios y firmas.
+ Pequeñas ᴬ 
+ Generador de letras pequeñas
+ Encoge tu texto con superíndices y subíndices Unicode. Dos estilos tiny para bios y comentarios, vista previa al instante y copia con un toque.
+ Al revés ∀ 
+ Generador de texto al revés
+ Letras al revés bonitas: glifos en espejo y orden invertido, en vivo al escribir y copia con un toque. La firma clásica para bromas y comentarios.
+ Zalgo A 
+ Generador de texto zalgo
+ Texto zalgo llamativo en 3 intensidades y limpiador incluido. Se ve en vivo al escribir y se copia con un toque; lectores de pantalla y contadores sufren.
+ Loca A 
+ Generador de letras locas
+ Letras locas para bios, nombres de juego y chats: zalgo, texto al revés, barras y letras espaciadas en un solo lugar. Copia con un toque — gratis, sin registro.

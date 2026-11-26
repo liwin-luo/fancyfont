@@ -1,0 +1,65 @@
+URL: /es/zalgo-text
+TITLE: Generador de texto zalgo — 3 niveles glitch y limpiador
+H1: Generador de texto zalgo
+---
+Inicio 
+ → Estilos de letra 
+ → Zalgo 
+Generador de texto zalgo
+Zalgo apila signos combinantes sobre los caracteres hasta que el texto sangra. Tres intensidades, desde apenas raro hasta completamente maldito: escribe, mira, copia.
+ El limpiador al final de la página cierra el círculo: pega texto corrupto venga de donde venga y quítale todas las marcas hasta volver al original limpio.
+ Tu texto Maldito 7 /120 caracteres 
+Buscar estilos… 🔍 
+Con emoji 
+ Glitch suave Cualquier carácter 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ Ma̽l̙̂d̩ï̥t̘o
+Glitch medio Cualquier carácter 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ M̫͋ä̼ͅl̢͌́d̰̫́͂i̗̗͂̈t̠͊o̮̽̽
+Glitch fuerte Cualquier carácter 
+⚠ Demasiados símbolos pueden romper el diseño o la copia en algunas apps.
+ M̫̩̺̋̈́̂à͉͇͌̓̈l̗͍͉͂͊͌̇ͅd͎̱̥́̇̈i̱̠̰͉̋̓̓͌ẗ͎̰̦́̃ô̭̰̙͊̃
+Boca abajo Letras + números 
+oʇᴉplɐW
+Con barra Cualquier carácter 
+M̸a̸l̸d̸i̸t̸o̸
+Tachado Cualquier carácter 
+M̶a̶l̶d̶i̶t̶o̶
+Negrita tachada Letras + números 
+𝐌̶𝐚̶𝐥̶𝐝̶𝐢̶𝐭̶𝐨̶
+Gótica Solo letras 
+𝔐𝔞𝔩𝔡𝔦𝔱𝔬
+Negrita Letras + números 
+𝐌𝐚𝐥𝐝𝐢𝐭𝐨
+Espaciada Cualquier carácter 
+M a l d i t o
+Limpiador zalgo
+ Pega aquí el texto dañado y elimina los símbolos superpuestos de un toque. Todo corre en tu navegador.
+ Pega el texto dañado Esperando texto
+Cómo usarlo
+ 1 Escribe una frase: el zalgo funciona con cualquier carácter, chino y emojis incluidos.
+2 Elige la intensidad: la ligera va bien en firmas, la fuerte es para textos de terror cortos.
+3 Toca copiar y pega en un nombre, una bio o un post escalofriante.
+4 ¿Te arrepentiste? Tira el texto en el limpiador de abajo y recupéralo.
+Signos combinantes llevados al extremo
+ Las letras, los caracteres han y los emojis son todos caracteres ordinarios, y Unicode trae cientos de signos combinantes sin ancho propio, que se dibujan apilados sobre el glifo anterior. Zalgo mete de 2 a 8 después de cada carácter.
+ Cuanto más densa la pila, más les cuesta a los motores de diseño: las filas se recortan, los contadores explotan y los lectores de pantalla recitan cada marca. El zalgo fuerte es solo para textos cortos, nunca para algo importante.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Guías relacionadas
+ Por qué salen cuadros
+ Los cuadros (□) significan que al receptor le falta el glifo: la copia no falló. El mecanismo, los estilos de riesgo y cómo arreglarlo.
+Preguntas frecuentes
+ ¿El texto zalgo puede dañar mi cuenta? ＋ No: es texto plano sin código adjunto. Los riesgos son de visualización: diseño roto y guardados rechazados en algunos juegos. Prueba primero con poco; el limpiador siempre restaura.
+ ¿Por qué se ve como marcas diminutas o cuadros en otros lados? ＋ Las fuentes del dispositivo no traen esos glifos combinantes. Una intensidad ligera suele sobrevivir; por eso la fuerte es para textos cortos.
+ ¿Cómo limpio un zalgo que alguien me mandó? ＋ Pega todo en el limpiador de esta página: quita cada signo combinante y selector de variación, deja solo los caracteres base, y todo se procesa localmente en tu navegador.
+ ¿Cuánto más largo se vuelve el texto zalgo? ＋ Mucho: cada carácter carga de 2 a 8 marcas invisibles, así que una maldición fuerte puede triplicar el largo y reventar los contadores estrictos. El zalgo ligero cabe en un nombre de 30 caracteres; el fuerte rara vez lo hace.
+ ¿El zalgo es legible para los lectores de pantalla? ＋ Prácticamente no: recitan cada signo combinante y convierten un nombre en minutos de ruido. Es el estilo menos accesible del sitio; déjalo para textos cortos hechos para los ojos, no para los oídos.
+ ¿Dónde puedo publicar texto zalgo sin problemas? ＋ Bios, nombres visibles y comentarios: espacios cortos y decorativos. Los campos estrictos (accesos, @usuarios, formularios) rechazan las marcas o recortan la pila, y los juegos con filtros de nombres suelen rechazarlo de plano.
+Prueba otro estilo
+ Gótica
+ 𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur como esta, en vivo desde tu texto. 180+ estilos, copia en un toque. Gratis.
+ Tachado
+ Tacha o subraya cualquier texto bonito, incluso en chino y emojis; se dibuja en vivo al escribir y se copia con un toque. Ojo: el contador casi se duplica.
+ Loca
+ Letras locas para bios, nombres de juego y chats: zalgo, texto al revés, barras y letras espaciadas en un solo lugar. Copia con un toque — gratis, sin registro.

@@ -1,0 +1,63 @@
+URL: /pt-br/bold-fonts
+TITLE: Gerador de Texto em Negrito — clássico, sans e itálico
+H1: Gerador de Texto em Negrito
+---
+Início 
+ → Estilos de letra 
+ → Negrito 
+Gerador de Texto em Negrito
+A maioria dos chats e redes sociais não deixa negritar uma palavra — aqui os próprios caracteres já nascem em negrito, então a ênfase sobrevive a qualquer colagem.
+ São quatro pesos para escolher: negrito clássico, sem serifa em negrito, negrito itálico e itálico. Os números também ganham versão em negrito, então datas e valores funcionam.
+ Seu texto Texto 2026 10 /120 caracteres 
+Buscar estilos… 🔍 
+Negrito Letras + números 
+𝐓𝐞𝐱𝐭𝐨 𝟐𝟎𝟐𝟔
+Sans negrito Letras + números 
+𝗧𝗲𝘅𝘁𝗼 𝟮𝟬𝟮𝟲
+Negrito itálico Só letras 
+𝑻𝒆𝒙𝒕𝒐 2026
+Itálico Só letras 
+𝑇𝑒𝑥𝑡𝑜 2026
+Sans negrito itálico Letras + números 
+𝙏𝙚𝙭𝙩𝙤 𝟮𝟬𝟮𝟲
+Sans itálico Só letras 
+𝘛𝘦𝘹𝘵𝘰 2026
+Contorno Letras + números 
+𝕋𝕖𝕩𝕥𝕠 𝟚𝟘𝟚𝟞
+Monoespaçada Letras + números 
+𝚃𝚎𝚡𝚝𝚘 𝟸𝟶𝟸𝟼
+Quadrada Só letras 
+⚠ Costuma aparecer como emoji colorido.
+ 🅃🄴🅇🅃🄾 2026
+Sublinhado Qualquer caractere 
+T̲e̲x̲t̲o̲ ̲2̲0̲2̲6̲
+Como usar
+ 1 Digite a palavra, a frase ou o número que você quer destacar.
+2 Compare os quatro pesos — negrito para títulos, itálico para toques.
+3 Copie e cole no chat, na assinatura ou no título.
+4 Se o app renderizar estranho, troque para o negrito sem serifa.
+Negrito no nível do caractere
+ Esse negrito é diferente do do editor de textos: não é uma marcação de formatação, é uma troca para o bloco de negritos matemáticos do Unicode. A espessura está gravada no próprio caractere, sem depender de nenhum motor de layout.
+ O preço é a acessibilidade: leitores de tela podem anunciar 𝗕𝗼𝗹𝗱 como “B negrito matemático sem serifa…” — ruído para quem escuta. Use em frases curtas, nunca em parágrafos.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ O que são fontes Unicode?
+ Fontes fancy não são arquivos de fonte: são caracteres Unicode estilizados. O princípio, onde funcionam, onde falham e o que as torna diferentes.
+Perguntas frequentes
+ Negrito funciona em apps de mensagem como WhatsApp ou Discord? ＋ Sim — o negrito faz parte dos caracteres, então as bolhas de mensagem mantêm o estilo sem nenhuma sintaxe de formatação.
+ Posso misturar negrito com emoji? ＋ Pode. Emoji não tem versão em negrito e passa sem mudança enquanto as letras latinas ficam bold — texto misto funciona bem.
+ Dá para usar negrito em hashtags? ＋ Melhor não. Hashtags casam com letras simples; uma #Bold estilizada não é indexada nem clicável. Deixe as hashtags em caracteres comuns.
+ Leitores de tela lidam bem com letras em negrito? ＋ Mais ou menos — podem anunciar 𝗕 como “B negrito matemático sem serifa” em vez de apenas B. Negrite uma ou duas palavras no máximo e deixe em texto simples o que precisa ser lido em voz alta.
+ Por que as letras em negrito viram quadradinhos em alguns celulares? ＋ As fontes do aparelho não têm os glifos do bloco matemático — raro, mas comum em sistemas muito antigos. Não há o que o remetente possa consertar; se acontecer, reenvie em texto simples.
+ O negrito sobrevive ao colar no Word ou no Google Docs? ＋ Sim — a espessura está nos próprios caracteres, então sobrevive a documentos, planilhas e e-mails. Continua em negrito até onde a formatação nativa do app seria removida.
+Teste outro estilo
+ Riscado
+ Risque, sublinhe ou corte qualquer texto bonito, até emoji; renderiza ao digitar e copia com um toque. Atenção: a contagem de caracteres quase dobra.
+ Números
+ Números bonitos e estilosos: negrito, vazado, monoespaçado, circulado ① e bolha ➊. Renderizam ao digitar e copiam com um toque, para anos e listas.
+ Cursiva
+ ℋℯ𝓁𝓁ℴ — transforme texto em cursiva fluida como esta. 180+ estilos, prévia ao vivo, copie num toque. Grátis.
+ Cool
+ Gerador de letras cool para copiar e colar: letras grossas com um raio ⚡, estrelas ★彡 ou asas de clã ꧁༒. Grátis no navegador — digite, compare, copie.
+ Itálico
+ Gerador de texto itálico que cola em qualquer lugar: itálico serif clássico e sans limpo, com prévia ao digitar. Para bios, legendas e chats — grátis.

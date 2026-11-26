@@ -1,0 +1,47 @@
+URL: /de/small-fonts
+TITLE: Kleine Schrift Generator — Kapitälchen, hoch & tief
+H1: Kleine Schrift Generator
+---
+Start 
+ → Schriftstile 
+ → Kapitälchen 
+Kleine Schrift Generator
+Du brauchst eine leise zweite Zeile im Bio? Kapitälchen machen aus Buchstaben Miniatur-Großbuchstaben, Hochstellung hebt Text an, Tiefstellung senkt ihn ab. Live-Vorschau, tippen zum Kopieren.
+ Alle drei Stile teilen eine Eigenschaft: Sie brüllen nicht. Eine Kapitälchen-Zeile zwischen einer lauten Reihe von Stilen schafft sofort Hierarchie.
+ Dein Text Kapitälchen 11 /120 Zeichen 
+Stile suchen… 🔍 
+Kapitälchen Nur Buchstaben 
+ᴋᴀᴘɪᴛäʟᴄʜᴇɴ
+Mit Abständen Beliebige Zeichen 
+K a p i t ä l c h e n
+Monospace Buchstaben + Zahlen 
+𝙺𝚊𝚙𝚒𝚝ä𝚕𝚌𝚑𝚎𝚗
+Im Kreis Buchstaben + Zahlen 
+Ⓚⓐⓟⓘⓣäⓛⓒⓗⓔⓝ
+In Klammern Einige Zeichen 
+🄚⒜⒫⒤⒯ä⒧⒞⒣⒠⒩
+Fullwidth Buchstaben + Zahlen 
+Ｋａｐｉｔäｌｃｈｅｎ
+So funktioniert’s
+ 1 Tippe die Phrase ein, die du verkleinern willst.
+2 Kapitälchen passen zu ganzen Zeilen; hoch- und tiefgestellt passen zu ein, zwei Wörtern.
+3 Kopiere und füge in Bio, Signatur oder Notiz ein.
+4 Ein paar Großbuchstaben haben kein Kapitälchen-Glyph und bleiben unverändert — das ist normal.
+Die Grenzen des Kleinschreibens
+ Unicodes Kapitälchen-Set hat kein X (und Q benutzt einen Lookalike), und die Hochstellungs-Tabelle fehlen mehrere Großbuchstaben. Die Engine ist ehrlich dazu: Zeichen ohne stilisierte Form bleiben, wie getippt, statt gefälscht zu werden.
+ „Klein“ bedeutet hier andere Zeichen, keine Schriftgrößen-Änderung — Zeilenhöhe und Abstände bleiben unter der Kontrolle der Plattform, und der Text bleibt auf kleinen Bildschirmen lesbar.
+Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
+FAQ
+ Warum haben sich manche Buchstaben nicht verändert? ＋ Unicode liefert Kapitälchen-Glyphen nicht für jeden Buchstaben — X hat gar keins. Alle Generatoren haben dieselben Lücken.
+ Wofür sind hochgestellte Ziffern gut? ＋ Jahres-Badges wie ²⁰²⁶, Fußnoten und Formel-Witze — sie passen auch gut neben normalen Text als Anmerkungen.
+ Ist kleine Schrift schwerer zu lesen? ＋ Die Buchstabenformen sind gewöhnlich; nur die visuelle Größe unterscheidet sich. Aber Screenreader kündigen vielleicht je Zeichen „hochgestellt“ an, also vermeide es für alles, was vorgelesen werden muss.
+ Zählen Kapitälchen im Bio genauso? ＋ Ja — ein stilisiertes Zeichen pro gewöhnlichem Buchstaben, die Zählung ändert sich also nicht. Kapitälchen ändern den Look, nicht die Länge.
+ Warum zeigen hochgestellte Buchstaben auf älteren Geräten Kästchen? ＋ Die Hochstellungs-Tabelle ist eines der lückenhaften Sets in Unicode, und alte Fonts vermissen viel davon. Wenn Kästchen auftauchen, weiche auf Kapitälchen aus — sie haben die beste Abdeckung der drei Stile.
+ Kann ich mein ganzes Bio in Kapitälchen setzen? ＋ Kannst du — Kapitälchen passen besser zu ganzen Zeilen als Hoch- oder Tiefstellung. Aber ein Bio in einem einheitlichen Stil verliert Hierarchie; halte die Hauptzeile normal und style stattdessen die zweite Zeile.
+Weitere Tools
+ Fett
+ 𝐁𝐨𝐥𝐝 — dick und lesbar, überlebt jede App. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+ Zahlen
+ Ziffern in ① 𝟙 ➊ — sechs stilisierte Familien für Daten, Türnummern und IDs. Ehrliche Abdeckungshinweise; Kopieren mit einem Tipp.
+ Mini
+ Mini-Schrift mit Unicode-Hoch- und Tiefstellung. Verkleinere Wörter für Bios und Nebenbemerkungen — zwei winzige Stile, ein Tipp zum Kopieren.

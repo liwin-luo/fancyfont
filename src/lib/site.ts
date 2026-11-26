@@ -11,7 +11,7 @@ export const contactEmail = "hello@fancyfont.tools";
 export const contentPublished = "2026-11-07";
 
 /** 公开页面内容变更时更新,保证 sitemap lastmod 在多次请求间稳定。 */
-export const contentUpdated = "2026-11-07";
+export const contentUpdated = "2026-11-18";
 
 export const ogImagePath = "/og.png";
 export const ogImageAlt = "FancyFont — 182 Unicode text styles & 27 nickname frames, copy & paste";

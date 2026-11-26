@@ -1,0 +1,282 @@
+{
+ "zh": {
+  "uiShareTop": [
+   {
+    "slug": "zh/weibo-fonts",
+    "uiShare": 0.94,
+    "editWords": 51
+   },
+   {
+    "slug": "zh/bilibili-fonts",
+    "uiShare": 0.93,
+    "editWords": 59
+   },
+   {
+    "slug": "zh/douyin-fonts",
+    "uiShare": 0.93,
+    "editWords": 60
+   },
+   {
+    "slug": "zh/qq-fonts",
+    "uiShare": 0.93,
+    "editWords": 58
+   },
+   {
+    "slug": "zh/wechat-fonts",
+    "uiShare": 0.93,
+    "editWords": 62
+   },
+   {
+    "slug": "zh/xiaohongshu-fonts",
+    "uiShare": 0.93,
+    "editWords": 58
+   },
+   {
+    "slug": "zh/tiktok-fonts",
+    "uiShare": 0.92,
+    "editWords": 72
+   },
+   {
+    "slug": "zh/free-fire-name-generator",
+    "uiShare": 0.91,
+    "editWords": 70
+   },
+   {
+    "slug": "zh/game-name-generator",
+    "uiShare": 0.91,
+    "editWords": 79
+   },
+   {
+    "slug": "zh/youtube-fonts",
+    "uiShare": 0.91,
+    "editWords": 68
+   }
+  ],
+  "hotPairs": [],
+  "hotCount": 0
+ },
+ "en": {
+  "uiShareTop": [
+   {
+    "slug": "game-name-generator",
+    "uiShare": 0.8,
+    "editWords": 389
+   },
+   {
+    "slug": "index",
+    "uiShare": 0.8,
+    "editWords": 534
+   },
+   {
+    "slug": "roblox-name-generator",
+    "uiShare": 0.8,
+    "editWords": 360
+   },
+   {
+    "slug": "learn",
+    "uiShare": 0.79,
+    "editWords": 140
+   },
+   {
+    "slug": "pubg-name-generator",
+    "uiShare": 0.79,
+    "editWords": 383
+   },
+   {
+    "slug": "tiktok-fonts",
+    "uiShare": 0.79,
+    "editWords": 392
+   },
+   {
+    "slug": "instagram-fonts",
+    "uiShare": 0.78,
+    "editWords": 421
+   },
+   {
+    "slug": "minecraft-fonts",
+    "uiShare": 0.76,
+    "editWords": 462
+   },
+   {
+    "slug": "fortnite-name-generator",
+    "uiShare": 0.74,
+    "editWords": 505
+   },
+   {
+    "slug": "free-fire-name-generator",
+    "uiShare": 0.74,
+    "editWords": 482
+   }
+  ],
+  "hotPairs": [],
+  "hotCount": 0
+ },
+ "es": {
+  "uiShareTop": [
+   {
+    "slug": "es/free-fire-name-generator",
+    "uiShare": 0.82,
+    "editWords": 331
+   },
+   {
+    "slug": "es/discord-fonts",
+    "uiShare": 0.77,
+    "editWords": 454
+   },
+   {
+    "slug": "es/tiktok-fonts",
+    "uiShare": 0.77,
+    "editWords": 464
+   },
+   {
+    "slug": "es/game-name-generator",
+    "uiShare": 0.76,
+    "editWords": 461
+   },
+   {
+    "slug": "es/instagram-fonts",
+    "uiShare": 0.76,
+    "editWords": 475
+   },
+   {
+    "slug": "es/whatsapp-fonts",
+    "uiShare": 0.76,
+    "editWords": 476
+   },
+   {
+    "slug": "es/facebook-fonts",
+    "uiShare": 0.72,
+    "editWords": 587
+   },
+   {
+    "slug": "es/fortnite-name-generator",
+    "uiShare": 0.72,
+    "editWords": 592
+   },
+   {
+    "slug": "es/youtube-fonts",
+    "uiShare": 0.72,
+    "editWords": 568
+   },
+   {
+    "slug": "es/adopt-me-fonts",
+    "uiShare": 0.7,
+    "editWords": 657
+   }
+  ],
+  "hotPairs": [],
+  "hotCount": 0
+ },
+ "pt-br": {
+  "uiShareTop": [
+   {
+    "slug": "pt-br/free-fire-name-generator",
+    "uiShare": 0.84,
+    "editWords": 301
+   },
+   {
+    "slug": "pt-br/roblox-name-generator",
+    "uiShare": 0.8,
+    "editWords": 418
+   },
+   {
+    "slug": "pt-br/game-name-generator",
+    "uiShare": 0.78,
+    "editWords": 443
+   },
+   {
+    "slug": "pt-br/tiktok-fonts",
+    "uiShare": 0.78,
+    "editWords": 443
+   },
+   {
+    "slug": "pt-br/whatsapp-fonts",
+    "uiShare": 0.78,
+    "editWords": 436
+   },
+   {
+    "slug": "pt-br/instagram-fonts",
+    "uiShare": 0.77,
+    "editWords": 460
+   },
+   {
+    "slug": "pt-br/youtube-fonts",
+    "uiShare": 0.75,
+    "editWords": 529
+   },
+   {
+    "slug": "pt-br/fortnite-name-generator",
+    "uiShare": 0.74,
+    "editWords": 560
+   },
+   {
+    "slug": "pt-br/facebook-fonts",
+    "uiShare": 0.73,
+    "editWords": 567
+   },
+   {
+    "slug": "pt-br/adopt-me-fonts",
+    "uiShare": 0.71,
+    "editWords": 659
+   }
+  ],
+  "hotPairs": [],
+  "hotCount": 0
+ },
+ "de": {
+  "uiShareTop": [
+   {
+    "slug": "de/discord-fonts",
+    "uiShare": 0.81,
+    "editWords": 330
+   },
+   {
+    "slug": "de/fortnite-name-generator",
+    "uiShare": 0.8,
+    "editWords": 347
+   },
+   {
+    "slug": "de/instagram-fonts",
+    "uiShare": 0.8,
+    "editWords": 357
+   },
+   {
+    "slug": "de/facebook-fonts",
+    "uiShare": 0.79,
+    "editWords": 373
+   },
+   {
+    "slug": "de/game-name-generator",
+    "uiShare": 0.79,
+    "editWords": 366
+   },
+   {
+    "slug": "de/roblox-name-generator",
+    "uiShare": 0.79,
+    "editWords": 359
+   },
+   {
+    "slug": "de/tiktok-fonts",
+    "uiShare": 0.79,
+    "editWords": 375
+   },
+   {
+    "slug": "de/whatsapp-fonts",
+    "uiShare": 0.79,
+    "editWords": 363
+   },
+   {
+    "slug": "de/cod-name-generator",
+    "uiShare": 0.78,
+    "editWords": 380
+   },
+   {
+    "slug": "de/youtube-fonts",
+    "uiShare": 0.78,
+    "editWords": 385
+   }
+  ],
+  "hotPairs": [],
+  "hotCount": 0
+ }
+}

@@ -1,0 +1,56 @@
+URL: /small-fonts
+TITLE: Small Font Generator — Small Caps & Subtle Bio Text
+H1: Small Text Generator
+---
+Home 
+ → Font styles 
+ → Small caps 
+Small Text Generator
+Need a quiet second line in your bio? Small caps turn letters into miniature capitals, superscript lifts text up and subscript drops it down. Live preview, tap to copy.
+ All three styles share one quality: they don&#x27;t shout. A small-caps line inside a loud row of styles adds instant hierarchy.
+ Your text Small Caps 10 /120 characters 
+Search styles… 🔍 
+Small caps Letters only 
+ꜱᴍᴀʟʟ ᴄᴀᴘꜱ
+Spaced Any character 
+S m a l l C a p s
+Monospace Letters + digits 
+𝚂𝚖𝚊𝚕𝚕 𝙲𝚊𝚙𝚜
+Circled Letters + digits 
+Ⓢⓜⓐⓛⓛ Ⓒⓐⓟⓢ
+Parenthesized Some characters 
+🄢⒨⒜⒧⒧ 🄒⒜⒫⒮
+Fullwidth Letters + digits 
+Ｓｍａｌｌ　Ｃａｐｓ
+How to use
+ 1 Type the English phrase you want to shrink.
+2 Small caps suit whole lines; superscript and subscript fit one or two words.
+3 Copy and paste into your bio, signature or note.
+4 A few capitals have no small-caps glyph and stay unchanged — that&#x27;s normal.
+The limits of going small
+ Unicode&#x27;s small-capital set has no X (and Q uses a lookalike), and the superscript table is missing several capitals. The engine is honest about it: characters without a styled form stay as typed rather than being faked.
+ “Small” here means different characters, not a font-size change — so line height and spacing stay under the platform&#x27;s control, and the text stays legible on small screens.
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ Instagram bio fonts
+ Three text zones with three personalities: the 30-character Name, the 150-character Bio, and captions. Where fancy fonts belong — and a bio layout that works.
+ Copy and paste guide
+ How copy-paste fancy text works under the hood, why the style survives pasting into Instagram, TikTok, Discord and games, and the few places it genuinely fails.
+ Dyslexia fonts
+ Do OpenDyslexic and Dyslexie help reading? What studies found, what guidance recommends instead, and why fancy text works against readability.
+FAQ
+ Why didn&#x27;t some letters change? ＋ Unicode doesn&#x27;t ship small-capital glyphs for every letter — X has none at all. All generators have the same gaps.
+ What are superscript digits good for? ＋ Year badges like ²⁰²⁶, footnotes and formula jokes — they also pair nicely with normal text as annotations.
+ Is small text harder to read? ＋ The letterforms are ordinary; only the visual size differs. But screen readers may announce “superscript” per character, so avoid it for anything that must be read aloud.
+ Do small caps count the same in my bio? ＋ Yes — one styled character per ordinary letter, so the count doesn&#x27;t change. Small caps change the look, not the length.
+ Why do superscript letters show as boxes on older devices? ＋ The superscript table is one of the patchiest sets in Unicode, and old fonts miss much of it. If boxes appear, fall back to small caps — they have the best coverage of the three styles.
+ Can I set my whole bio in small caps? ＋ You can — small caps suit whole lines better than superscript or subscript do. But a bio in one uniform style loses hierarchy; keep the main line normal and style the second line instead.
+Try another style
+ Bold
+ 𝐁𝐨𝐥𝐝 — thick, readable text that survives every app. 180+ styles, live preview, one-tap copy for names, bios and titles. Free.
+ Numbers
+ Turn digits into ① 𝟙 ➊ — six fancy digit families for dates, door numbers and IDs. Honest coverage notes; copy in one tap.
+ Tiny
+ Tiny fancy-text generator with superscript and subscript letters. Shrink words to whisper size for bios and side comments — two tiny styles, one tap to copy.
+ Superscript
+ Type x2 and get ˣ² — fancy superscript and subscript letters for math notes, chemistry and bios. Live preview, copy in one tap, notes on missing glyphs.

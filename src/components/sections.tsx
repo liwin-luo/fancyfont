@@ -228,3 +228,47 @@ export function ComparisonTable({ columns, rows }: { columns: string[]; rows: st
     </div>
   );
 }
+
+/** 通用带表头数据表:空白字符对比、平台限制总表等引用型内容共用。 */
+export function DataTable({ columns, rows }: { columns: string[]; rows: string[][] }) {
+  return (
+    <div className="card-pop mt-4 overflow-x-auto">
+      <table className="w-full text-sm">
+        <thead>
+          <tr>
+            {columns.map((column) => (
+              <th
+                key={column}
+                scope="col"
+                className="border-b-2 border-ink px-4 py-2.5 text-left font-black"
+              >
+                {column}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row, index) => (
+            <tr key={row[0]} className={index % 2 === 0 ? "bg-paper/60" : ""}>
+              {row.map((cell, cellIndex) =>
+                cellIndex === 0 ? (
+                  <th
+                    key={cell}
+                    scope="row"
+                    className="px-4 py-2.5 text-left font-black whitespace-nowrap"
+                  >
+                    {cell}
+                  </th>
+                ) : (
+                  <td key={`${row[0]}-${cellIndex}`} className="px-4 py-2.5 text-ink-soft">
+                    {cell}
+                  </td>
+                ),
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}

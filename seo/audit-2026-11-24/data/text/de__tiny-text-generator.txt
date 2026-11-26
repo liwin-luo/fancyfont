@@ -1,0 +1,57 @@
+URL: /de/tiny-text-generator
+TITLE: Mini Schrift Generator — Hoch- & Tiefstellung kopieren
+H1: Mini Schrift Generator
+---
+Start 
+ → Schriftstile 
+ → Mini 
+Mini Schrift Generator
+Verkleinere deine Wörter auf Flüstergröße. Hochstellung lässt deinen Text über der Zeile schweben; Tiefstellung senkt ihn darunter ab. Beides kopiert als plain text, direkt in Bios, Fußnoten und Nebenbemerkungen.
+ Winzige Schrift benutzt Unicodes hoch- und tiefgestellte Modifikatorbuchstaben — dieselben Zeichen, aus denen Fußnoten-Marker und chemische Formeln gebaut sind. Es ist der lückenhafteste Stil auf der Seite: die meisten Kleinbuchstaben wandeln, aber manche haben gar keine winzige Form, und die ehrlichen bleiben normal groß.
+ Dein Text Mini Text 9 /120 Zeichen 
+Stile suchen… 🔍 
+Hochgestellt Einige Zeichen 
+ᴹⁱⁿⁱ ᵀᵉˣᵗ
+Tiefgestellt Einige Zeichen 
+ₘᵢₙᵢ ₜₑₓₜ
+Kapitälchen Nur Buchstaben 
+ᴍɪɴɪ ᴛᴇxᴛ
+Mit Abständen Beliebige Zeichen 
+M i n i T e x t
+Monospace Buchstaben + Zahlen 
+𝙼𝚒𝚗𝚒 𝚃𝚎𝚡𝚝
+Im Kreis Buchstaben + Zahlen 
+Ⓜⓘⓝⓘ Ⓣⓔⓧⓣ
+In Klammern Einige Zeichen 
+🄜⒤⒩⒤ 🄣⒠⒳⒯
+Blase Buchstaben + Zahlen 
+🅜🅘🅝🅘 🅣🅔🅧🅣
+Fullwidth Buchstaben + Zahlen 
+Ｍｉｎｉ　Ｔｅｘｔ
+Sans kursiv Nur Buchstaben 
+𝘔𝘪𝘯𝘪 𝘛𝘦𝘹𝘵
+So funktioniert’s
+ 1 Tippe das Wort oder den Einschub ein, der winzig sein soll — flüstern, H2O, Notiz:.
+2 Wähle Hochstellung für einen angehobenen Look oder Tiefstellung für einen versenkten; winzige Ziffern sind vollständig abgedeckt.
+3 Kopiere und füge in ein Bio, einen fußnoten-artigen Einschub oder eine leise Nebenbemerkung ein.
+4 Wenn dich die Lücken stören, wo Buchstaben normal bleiben, geben Kapitälchen ein ähnlich leises Gefühl mit voller Abdeckung.
+Flüstergröße, ehrliche Lücken
+ Alles ohne winzige Form — die meisten Großbuchstaben, q in Hochstellung und b, c, d, f, g, q, w, y und z in Tiefstellung — bleibt normal groß, deshalb sind gemischte Ergebnisse hier normal. Der Generator fälscht keine fehlenden Buchstaben mit Lookalikes, die vielleicht nicht rendern. Ziffern sind die Ausnahme: hoch- und tiefgestellte Ziffern sind vollständig abgedeckt, von ⁰ bis ⁹ und ₀ bis ₉.
+ Am besten geeignet: fußnoten-artige Einschübe in Bios — sie/ihr, winzige Credits — Chemie- und Mathe-Umkehrungen in Studien-Accounts und leise Nebenbemerkungen neben lauterem Text. Es ist am besten für ein, zwei Wörter, nicht für Sätze, und nie für Informationen, die jemand lesen können muss.
+Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
+FAQ
+ Warum sind manche Buchstaben groß und manche winzig? ＋ Unicode hat nicht für jeden Buchstaben eine Hoch- oder Tiefstellungs-Form. Die fehlenden bleiben normal groß — ein bekannter Kompromiss des Stils, kein Bug im Generator.
+ Kann ich winzige Zahlen schreiben? ＋ Ja — hoch- und tiefgestellte Ziffern sind vollständig abgedeckt, von ⁰ bis ⁹ und ₀ bis ₉. Deshalb funktioniert H₂O perfekt.
+ Ist winzige Schrift lesbar? ＋ In Bio-Größen, meistens. Sie ist am besten für ein, zwei Wörter, nicht für Sätze — und nie für Informationen, die zugänglich sein müssen.
+ Kann ich winzige Schrift in meinem Instagram-Bio benutzen? ＋ Ja — hoch- und tiefgestellte Buchstaben lassen sich in Instagram-Bios und Anzeigenamen einfügen. Sie zählen als normale Zeichen gegen das Limit, halte den winzigen Teil also bei ein, zwei Wörtern.
+ Ist winzige Schrift barrierefrei? ＋ Nicht wirklich. Screenreader überspringen die Modifikatorbuchstaben vielleicht oder lesen sie in falscher Reihenfolge, und die Größe strengt Leser in Bio-Skala an. Benutze sie für Würze, nie für Substanz.
+ Warum sieht winzige Schrift auf manchen Handys ungleichmäßig aus? ＋ Fonts zeichnen die Modifikatorbuchstaben in leicht unterschiedlichen Größen, und wo Buchstaben fehlen, erzeugen die vollgroßen Originale Lücken. Kapitälchen sind die stabilere Option, wenn dich der Mix stört.
+Weitere Tools
+ Kapitälchen
+ Ruhige Kapitälchen, Hoch- und Tiefstellung für aufgeräumte Bios. Live-Vorschau, ein Tipp zum Kopieren. Ehrlich: Ein paar Großbuchstaben bleiben unverändert.
+ Zahlen
+ Ziffern in ① 𝟙 ➊ — sechs stilisierte Familien für Daten, Türnummern und IDs. Ehrliche Abdeckungshinweise; Kopieren mit einem Tipp.
+ Aesthetic
+ ＡＥＳＴＨＥＴＩＣ-Fullwidth-Buchstaben — der Vaporwave-Look — mit ✧ ｡ﾟ-Herz-Kombis. Live-Vorschau, ein Tipp zum Kopieren für Bios und Captions.
+ Blubber
+ Wickle jeden Buchstaben ein: gefüllte Bubbles, dünne Kreise, Klammern und quadratische Badges. Live-Vorschau, ein Tipp zum Kopieren für Namen und Nummerierung.

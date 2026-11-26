@@ -1,0 +1,39 @@
+URL: /de/anleitung/why-boxes-appear
+TITLE: Warum Zierfonts Kästchen (□) zeigen — und der Fix
+H1: Warum Zierfont manchmal Kästchen (□) zeigt
+---
+Start 
+ → Guides 
+ → Warum Kästchen erscheinen 
+Warum Zierfont manchmal Kästchen (□) zeigt
+📦 
+Veröffentlicht 2026.11.08 · Aktualisiert 2026.11.08
+Auf dieser Seite
+ Fehlendes Zeichenbild, keine fehlenden Daten 
+ Risikoarme und risikoreiche Stile 
+ Die Rettungsreihenfolge 
+ Auf deinem Bildschirm sieht es gut aus, dann kommt es auf einem älteren Handy als Kästchenreihe □ an — der klassische Zierfont-Fehler. Kästchen sind keine Beschädigung, und beim Kopieren ist nichts verloren: dem anderen Gerät fehlt schlicht die Zeichnung für dieses Zeichen.
+ Dieser Ratgeber erklärt den Mechanismus, welche Stile riskant sind, welche fast unkaputtbar — und die Rettungsreihenfolge.
+ Fehlendes Zeichenbild, keine fehlenden Daten
+ Um ein Zeichen anzuzeigen, braucht die Font-Sammlung des Geräts eine Zeichnung dafür. Unicode katalogisiert Zehntausende Zeichen, und kein Gerät liefert Zeichnungen für alle mit. Das Zeichen kam unbeschädigt an — das Gerät kann es nur nicht malen und zeichnet stattdessen einen Platzhalter: „hier ist ein Zeichen, das ich nicht zeichnen kann“.
+ Deshalb ist das Kästchen immer ein Empfänger-Problem: du siehst alles, die anderen sehen Kästchen — deine Fonts decken es ab, ihre nicht.
+Risikoarme und risikoreiche Stile
+ ■ Exotische Schrift-Dekorationen: ꧁ ꧇ ᨳ aus dem Javanischen und Lontara — starke Gamer-Energie, hohe Kästchenquote auf alten Geräten. 
+ ■ Zeichen mit Emoji-Darstellung: 🅱 ⚜ werden auf manchen Plattformen in Farb-Emojis gezwungen — nicht das, was du entworfen hast. 
+ ■ Dichte kombinierende Zeichen: Zalgo stapelt Dutzende Diakritika; alte Renderer überfordern. 
+ ■ Sichere Wahl: Vollbreite Buchstaben (ein CJK-Klassiker), eingekreiste Ziffern ① und Grundsymbole ♡ ★ ✿ — fast überall abgedeckt. 
+Die Rettungsreihenfolge
+ Erstens den Stil tauschen — jede Absicht hat einen sichereren Zwilling (꧁꧂ → 『』, 🅱 → 𝗕). Mit dem Fett-Generator findest du für fast jeden Look eine gut unterstützte Variante. Zweitens das Symbol tauschen — exotische Dekorationen → einfache ♡ ★. Drittens die Grenze akzeptieren — auf einem zehn Jahre alten Gerät kann alles Dekorierte scheitern; wichtige Nachrichten bleiben dann schlicht. 
+ Die billigste Versicherung: sieh dir deinen eigenen Post vor dem Absenden auf einem zweiten Gerät an.
+FAQ
+ Kann die andere Person den Kästchentext korrekt kopieren? ＋ Ja — das Kästchen ist nur ein Anzeige-Platzhalter; die Daten sind intakt. An ein Gerät mit besseren Fonts weitergeleitet, zeigt er sich einwandfrei.
+ Gibt es einen Stil, der überall angezeigt wird? ＋ Vollbreite Buchstaben, eingekreiste Ziffern und Grundsymbole kommen nahe dran — aber nichts ist zu 100 % sicher. Wähle mit der Erwartung „funktioniert auf fast allem“.
+ Woran erkenne ich riskante Zeichen vor dem Posten? ＋ An Seltenheit: Zeichen aus exotischen Schriften und dichte Diakritika-Stapel sind die üblichen Verdächtigen. Teste auf einem zweiten Gerät — das zeigt es zuverlässiger als jede Liste.
+Probiere es selbst
+ Zalgo-Bereiniger
+ Gestapelte Diakritika aus kaputtem Text entfernen.
+ Crazy
+ Öffnen und direkt beim Lesen ausprobieren.
+ Cute-Stile
+ Riskantarme Deko mit Herz und Blume.
+← Guides

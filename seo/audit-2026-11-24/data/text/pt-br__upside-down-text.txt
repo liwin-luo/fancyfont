@@ -1,0 +1,60 @@
+URL: /pt-br/upside-down-text
+TITLE: Gerador de Texto Invertido — escreva amor, leia ɹoɯɐ
+H1: Gerador de Texto Invertido
+---
+Início 
+ → Estilos de letra 
+ → Invertido 
+Gerador de Texto Invertido
+ʇı dᴉlℲ — espelhe cada letra, escreva ao contrário e a linha inteira fica de cabeça para baixo. Digite, veja a prévia, copie.
+ Letras, dígitos de 1 a 9 e pontuação comum têm formas invertidas. Caracteres sem equivalente passam reto, então texto misto vira só pela metade — o que tem sua própria graça.
+ Seu texto Vire 4 /120 caracteres 
+Buscar estilos… 🔍 
+De cabeça pra baixo Letras + números 
+ǝɹᴉɅ
+Espaçada Qualquer caractere 
+V i r e
+Riscado Qualquer caractere 
+V̶i̶r̶e̶
+Com barra Qualquer caractere 
+V̸i̸r̸e̸
+Circulada Letras + números 
+Ⓥⓘⓡⓔ
+Bolha Letras + números 
+🅥🅘🅡🅔
+Versalete Só letras 
+ᴠɪʀᴇ
+Monoespaçada Letras + números 
+𝚅𝚒𝚛𝚎
+Negrito Letras + números 
+𝐕𝐢𝐫𝐞
+Larga Letras + números 
+Ｖｉｒｅ
+Como usar
+ 1 Digite a frase que vai virar.
+2 Confira a prévia — a pontuação também vira.
+3 Copie e cole em uma assinatura ou comentário.
+4 Quer que a parte sem equivalente também pareça estranha? Adicione uma moldura ou um espaçamento.
+Não é rotação — é substituição
+ Texto invertido não é efeito gráfico: o gerador troca cada letra por um sósia do Unicode (a→ɐ, e→ǝ) e inverte a ordem, então a leitura corre da direita para a esquerda e a linha parece de cabeça para baixo.
+ O mapa cobre maiúsculas e minúsculas, dígitos e pontuação comum; caracteres sem forma invertida ficam como estão. Continua sendo texto comum — copiar, colar e contadores se comportam normalmente.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ O que são fontes Unicode?
+ Fontes fancy não são arquivos de fonte: são caracteres Unicode estilizados. O princípio, onde funcionam, onde falham e o que as torna diferentes.
+Perguntas frequentes
+ Texto invertido aparece bem em celulares? ＋ Sim — os caracteres espelhados são letras comuns cobertas pelas fontes dos principais sistemas. Algumas formas parecem um pouco estranhas por natureza.
+ Por que parte do texto não virou? ＋ O Unicode não tem glifos espelhados para todos os caracteres, então o que não tem equivalente passa reto. Envolva em moldura ou dê espaçamento para o efeito “tem algo errado aqui”.
+ Como leio o texto de volta? ＋ Cole de volta na caixa e inverta de novo — a transformação é o próprio inverso dela.
+ Leitores de tela entendem texto invertido? ＋ Não — eles leem as letras espelhadas como estão escritas, o que soa sem sentido, e a inversão embaralha ainda mais a ordem. Inverta só linhas curtas e decorativas.
+ Por que algumas letras ficaram de pé? ＋ Alguns caracteres não têm sósia invertido — o W é o famoso — e ficam como digitados. É uma lacuna na tabela de espelhamento do Unicode, não um bug do gerador.
+ Posso usar texto invertido em nome de usuário? ＋ Nomes de exibição costumam aceitar; @usuários e campos de login normalmente rejeitam os caracteres espelhados. Teste no campo real antes — e lembre que ninguém consegue digitar isso para te buscar.
+Teste outro estilo
+ Zalgo
+ Texto zalgo chamativo em 3 intensidades e limpador incluído: aparece ao digitar e copia com um toque; leitores de tela e contadores sofrem.
+ Bolha
+ Letras bolha bonitas: ⓐ circuladas, quadradas, parênteses e bolhas cheias. Aparecem ao digitar e copiam com um toque, divertidas para nomes e numeração.
+ Riscado
+ Risque, sublinhe ou corte qualquer texto bonito, até emoji; renderiza ao digitar e copia com um toque. Atenção: a contagem de caracteres quase dobra.
+ Maluca
+ Gerador de letras malucas para bios, nomes de jogo e chats: zalgo, texto de cabeça para baixo e letras espaçadas num lugar só. Copie em um toque — grátis.

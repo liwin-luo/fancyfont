@@ -11,7 +11,7 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
       h1: "Instagram Font Generator",
       title: "Instagram Fonts kopieren — Name 30 & Bio 150",
       description:
-        "Fancy Fonts für Instagram: Anzeigename (ca. 30 Zeichen) und Bio (150). Stile erscheinen beim Tippen, ein Tipp zum Kopieren — der @username bleibt schlicht.",
+        "Ⓘⓝⓢⓣⓐ — Zierfonts für dein Instagram-Bio und Captions. 180+ Unicode-Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
       platform: "Instagram",
       intro: [
         "Instagrams Anzeigename und Bio akzeptieren beide ausgefallene Unicode-Zeichen — 𝓈𝓊𝓃𝓈ℯ𝓉 und ｖａｐｏｒｗａｖｅ sind IG-Klassiker. Tippe unten, sieh die Vorschau live, tippe zum Kopieren.",
@@ -34,6 +34,18 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
         "Kandidaten hier generieren — Schreibschrift und Fullwidth sind die IG-Klassiker.",
         "Einfügen und die 30/150-Zeichenzähler prüfen.",
         "Nach dem Speichern einmal selbst suchen — eine schlichte Version in der Bio behalten.",
+      ],
+      extraSections: [
+        {
+          heading: "Umlaute: das ä-ö-ü-Problem",
+          paragraphs: [
+            "Unicode-Stilalphabete decken nur A–Z ab — ä, ö, ü und ß haben keine stilisierten Formen. Konvertiere „Müller“ in einen Schreibschrift-Stil, bleibt das ü als einziges Zeichen schlicht stehen; „Schäfer“ und „Größe“ treffen es genauso.",
+            "Drei Auswege: den reinen Text dekorieren (✦Müller✦), die Umschrift nach DIN 5008 nutzen — Schaefer, Mueller, Grosse, die amtliche Schreibweise ohne Umlaute, wie sie auch im Reisepass steht — oder gleich einen umlautfreien Nickname wählen.",
+          ],
+          links: [
+            { slug: "cursive-fonts", label: "Schreibschrift für umlautfreie Namen" },
+          ],
+        },
       ],
       faq: [
         {
@@ -60,6 +72,14 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
           q: "Ist dieses Instagram-Font-Tool kostenlos?",
           a: "Ja — kostenlos, ohne Anmeldung, und es wird nichts installiert oder mit deinem Konto verbunden. Du kopierst die Zeichen hier und fügst sie selbst in Instagram ein.",
         },
+        {
+          q: "Warum bleibt mein ä im Instagram-Namen unstilisiert?",
+          a: "Weil es kein stilisiertes ä gibt — Stilalphabete kennen nur A–Z. In 𝐒𝐜𝐡ä𝐟𝐞𝐫 steht das ä deshalb schlicht zwischen fetten Buchstaben. Entweder bewusst als Akzent nutzen oder zur Umschrift greifen: Schaefer statt Schäfer.",
+        },
+        {
+          q: "Ist „Mueller“ statt „Müller“ falsch geschrieben?",
+          a: "Nein — ae, oe, ue und ss sind die amtliche Umschrift nach DIN 5008, so stehen Namen ohne Umlaute im Reisepass. Für einen Anzeigenamen ist Mueller damit korrekt und suchbar; der gestylte Mischmasch aus plain und stilisiert ist es nie.",
+        },
       ],
     },
   },
@@ -69,7 +89,7 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
       h1: "TikTok Font Generator",
       title: "TikTok Schrift Generator — Nickname ~24 & Bio ~80",
       description:
-        "Fancy Fonts für TikTok-Nicknames (ca. 24 Zeichen) und Bios (ca. 80). Live-Vorschau, Kopieren mit einem Tipp; der @Handle und Hashtags bleiben schlicht.",
+        "𝗧𝗶𝗸𝗧𝗼𝗸-Schrift, die in Captions und Bios auffällt. 180+ Unicode-Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
       platform: "TikTok",
       intro: [
         "TikTok-Nicknames akzeptieren ausgefallene Unicode-Zeichen, und die Bio verträgt die meisten Stile ebenfalls. Tippe deinen Nickname unten — Gamer-Rahmen, Schreibschrift, Fullwidth — und tippe zum Kopieren.",
@@ -92,6 +112,18 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
         "Kandidaten hier generieren und zwei oder drei markieren.",
         "In das Namensfeld einfügen und den Zähler im Blick behalten.",
         "Speichern, dann dein Profil auf einem anderen Gerät prüfen.",
+      ],
+      extraSections: [
+        {
+          heading: "Deutsche Langwörter gegen die ~24-Zeichen-Grenze",
+          paragraphs: [
+            "Der Nickname darf rund 24 Zeichen — Sehenswürdigkeit allein verbraucht 17 davon, und Deko wie ꧁꧂ kommt obendrauf. Lange Komposita also teilen: nachtfalter und sternenhimmel passen, ein abgeschnittener Rest sieht kaputt aus.",
+            "Fürs Bio bleiben ca. 80 Zeichen — genug für eine deutsche Kurzzeile plus schlichten Alias, den Leute tippen können, um dich zu finden. Und die Umlaut-Regel gilt hier wie überall: Stilalphabete kennen nur A–Z, in 𝐉ä𝐠𝐞𝐫 bleibt das ä einfach normal stehen.",
+          ],
+          links: [
+            { slug: "small-fonts", label: "Kapitälchen für kurze Bios" },
+          ],
+        },
       ],
       faq: [
         {
@@ -117,6 +149,14 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
         {
           q: "Wie oft darf ich meinen TikTok-Nickname ändern?",
           a: "Nickname-Änderungen sind ratenbegrenzt; ein fehlgeschlagenes Speichern kann dich eine Weile aussperren. Entscheide hier zuerst, markiere zwei Kandidaten und füge nur einen ein, bei dem du sicher bist.",
+        },
+        {
+          q: "Passt „Donnerstagabend“ in meinen TikTok-Namen?",
+          a: "Knapp nicht — 15 Zeichen sind zwei Drittel des ~24-Zeichen-Budgets, und ein Rahmen kostet extra. Teile das Kompositum (donnerstag, donnerstagvibes) oder verlege das lange Wort ins Bio und halte den Nickname kurz.",
+        },
+        {
+          q: "Warum ist mein Name halb stilisiert, halb normal?",
+          a: "An den Umlauten: ä, ö und ü haben keine stilisierten Formen, 𝐉ä𝐠𝐞𝐫 zeigt das ä plain. Kein Bug — die Stilalphabete decken nur A–Z ab. Für einen durchgestylten Look schreib Jäger als Jaeger oder wähle ein umlautfreies Wort.",
         },
       ],
     },
@@ -269,6 +309,18 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
         "Einfügen und speichern.",
         "Einen Kontakt fragen, wie es dargestellt wird — alte Androids sind die üblichen Kästchen-Sünder.",
       ],
+      extraSections: [
+        {
+          heading: "Straße, Vereinsleben und der richtige Ton",
+          paragraphs: [
+            "Auch ß hat keine stilisierte Form: In 𝐒𝐭𝐫𝐚ß𝐞 bleibt es schlicht zwischen fetten Buchstaben stehen. Sauberer ist die Umschrift Strasse — genau so schreiben Buchungen und alte Systeme ohnehin. Lieber konsequent ß oder konsequent ss, nicht mischen.",
+            "WhatsApp ist in Deutschland das Medium von Familie, Mannschaft und Verein. Für den Vereinschat gilt dasselbe wie für die Familiengruppe: dezente Stile reichen, Erkennbarkeit gewinnt. Der echte Name gehört ins Profil, die Deko in die Info-Zeile — so wirst du auch nach der nächsten Chorprobe noch gefunden.",
+          ],
+          links: [
+            { slug: "bold-fonts", label: "Fette Betonung für Nachrichten" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Funktionieren Fancy Fonts in WhatsApp-Nachrichten?",
@@ -294,6 +346,14 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
           q: "Können Screenreader gestylte WhatsApp-Namen lesen?",
           a: "Sie versuchen es, aber 𝓂𝒾𝓁𝓀 𝓉𝑒𝒶 kommt evtl. als Liste von „Schreibschrift“-Buchstabennamen heraus. Halte den Stil auf Profilname und Info beschränkt; schreibe Nachrichten, die verstanden werden müssen, in normalem Text.",
         },
+        {
+          q: "Was passiert mit ß in gestyltem WhatsApp-Text?",
+          a: "ß bleibt schlicht, denn Unicode hat keine stilisierte Form dafür — 𝐒𝐭𝐫𝐚ß𝐞 mischt fette und normale Zeichen. Für einen einheitlichen Look schreib Straße als Strasse, die amtliche Umschrift, und bleib dabei konsequent.",
+        },
+        {
+          q: "Kann ich den Namen unserer Familien- oder Verein-Gruppe stylen?",
+          a: "Ja, Gruppennamen nehmen dieselben Zeichen wie Profilnamen — das Feld ist nur kurz. Bewährt hat sich: echter Gruppenname, höchstens ein dezentes Symbolpaar dazu („★ Stammtisch ★“). Ein ganzes Symbolwort wird bei 30 Mitgliedern schnell unlesbar.",
+        },
       ],
     },
   },
@@ -303,7 +363,7 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
       h1: "Discord Font Generator",
       title: "Discord Text stylen — Namen, Status & Nachrichten",
       description:
-        "Gestyltes Unicode für Discord-Anzeigenamen, Server-Nicks (ca. 32), Status und Nachrichten — ohne Nitro. Live beim Tippen, Erwähnungen bleiben schlicht.",
+        "𝗗𝗶𝘀𝗰𝗼𝗿𝗱-Schrift für Servernamen und Nachrichten. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
       platform: "Discord",
       intro: [
         "Discord-Anzeigenamen, Server-Nicknames und Nachrichten akzeptieren alle ausgefallene Unicode-Zeichen — kein Nitro nötig, denn das sind Zeichen, keine Fonts. Tippe unten und tippe zum Kopieren.",
@@ -326,6 +386,18 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
         "Kandidaten hier generieren und den Favoriten kopieren.",
         "In das Namensfeld einfügen und speichern.",
         "Eine Nachricht und einen Ping testen — Erwähnungen müssen deinen schlichten Handle weiter treffen.",
+      ],
+      extraSections: [
+        {
+          heading: "Clan-Server, Nickname-Regeln und Umlaute",
+          paragraphs: [
+            "Deutsche Discord-Communities — vom eSport-Clan bis zum vereinartigen Stamm — nutzen die pro-Server-Trennung konsequent: im Clan ꧁ACE꧂, im Kumpel-Server schlicht. Der Trick ist die Aufteilung: Der kontoweite Anzeigename bleibt dein echter Name, der Stil wandert in den Server-Nickname.",
+            "Die Grenzen ähneln Spielen: ca. 32 Zeichen pro Namen, jedes Rahmenpaar kostet 2. Und die Umlaut-Lücke trifft deutsche Server hart — 𝔡𝔞𝔯𝔨𝔦𝔤𝔥𝔱 funktioniert, 𝔡ä𝔪𝔬𝔫 wird zum Mischwort, weil das ä plain bleibt. Rein gestylt heißt es also Daemon statt Dämon.",
+          ],
+          links: [
+            { slug: "game-name-generator", label: "Spielername-Rahmen für Clan-Server" },
+          ],
+        },
       ],
       faq: [
         {
@@ -352,6 +424,14 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
           q: "Kann ich in jedem Server einen anderen ausgefallenen Namen haben?",
           a: "Ja — Server-Nicknames werden pro Server gesetzt: in der einen Community 𝔡𝔞𝔯𝔨𝔦𝔤𝔥𝔱, in der anderen schlicht. Dein kontoweit gesetzter Anzeigename bleibt, was du in den Nutzereinstellungen setzt.",
         },
+        {
+          q: "Darf ich auf Gaming-Servern jeden gestylten Namen tragen?",
+          a: "Discord selbst lässt alles zu, aber viele deutsche Gaming- und Community-Server schreiben eigene Nickname-Regeln vor: lesbar, erkennbar, kein Admin-Look. Ein Blick in den #regeln-Kanal erspart dir, dass Mods den Namen zurücksetzen.",
+        },
+        {
+          q: "Wie kombiniere ich einen Clan-Tag mit einem Stil?",
+          a: "Wie im Spiel: Tag zuerst, dann Name — [TAG]꧁ACE꧂ oder ★彡ACE彡★. Der Tag bleibt schlicht und lesbar, der Stil trägt den Rest. Alles zusammen zählt gegen die ca. 32 Zeichen; wird es eng, kürze den Namen, nicht den Tag.",
+        },
       ],
     },
   },
@@ -361,7 +441,7 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
       h1: "Spielernamen Generator",
       title: "Spielernamen Generator — Rahmen, Strike & Stile",
       description:
-        "Gamer-Rahmen und gestylte IDs für jedes Spiel — Nicknames laufen meist über 6–16 Zeichen, Whitelists lehnen Exoten ab. Markieren, testen, speichern.",
+        "𝓖𝓪𝓶𝓮𝓻 — Spielernamen wie diese, Deko inklusive. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
       platform: "Spiele",
       intro: [
         "꧁ACE꧂, ♛𝐊𝐚𝐢𝐬𝐞𝐫♛, 𝗦𝗧𝗢𝗥𝗠 — die universelle Gamer-Rahmen-Grammatik, funktioniert in Shootern, MOBAs und Gacha-Spielen. Tippe deinen Namen, wähle einen Stil, kopiere in den Umbenennungsdialog.",
@@ -477,7 +557,7 @@ export const platformPagesDe: Record<string, { de: PlatformPageCopy }> = {
       h1: "Fortnite Name Generator",
       title: "Fortnite Name Generator — Epic Games Name Stile",
       description:
-        "Gestylte Namen für Fortnite und dein Epic Games-Konto — Nicknames laufen über ca. 3–16 Zeichen. Kandidaten markieren, paste-testen, dann speichern.",
+        "𝐕𝐢𝐜𝐭𝐨𝐫𝐲 — Fortnite-Namen wie diese, passend zum ca. 16-Zeichen-Limit. 180+ Stile, ein Tipp zum Kopieren. Gratis.",
       platform: "Fortnite",
       intro: [
         "꧁ACE꧂, ★彡blitz彡★, 𝗦𝗧𝗢𝗥𝗠 — auch in Fortnite funktioniert die Gamer-Rahmen-Grammatik, denn dein Anzeigename kommt vom Epic Games-Konto. Tippe unten und kopiere mit einem Tipp.",

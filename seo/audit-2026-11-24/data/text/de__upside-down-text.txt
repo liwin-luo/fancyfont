@@ -1,0 +1,57 @@
+URL: /de/upside-down-text
+TITLE: Umgedrehter Text Generator — Buchstaben spiegeln
+H1: Umgedrehter Text Generator
+---
+Start 
+ → Schriftstile 
+ → Umgedreht 
+Umgedrehter Text Generator
+ʇı dᴉlℲ — spiegle jeden Buchstaben und lasse die Zeichenkette rückwärts laufen, und die ganze Zeile liest sich kopfüber. Tippen, Vorschau, kopieren.
+ Buchstaben, Ziffern 1–9 und gängige Interpunktion haben alle umgedrehte Formen. Chinesisch hat keine und bleibt unverändert, gemischter Text kippt also auf halbem Weg — was seinen eigenen Spaß hat.
+ Dein Text Dreh es 7 /120 Zeichen 
+Stile suchen… 🔍 
+Kopfüber Buchstaben + Zahlen 
+sǝ ɥǝɹp
+Mit Abständen Beliebige Zeichen 
+D r e h e s
+Durchgestrichen Beliebige Zeichen 
+D̶r̶e̶h̶ ̶e̶s̶
+Schrägstrich Beliebige Zeichen 
+D̸r̸e̸h̸ ̸e̸s̸
+Im Kreis Buchstaben + Zahlen 
+Ⓓⓡⓔⓗ ⓔⓢ
+Blase Buchstaben + Zahlen 
+🅓🅡🅔🅗 🅔🅢
+Kapitälchen Nur Buchstaben 
+ᴅʀᴇʜ ᴇꜱ
+Monospace Buchstaben + Zahlen 
+𝙳𝚛𝚎𝚑 𝚎𝚜
+Fett Buchstaben + Zahlen 
+𝐃𝐫𝐞𝐡 𝐞𝐬
+Fullwidth Buchstaben + Zahlen 
+Ｄｒｅｈ　ｅｓ
+So funktioniert’s
+ 1 Tippe die Phrase ein, die du umdrehen willst.
+2 Prüfe die Vorschau — auch Interpunktion kippt.
+3 Kopiere und füge in eine Signatur oder einen Kommentar ein.
+4 Soll auch der chinesische Teil seltsam aussehen? Füge einen Rahmen oder Abstände aus dem Dekorator hinzu.
+Es ist keine Rotation — es ist Ersetzung
+ Umgedrehter Text ist kein Grafikeffekt: Die Engine tauscht jeden Buchstaben gegen einen Unicode-Lookalike (a→ɐ, e→ǝ) und kehrt dann die Zeichenkette um, dadurch läuft die Leserichtung rechts nach links und die Zeile wirkt invertiert.
+ Die Zuordnung deckt beide Schreibweisen, Ziffern und gängige Interpunktion ab; Zeichen ohne umgedrehte Form (wie W oder Chinesisch) bleiben, wo sie sind. Es bleibt ganz normaler Text — Kopieren, Einfügen und Zähler verhalten sich alle normal.
+Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
+FAQ
+ Zeigt umgedrehter Text auf Handys alles korrekt an? ＋ Ja — die Spiegelzeichen sind gewöhnliche Buchstaben, die von mainstream Systemfonts abgedeckt werden. Ein paar Formen sehen von Natur aus leicht seltsam aus.
+ Warum ist das Chinesische nicht gekippt? ＋ Unicode hat keine gespiegelten Han-Glyphen, Chinesisch bleibt also unverändert. Rahme es oder weite es mit Abständen für den „da stimmt was nicht“-Effekt.
+ Wie lese ich es zurück? ＋ Füge es wieder in das Feld ein und kippe erneut — die Transformation ist ihr eigenes Inverses.
+ Verstehen Screenreader umgedrehten Text? ＋ Nein — sie lesen die Spiegelbuchstaben, wie geschrieben, was wie Kauderwelch klingt, und die Umkehrung verdreht die Reihenfolge zusätzlich. Kippe nur kurze, dekorative Zeilen.
+ Warum sind manche Buchstaben aufrecht geblieben? ＋ Ein paar Zeichen haben keinen umgedrehten Lookalike — W ist der berühmte — also bleiben sie, wie getippt. Es ist eine Lücke in Unicodes Spiegeltabelle, kein Bug im Generator.
+ Kann ich umgedrehten Text in einem Benutzernamen benutzen? ＋ Anzeigenamen nehmen ihn meist; strenge @Handles und Login-Felder lehnen die Spiegelzeichen typischerweise ab. Teste zuerst im echten Feld — und bedenke, dass niemand ihn tippen kann, um dich zu suchen.
+Weitere Tools
+ Zalgo
+ Stapele verfluchte Zeichen in drei Intensitäten. Ein Tipp zum Kopieren, oder befreie den Text mit dem eingebauten Cleaner. Screenreader überspringen es.
+ Blubber
+ Wickle jeden Buchstaben ein: gefüllte Bubbles, dünne Kreise, Klammern und quadratische Badges. Live-Vorschau, ein Tipp zum Kopieren für Namen und Nummerierung.
+ Durchgestrichen
+ Durchstreichen, Slash oder Unterstreichen für jeden Text — Chinesisch und Emoji inklusive. Ein Tipp zum Kopieren; Screenreader lesen den Basistext noch.
+ Verrückt
+ Verrückter Schriftgenerator für Bios, Spielnamen und Chats: Zalgo, umgedreht, Fraktur und gespreizte wilde Stile. Ein Tipp zum Kopieren — kostenlos.

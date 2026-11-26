@@ -1,0 +1,58 @@
+URL: /de/strikethrough-text
+TITLE: Durchgestrichener Text — Generator für Copy Paste
+H1: Durchgestrichener Text Generator
+---
+Start 
+ → Schriftstile 
+ → Durchgestrichen 
+Durchgestrichener Text Generator
+Chat-Apps lassen dich kein Wort durchstreichen — hier ist die Linie in den Zeichen eingebacken, deshalb überlebt sie jedes Einfügen und funktioniert in jeder Schrift.
+ Durchgestrichen für Witze und Korrekturen, unterstrichen für Betonung; sechs Varianten von einfachen Linien bis doppelten Unterstreichungen.
+ Dein Text Durchgestrichen 15 /120 Zeichen 
+Stile suchen… 🔍 
+Durchgestrichen Beliebige Zeichen 
+D̶u̶r̶c̶h̶g̶e̶s̶t̶r̶i̶c̶h̶e̶n̶
+Schrägstrich Beliebige Zeichen 
+D̸u̸r̸c̸h̸g̸e̸s̸t̸r̸i̸c̸h̸e̸n̸
+Fett durchgestrichen Buchstaben + Zahlen 
+𝐃̶𝐮̶𝐫̶𝐜̶𝐡̶𝐠̶𝐞̶𝐬̶𝐭̶𝐫̶𝐢̶𝐜̶𝐡̶𝐞̶𝐧̶
+Unterstrichen Beliebige Zeichen 
+D̲u̲r̲c̲h̲g̲e̲s̲t̲r̲i̲c̲h̲e̲n̲
+Doppelt unterstrichen Beliebige Zeichen 
+D̳u̳r̳c̳h̳g̳e̳s̳t̳r̳i̳c̳h̳e̳n̳
+Fett unterstrichen Buchstaben + Zahlen 
+𝐃̲𝐮̲𝐫̲𝐜̲𝐡̲𝐠̲𝐞̲𝐬̲𝐭̲𝐫̲𝐢̲𝐜̲𝐡̲𝐞̲𝐧̲
+Kursiv unterstrichen Nur Buchstaben 
+𝐷̲𝑢̲𝑟̲𝑐̲𝑕̲𝑔̲𝑒̲𝑠̲𝑡̲𝑟̲𝑖̲𝑐̲𝑕̲𝑒̲𝑛̲
+Fett Buchstaben + Zahlen 
+𝐃𝐮𝐫𝐜𝐡𝐠𝐞𝐬𝐭𝐫𝐢𝐜𝐡𝐞𝐧
+Monospace Buchstaben + Zahlen 
+𝙳𝚞𝚛𝚌𝚑𝚐𝚎𝚜𝚝𝚛𝚒𝚌𝚑𝚎𝚗
+Glitch leicht Beliebige Zeichen 
+⚠ Dichte Symbole können manche Apps und Screenreader verwirren.
+ D̘ùr̬c͈h͍g̰e̾ͅs̊t̊ri̹ć̦h̫̆é̫n̆
+So funktioniert’s
+ 1 Tippe das Wort oder die Phrase ein, die durchgestrichen werden soll.
+2 Durchgestrichen liest sich als „durchgestrichen“; Unterstreichung liest sich als Betonung.
+3 Kopiere und füge in Chat, Bio oder Kommentar ein.
+4 Die Linienausrichtung hängt vom Font des Lesers ab — leichte Versätze sind normal.
+Wie kombinierende Zeichen Linien zeichnen
+ Die Linien sind keine Grafiken — es sind Unicodes kombinierende Zeichen (U+0336 und Verwandte), die auf jedes Zeichen gestapelt werden. Die Darstellung zieht die Linie durch das vorherige Glyph, deshalb funktioniert der Trick auch auf Chinesisch und Emoji.
+ Der Preis: Der kopierte Text zählt grob doppelt — jedes sichtbare Zeichen trägt ein unsichtbares. Achte in strengen Eingabefeldern auf den Zähler.
+Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
+FAQ
+ Funktioniert Durchgestrichenes auf Chinesisch? ＋ Ja — auch jedes Han-Zeichen bekommt die Linie. Manche Fonts rendern sie auf CJK-Glyphen dünner; der Effekt variiert je Plattform.
+ Warum hat sich meine Zeichenzahl verdoppelt? ＋ Jedes sichtbare Zeichen trägt ein unsichtbares kombinierendes Zeichen, das Zähler mitzählen. Durchgestrichener Text ist etwa doppelt so lang wie er aussieht.
+ Kann ich unterstrichenen Text als Spielname benutzen? ＋ Kommt aufs Spiel an. Die meisten akzeptieren kombinierende Zeichen; strenge Anti-Cheat-Validierungen können ablehnen. Teste im Umbenennungs-Dialog, bevor du eine Namensänderungskarte investierst.
+ Lesen Screenreader durchgestrichenen Text noch vor? ＋ Ja — die kombinierenden Zeichen ändern die Basisbuchstaben nicht, die Wörter kommen also durch. Der „durchgestrichen“-Witz geht für Zuhörer allerdings verloren; verlasse dich nicht auf die Linie als Bedeutung.
+ Wie entferne ich einen Durchstreicher später wieder? ＋ Lösche den Text und tippe ihn neu — die Zeichen sind Teil der Buchstaben, nichts kann sie auschalten. Ein Tool, das kombinierende Zeichen stript (wie ein Zalgo-Cleaner), macht es ebenfalls rückgängig.
+ Kann ich auch Emoji durchstreichen? ＋ Ja — kombinierende Zeichen stapeln sich auf jedes Zeichen, Emoji inklusive. Die Darstellung variiert: Manche Apps ziehen die Linie sauber, andere versetzen sie oder lassen sie am Emoji-Glyph weg.
+Weitere Tools
+ Fett
+ 𝐁𝐨𝐥𝐝 — dick und lesbar, überlebt jede App. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+ Zalgo
+ Stapele verfluchte Zeichen in drei Intensitäten. Ein Tipp zum Kopieren, oder befreie den Text mit dem eingebauten Cleaner. Screenreader überspringen es.
+ Zahlen
+ Ziffern in ① 𝟙 ➊ — sechs stilisierte Familien für Daten, Türnummern und IDs. Ehrliche Abdeckungshinweise; Kopieren mit einem Tipp.
+ Kursiv
+ Kursiver Textgenerator für geneigte Buchstaben: klassische Serif kursiv und klare Sans kursiv. Einfügen in Bios, Captions und Chats — sofortige Vorschau.

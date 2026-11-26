@@ -1,0 +1,17 @@
+URL: /about
+TITLE: About — FancyFont
+H1: About FancyFont
+---
+Home 
+ → About 
+ About FancyFont
+ FancyFont is a fancy-text toolkit: it turns letters and numbers into styled Unicode characters and decorates nicknames with symbol frames. Every conversion runs in your browser — nothing you type reaches a server.
+ How we make content
+ Every style page, platform page and guide is written by hand from one shared fact base: the output is ordinary text; styled glyphs cover only Latin letters and digits; platform rules change without notice.
+ Wherever platform limits appear, we mark them “about” and point to the platform&#x27;s own live counter — we don&#x27;t make claims we can&#x27;t verify, and we don&#x27;t speak for any platform.
+Honest labeling
+ Styles that render poorly on old devices or rare fonts carry a visible ⚠ risk note on the card itself — not buried in a help page. Symbol sources, coverage limits and counting quirks are explained on the page where you use them.
+ This site is independent and unaffiliated with any platform, game or app mentioned; all trademarks belong to their owners.
+Technical notes
+ The site is fully static: no accounts, no tracking cookies. Favorites and recent copies live in your browser&#x27;s localStorage and belong to your device alone.
+ Found a bug or want a new style? The contact page has our inbox.

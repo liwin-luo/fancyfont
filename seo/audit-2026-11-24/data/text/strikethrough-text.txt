@@ -1,0 +1,61 @@
+URL: /strikethrough-text
+TITLE: Strikethrough Text Generator — Slash & Underlines
+H1: Strikethrough Text Generator
+---
+Home 
+ → Font styles 
+ → Strikethrough 
+Strikethrough Text Generator
+Chat apps won&#x27;t let you strike a word — here the line is baked into the characters, so it survives every paste and works on any script.
+ Strikethrough for jokes and corrections, underline for emphasis; six variants from single lines to double underlines.
+ Your text Line Through 12 /120 characters 
+Search styles… 🔍 
+Strikethrough Any character 
+L̶i̶n̶e̶ ̶T̶h̶r̶o̶u̶g̶h̶
+Slashed Any character 
+L̸i̸n̸e̸ ̸T̸h̸r̸o̸u̸g̸h̸
+Bold strikethrough Letters + digits 
+𝐋̶𝐢̶𝐧̶𝐞̶ ̶𝐓̶𝐡̶𝐫̶𝐨̶𝐮̶𝐠̶𝐡̶
+Underline Any character 
+L̲i̲n̲e̲ ̲T̲h̲r̲o̲u̲g̲h̲
+Double underline Any character 
+L̳i̳n̳e̳ ̳T̳h̳r̳o̳u̳g̳h̳
+Bold underline Letters + digits 
+𝐋̲𝐢̲𝐧̲𝐞̲ ̲𝐓̲𝐡̲𝐫̲𝐨̲𝐮̲𝐠̲𝐡̲
+Italic underline Letters only 
+𝐿̲𝑖̲𝑛̲𝑒̲ ̲𝑇̲𝑕̲𝑟̲𝑜̲𝑢̲𝑔̲𝑕̲
+Bold Letters + digits 
+𝐋𝐢𝐧𝐞 𝐓𝐡𝐫𝐨𝐮𝐠𝐡
+Monospace Letters + digits 
+𝙻𝚒𝚗𝚎 𝚃𝚑𝚛𝚘𝚞𝚐𝚑
+Glitch light Any character 
+⚠ Dense marks can confuse some apps and screen readers.
+ L̻i̜̇n̹e̋ ̠T̥ḧ͉r̃oṵgh
+How to use
+ 1 Type the word or phrase to line through.
+2 Strikethrough reads as “crossed out”; underline reads as emphasis.
+3 Copy and paste into chat, a bio or a comment.
+4 Line alignment depends on the reader&#x27;s font — slight offsets are normal.
+How combining marks draw lines
+ The lines aren&#x27;t graphics — they&#x27;re Unicode combining marks (U+0336 and friends) stacked onto each character. Rendering draws the line through the previous glyph, which is why the trick works on Chinese and emoji too.
+ The cost: copied text counts roughly double — every visible character carries an invisible mark. Watch the counter in strict input fields.
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ Screen reader safety
+ Screen readers may announce 𝗕𝗼𝗹𝗱 as “mathematical bold capital B…” — cool for you, noise for blind users. The real costs and the boundaries.
+FAQ
+ Does strikethrough work on Chinese? ＋ Yes — every Han character gets the line too. Some fonts render it thinner on CJK glyphs; the effect varies by platform.
+ Why did my character count double? ＋ Every visible character carries an invisible combining mark that counters include. Struck text is about twice as long as it looks.
+ Can I use underlined text as a game name? ＋ Depends on the game. Most accept combining marks; strict anti-cheat validations may refuse. Test in the rename dialog before spending a name-change card.
+ Will screen readers still read struck-through text? ＋ Yes — the combining marks don&#x27;t change the base characters, so the words come through. The “crossed out” joke is lost on listeners, though; don&#x27;t rely on the line to carry meaning.
+ How do I remove a strikethrough later? ＋ Delete the text and retype it — the marks are part of the characters, so nothing can toggle them off. A tool that strips combining marks (like a zalgo cleaner) also undoes it.
+ Can I strike through emoji too? ＋ Yes — combining marks stack on any character, emoji included. Rendering varies: some apps draw the line cleanly, others offset it or skip it on the emoji glyph.
+Try another style
+ Bold
+ 𝐁𝐨𝐥𝐝 — thick, readable text that survives every app. 180+ styles, live preview, one-tap copy for names, bios and titles. Free.
+ Zalgo
+ Stack cursed fancy-text marks in three intensities on any character. Copy in one tap, or strip corruption with the built-in cleaner. Screen readers skip it.
+ Numbers
+ Turn digits into ① 𝟙 ➊ — six fancy digit families for dates, door numbers and IDs. Honest coverage notes; copy in one tap.
+ Italic
+ Italic fancy-text generator for slanted copy-and-paste letters: serif italic and clean sans italic. Paste into bios, captions and chats — instant preview.

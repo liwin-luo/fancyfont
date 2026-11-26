@@ -1,0 +1,64 @@
+URL: /pt-br/bubble-fonts
+TITLE: Gerador de Letras Bolha — ⓐ, quadradas e (parênteses)
+H1: Gerador de Letras Bolha
+---
+Início 
+ → Estilos de letra 
+ → Bolha 
+Gerador de Letras Bolha
+Letras dentro de círculos e caixas: 🅑🅤🅑🅑🅛🅔 bolhas cheias, ⓑⓤⓑⓑⓛⓔ círculos finos, além das variantes entre parênteses e quadradas. Digite, veja a prévia, toque para copiar.
+ As quatro molduras variam em peso: as bolhas são as mais pesadas, os círculos finos as mais leves, os parênteses as mais levinhas, os quadrados as mais parecidas com emblema (cuidado com a renderização em emoji).
+ Seu texto Bolha 5 /120 caracteres 
+Buscar estilos… 🔍 
+Com emoji 
+ Bolha Letras + números 
+🅑🅞🅛🅗🅐
+Circulada Letras + números 
+Ⓑⓞⓛⓗⓐ
+Entre parênteses Alguns caracteres 
+🄑⒪⒧⒣⒜
+Quadrada Só letras 
+⚠ Costuma aparecer como emoji colorido.
+ 🄱🄾🄻🄷🄰
+Circulada escura Letras + números 
+⚠ Costuma aparecer como emoji colorido.
+ 🅑🅞🅛🅗🅐
+Quadrada escura Só letras 
+⚠ Costuma aparecer como emoji colorido.
+ 🅱🅾🅻🅷🅰
+Negrito Letras + números 
+𝐁𝐨𝐥𝐡𝐚
+Cursiva Só letras 
+ℬℴ𝓁𝒽𝒶
+Larga Letras + números 
+Ｂｏｌｈａ
+Monoespaçada Letras + números 
+𝙱𝚘𝚕𝚑𝚊
+Como usar
+ 1 Digite uma palavra — de 2 a 6 letras funciona melhor.
+2 Compare as quatro molduras e escolha a densidade que combina com o contexto.
+3 Copie e cole em um nome, cartão de grupo ou lista numerada.
+4 Se os quadrados virarem emoji coloridos, troque para bolhas ou círculos.
+Duas famílias de letras delimitadas
+ As letras de círculo fino vêm do clássico Enclosed Alphanumerics do Unicode (vizinhos de ①②③), que também cobre dígitos circulados de 1 a 20; as bolhas cheias e os quadrados vêm do bloco Enclosed mais novo, onde alguns caracteres têm apresentação de emoji.
+ É essa identidade de emoji que faz 🅱 às vezes aparecer em cores — uma dupla identidade, não um bug. Troque de estilo quando uma plataforma impõe a forma colorida.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ Por que aparecem quadradinhos
+ Quadradinhos (□) significam que o receptor não tem o glifo: a cópia não veio quebrada. O mecanismo, estilos de risco e como resolver.
+Perguntas frequentes
+ Os números também ganham moldura? ＋ Sim — bolhas e círculos cobrem 0–9, e os parênteses cobrem 1–20. Listas numeradas como ⓶⓪⓶ funcionam de cara.
+ Por que minha letra quadrada ficou colorida? ＋ Caracteres como 🅱🅰 têm identidade de emoji e algumas plataformas preferem essa renderização. Use círculos finos quando quiser a forma simples em preto e branco.
+ Letras bolha funcionam para frases longas? ＋ Não — caracteres delimitados são visualmente densos e ficam ruidosos rápido. Palavras soltas, números e palavras-chave são a dose certa.
+ Letras de círculo contam como dois caracteres? ＋ Uma cada na maioria dos contadores, mas letras delimitadas são largas — algumas plataformas contam a largura de exibição como 2. Cole primeiro e observe o contador da própria plataforma.
+ Letras bolha são legíveis para leitores de tela? ＋ Não com fluidez — muitos anunciam ⓑ como “letra latina minúscula b com círculo”. Serve para nome de exibição; mantenha frases e tudo que é lido em voz alta em letras simples.
+ Preciso instalar uma fonte de letras bolha? ＋ Não — são caracteres Unicode, não arquivos de fonte. Nada para instalar e sem cadastro; as bolhas viajam dentro do próprio texto copiado.
+Teste outro estilo
+ Fofo
+ 🅒🅤🅣🅔 — letras suaves e redondas para bios e apelidos. 180+ estilos, copie num toque. Grátis.
+ Números
+ Números bonitos e estilosos: negrito, vazado, monoespaçado, circulado ① e bolha ➊. Renderizam ao digitar e copiam com um toque, para anos e listas.
+ Invertido
+ Letras invertidas bonitas: glifos espelhados e ordem ao contrário, em tempo real ao digitar e copiar com um toque. A clássica assinatura de pegadinha.
+ Coração
+ Texto com coração para copiar e colar: letras script com um coração ♡ de cada lado, ou uma linha de flor ✿. Grátis no navegador, sem instalar nada.

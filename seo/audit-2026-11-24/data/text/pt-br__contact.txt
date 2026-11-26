@@ -1,0 +1,13 @@
+URL: /pt-br/contact
+TITLE: Contato — FancyFont
+H1: Fale com a gente
+---
+Início 
+ → Contato 
+ Fale com a gente
+ Um único e-mail chega à equipe: hello@fancyfont.tools
+ Conte em qual página você estava, seu navegador/aparelho e o que aconteceu — capturas de tela ajudam. Costumamos responder em até uma semana.
+ O que recebemos com prazer
+ Relatos de bugs (estilos renderizando errado, páginas se comportando mal); pedidos de estilos e decorações; correções quando as regras das plataformas mudam; propostas de parceria — apresente a sua organização.
+O que não atendemos
+ Recursos de conta: não temos vínculo com nenhuma plataforma e não podemos agir sobre bans. Publicidade paga: não aceitamos. Pedidos para “burlar a validação de uma plataforma”: elas existem para proteger as pessoas, e não vamos responder.

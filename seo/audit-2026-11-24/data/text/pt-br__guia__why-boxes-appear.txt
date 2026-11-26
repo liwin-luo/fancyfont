@@ -1,0 +1,38 @@
+URL: /pt-br/guia/why-boxes-appear
+TITLE: Texto Estilizado Vira Quadradinhos (□): Como Resolver
+H1: Por Que Texto Estilizado Vira Quadradinhos (□) em Alguns Aparelhos
+---
+Início 
+ → Guias 
+ → Por que aparecem quadradinhos 
+Por Que Texto Estilizado Vira Quadradinhos (□) em Alguns Aparelhos
+📦 
+Publicado em 2026.11.07 · Atualizado em 2026.11.07
+Nesta página
+ Glifo faltando, não dado faltando 
+ Estilos de alto risco contra baixo risco 
+ A ordem de recuperação 
+ Na sua tela está tudo certo, mas chega como uma fila de quadradinhos □ no celular antigo — a falha clássica do texto estilizado. Quadradinhos não são corrupção e nada se perdeu na cópia: o outro aparelho simplesmente não tem o desenho daquele caractere.
+ Este guia cobre o mecanismo, quais estilos são arriscados, quais são quase infalíveis e a ordem de recuperação.
+ Glifo faltando, não dado faltando
+ Para exibir um caractere, a biblioteca de fontes do aparelho precisa de um desenho para ele. O Unicode cataloga dezenas de milhares de caracteres e nenhum aparelho vem com o desenho de todos. O caractere chegou inteiro — o aparelho é que não consegue pintá-lo, então desenha uma caixa de espaço reservado dizendo “tem um caractere aqui que eu não sei desenhar”.
+ Por isso os quadradinhos são sempre um problema do lado de quem recebe: você vê certo, eles veem quadradinhos — suas fontes cobrem, as deles não.
+Estilos de alto risco contra baixo risco
+ ■ Decorações de escritas exóticas: ꧁ ꧇ ᨳ, do javanês e do lontara — energia gamer ótima, taxa alta de quadradinhos em aparelhos antigos. 
+ ■ Caracteres com apresentação de emoji: 🅱 ⚜ viram emoji coloridos à força em algumas plataformas — não é o visual que você escolheu. 
+ ■ Marcas de combinação densas: o zalgo empilha dezenas de marcas; renderizadores antigos engasgam. 
+ ■ Escolhas de baixo risco: letras fullwidth (item carimbado do CJK), dígitos circulados ① e símbolos básicos ♡ ★ ✿ — cobertura quase universal. 
+A ordem de recuperação
+ Primeiro troque o estilo — toda intenção tem um irmão mais seguro (꧁꧂ → 『』, 🅱 → 𝗕). Depois troque o símbolo — decorações exóticas → básicos ♡ ★. Por fim aceite o limite — num aparelho de dez anos qualquer coisa estilizada pode falhar, então mantenha mensagens importantes simples. 
+ O seguro mais barato: veja seu próprio post em um segundo aparelho antes de valer.
+Perguntas frequentes
+ A outra pessoa consegue copiar o texto quadradinho corretamente? ＋ Sim — o quadradinho é só um substituto de exibição; o dado está intacto. Encaminhado para um aparelho com fontes melhores, aparece perfeito.
+ Existe um estilo que aparece em todo lugar? ＋ Letras fullwidth, dígitos circulados e símbolos básicos chegam perto — mas nada é 100%. Escolha com a expectativa de “funciona em quase tudo”.
+Experimente
+ Limpador de zalgo
+ Remova as marcas empilhadas de um texto quebrado.
+ Fontes fofas
+ Decorações com nota de compatibilidade em cada cartão.
+ Sombria
+ Abra e experimente enquanto lê.
+← Guias

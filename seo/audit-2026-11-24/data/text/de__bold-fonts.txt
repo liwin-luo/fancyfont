@@ -1,0 +1,63 @@
+URL: /de/bold-fonts
+TITLE: Fetter Text Generator — Serif, Sans & fett kursiv
+H1: Fetter Text Generator
+---
+Start 
+ → Schriftstile 
+ → Fett 
+Fetter Text Generator
+Die meisten Chat-Apps und sozialen Plattformen können kein einzelnes Wort fett setzen — hier sind die Zeichen selbst fett, deshalb überlebt die Betonung jedes Einfügen.
+ Vier Stärken zur Auswahl: klassisch fett, klare Sans fett, fett kursiv und kursiv. Auch Ziffern bekommen fette Formen, sodass Daten und Nummern funktionieren.
+ Dein Text Fett 2026 9 /120 Zeichen 
+Stile suchen… 🔍 
+Fett Buchstaben + Zahlen 
+𝐅𝐞𝐭𝐭 𝟐𝟎𝟐𝟔
+Sans fett Buchstaben + Zahlen 
+𝗙𝗲𝘁𝘁 𝟮𝟬𝟮𝟲
+Fett kursiv Nur Buchstaben 
+𝑭𝒆𝒕𝒕 2026
+Kursiv Nur Buchstaben 
+𝐹𝑒𝑡𝑡 2026
+Sans fett kursiv Buchstaben + Zahlen 
+𝙁𝙚𝙩𝙩 𝟮𝟬𝟮𝟲
+Sans kursiv Nur Buchstaben 
+𝘍𝘦𝘵𝘵 2026
+Kontur Buchstaben + Zahlen 
+𝔽𝕖𝕥𝕥 𝟚𝟘𝟚𝟞
+Monospace Buchstaben + Zahlen 
+𝙵𝚎𝚝𝚝 𝟸𝟶𝟸𝟼
+Im Quadrat Nur Buchstaben 
+⚠ Wird auf manchen Geräten als farbiges Emoji dargestellt.
+ 🄵🄴🅃🅃 2026
+Unterstrichen Beliebige Zeichen 
+F̲e̲t̲t̲ ̲2̲0̲2̲6̲
+So funktioniert’s
+ 1 Tippe das Wort, die Phrase oder Zahl ein, die du betonen willst.
+2 Vergleiche die vier Stärken — fett für Überschriften, kursiv für Akzente.
+3 Kopiere, füge in Chat, Signatur oder Titel ein.
+4 Wenn die Ziel-App es seltsam darstellt, wechsle zur fetten Sans.
+Fett auf Zeichenebene
+ Dieses Fett ist etwas anderes als das in einer Textverarbeitung: Es ist kein Formatflag, sondern ein Tausch in den Block „Mathematical Bold“ von Unicode. Die Fette steckt im Zeichen selbst, unabhängig von jeder Layout-Engine.
+ Der Preis ist die Barrierefreiheit: Screenreader kündigen 𝗕𝗼𝗹𝗱 vielleicht als „mathematisches Sans Bold B…“ an — Lärm für hörgeschädigte Zuhörer. Bleib bei kurzen Phrasen, nie bei Absätzen.
+Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
+Weitere Guides
+ Was sind Zierfonts?
+ Zierfonts sind keine Font-Dateien, sondern gestylte Unicode-Zeichen. Das Prinzip dahinter, wo es funktioniert, wo es scheitert und was es unterscheidet.
+FAQ
+ Funktioniert Fett in Chat-Apps wie WhatsApp oder Discord? ＋ Ja — die Fette steckt in den Zeichen selbst, deshalb behalten Chat-Bubbles sie ohne jegliche Format-Syntax.
+ Kann ich Fett mit Chinesisch oder Emoji mischen? ＋ Ja. Chinesisch und Emoji haben keine fetten Formen und bleiben unverändert, während die lateinischen Teile fett werden — gemischter Text funktioniert problemlos.
+ Kann ich fette Zeichen in Hashtags benutzen? ＋ Besser nicht. Hashtags matchen normale Buchstaben; ein stilisiertes #Fett wird weder indexiert noch klickbar. Halte Hashtags in gewöhnlichen Zeichen.
+ Kommen Screenreader mit fetten Zeichen klar? ＋ Schlecht — sie kündigen 𝗕 vielleicht als „mathematisches Sans Bold B“ an statt einfach als B. Fettdruck für ein, zwei Wörter maximum, und halte alles, was vorgelesen werden soll, im Klartext.
+ Warum zeigen fette Buchstaben auf manchen Handys Kästchen? ＋ Den Fonts des empfangenden Geräts fehlen Glyphen für den mathematischen Block — selten, aber auf sehr alten Systemen üblich. Nichts kann der Absender reparieren; schicke es im Notfall als Klartext nochmal.
+ Überlebt das Fett das Einfügen in Word oder Google Docs? ＋ Ja — die Fette wohnt in den Zeichen selbst, deshalb überlebt sie Dokumente, Tabellen und E-Mails. Sie bleibt sogar fett, wo die eigene Formatierung der App weggestrippt würde.
+Anderen Stil ausprobieren
+ Durchgestrichen
+ Durchstreichen, Slash oder Unterstreichen für jeden Text — Chinesisch und Emoji inklusive. Ein Tipp zum Kopieren; Screenreader lesen den Basistext noch.
+ Zahlen
+ Ziffern in ① 𝟙 ➊ — sechs stilisierte Familien für Daten, Türnummern und IDs. Ehrliche Abdeckungshinweise; Kopieren mit einem Tipp.
+ Schreibschrift
+ ℋℯ𝓁𝓁ℴ — verwandle Buchstaben in fließende Schreibschrift wie diese. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+ Cool
+ Cooler Schriftgenerator für Copy-Paste-Namen: fette Buchstaben mit Blitz ⚡, Sternflügeln ★彡 oder 『』-Klammern. Kostenlos — tippen, vergleichen, kopieren.
+ Kursiv
+ Kursiver Textgenerator für geneigte Buchstaben: klassische Serif kursiv und klare Sans kursiv. Einfügen in Bios, Captions und Chats — sofortige Vorschau.

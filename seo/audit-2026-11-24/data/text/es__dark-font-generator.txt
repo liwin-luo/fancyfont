@@ -1,0 +1,71 @@
+URL: /es/dark-font-generator
+TITLE: Generador de letras oscuras — gótica, calaveras y espadas
+H1: Generador de letras oscuras
+---
+Inicio 
+ → Estilos de letra 
+ → Oscura 
+Generador de letras oscuras
+Escribe una palabra y las filas oscuras la arman en letra gótica con un símbolo oscuro cada una: una calavera ☠ o un par de espadas cruzadas ⚔. El estilo emo es exactamente esta mezcla: letras fraktur más una marca. El alfabeto pelado, sin calaveras, vive en la página gótica.
+ Las letras son Unicode Fraktur; el corte grueso en negrita lleva los adornos y se sigue leyendo en tamaños chicos. Los dígitos se quedan como los escribiste — Unicode no tiene números fraktur — y la calavera es un símbolo que puede dibujarse un poco distinto en cada teléfono.
+ Tu texto Oscuridad 9 /120 caracteres 
+Buscar estilos… 🔍 
+Con emoji 
+ Gótica Solo letras 
+𝔒𝔰𝔠𝔲𝔯𝔦𝔡𝔞𝔡
+Gótica negrita Solo letras 
+𝕺𝖘𝖈𝖚𝖗𝖎𝖉𝖆𝖉
+Negrita Letras + números 
+𝐎𝐬𝐜𝐮𝐫𝐢𝐝𝐚𝐝
+Negrita tachada Letras + números 
+𝐎̶𝐬̶𝐜̶𝐮̶𝐫̶𝐢̶𝐝̶𝐚̶𝐝̶
+Con barra Cualquier carácter 
+O̸s̸c̸u̸r̸i̸d̸a̸d̸
+Contorno Letras + números 
+𝕆𝕤𝕔𝕦𝕣𝕚𝕕𝕒𝕕
+Monoespaciada Letras + números 
+𝙾𝚜𝚌𝚞𝚛𝚒𝚍𝚊𝚍
+Glitch suave Cualquier carácter 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ Õ̡šc̥̾u͍r͈ida̻d͉̀
+Circulada oscura Letras + números 
+⚠ A menudo se muestra como emoji a color.
+ 🅞🅢🅒🅤🅡🅘🅓🅐🅓
+Negrita subrayada Letras + números 
+𝐎̲𝐬̲𝐜̲𝐮̲𝐫̲𝐢̲𝐝̲𝐚̲𝐝̲
+Combinaciones decorativas
+ Usando «Oscuridad» como ejemplo: el estilo principal envuelto en cada par decorativo. Copia y cambia el texto por el tuyo.
+ Calaveras
+ ☠ 𝔒𝔰𝔠𝔲𝔯𝔦𝔡𝔞𝔡 ☠
+ Estructura : ☠ + … + ☠
+Espadas
+ ⚔ 𝔒𝔰𝔠𝔲𝔯𝔦𝔡𝔞𝔡 ⚔
+ Estructura : ⚔ + … + ⚔
+Cómo usarlo
+ 1 Escribe tu nombre de una palabra o tu lema — Noche, Cuervo, lo que deba verse sombrío.
+2 Compara las filas de calavera y espadas con la gótica gruesa pelada de abajo; también hay variantes tachadas, con barra y subrayadas.
+3 Copia una fila y pégala en un nombre de Discord, una bio o un post de Halloween.
+4 Si la calavera sale como un cuadro vacío en un teléfono, copia la fila de las espadas o la de fraktur pelada.
+El look oscuro decorado
+ Los dos estilos fraktur convierten solo la A–Z y la a–z: dígitos, tildes y otros alfabetos pasan sin cambios. La calavera y las espadas son símbolos aparte en las filas decoradas y, como las letras, cuentan en los límites de nombre.
+ Dónde encaja: bios oscuras y nombres de Discord, nombres emo o de una sola palabra, y líneas de Halloween que igual hay que copiar como texto. Los juegos que exigen ASCII plano rechazan el fraktur sin apelación, así que revisa la vista previa del juego antes de renombrar nada importante.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Guías relacionadas
+ Por qué salen cuadros
+ Los cuadros (□) significan que al receptor le falta el glifo: la copia no falló. El mecanismo, los estilos de riesgo y cómo arreglarlo.
+Preguntas frecuentes
+ ¿El texto emo es distinto del gótico? ＋ Gótico, en este sitio, es el alfabeto blackletter pelado. Emo es ese alfabeto más una calavera o una espada — o sea, esta página.
+ ¿Puedo descargar una fuente oscura? ＋ No. Copias caracteres. Un archivo de fuente habría que instalarlo, y aquí no se instala nada — por eso el estilo sobrevive al pegado.
+ ¿Por qué algunas letras se ven distintas? ＋ El fraktur conserva formas históricas para C, H, I, R y Z, y Unicode no tiene dígitos fraktur, así que los números quedan planos. Esa forma es el alfabeto, no un fallo.
+ ¿El texto oscuro funciona en bios de Instagram? ＋ Sí: las letras fraktur se pegan en bios y nombres visibles de Instagram en teléfonos modernos. El usuario queda plano, y algunos Android viejos pueden echar de menos algún glifo.
+ ¿Aceptan los juegos los nombres en blackletter? ＋ Muchos los rechazan. Los juegos con campos de nombre solo ASCII quitan el fraktur entero: prueba en la vista previa de cambio de nombre antes de quedarte con un tag oscuro.
+ ¿El texto oscuro está bien para lectores de pantalla? ＋ Como los demás alfabetos matemáticos, el fraktur puede leerse letra por letra o saltarse. Resérvalo para nombres y líneas cortas — nunca para información que alguien necesite leer.
+Prueba otro estilo
+ Gótica
+ 𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur como esta, en vivo desde tu texto. 180+ estilos, copia en un toque. Gratis.
+ Zalgo
+ Texto zalgo llamativo en 3 intensidades y limpiador incluido. Se ve en vivo al escribir y se copia con un toque; lectores de pantalla y contadores sufren.
+ Cool
+ Letras cool para copiar y pegar: negrita gruesa con un rayo ⚡, alas de estrellas ★彡 o corchetes 『』. Gratis en tu navegador: escribe, compara y copia.
+ Chicana
+ Texto de estilo chicano para copiar y pegar: gótica con un adorno por fila, más una línea script. Gratis en el navegador. No es una fuente ni un esténcil.

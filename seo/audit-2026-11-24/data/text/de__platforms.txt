@@ -1,0 +1,61 @@
+URL: /de/platforms
+TITLE: Fancy Fonts für jede Plattform
+H1: Fonts nach Plattform
+---
+Start 
+ → Nach Plattform 
+ Fonts nach Plattform
+ Jede Plattform-Seite ist auf ihre App zugeschnitten: Namens-Limits, was sicher gerendert wird und fertige Kombinationen. Wähle, wo du postest.
+ Zeichenlimits auf einen Blick
+ Ungefähre Feld-Limits aus den jeweiligen Plattform-Seiten. Es sind veröffentlichte Werte, hier nicht getestet — Details und Regeln stehen auf der Plattform-Seite.
+ Plattform Feld Ungefähres Limit 
+ Instagram Anzeigename 30 Zeichen, Fancy-Symbole zählen mit 
+ Instagram Bio 150 Zeichen, unterstützt Zeilenumbrüche & Fancy-Zeichen 
+ TikTok Nickname Ca. 24 Zeichen — verlasse dich auf den Zähler des Bearbeitungsfensters 
+ TikTok Bio Ca. 80 Zeichen, Fancy-Symbole zählen mit 
+ Facebook Name Ca. 50 Zeichen — Facebooks eigenes Feld zählt verbindlich 
+ Facebook Kurzbeschreibung Ca. 101 Zeichen, Fancy-Symbole zählen mit 
+ YouTube Kanalname Ca. 100 Zeichen, Fancy-Zeichen zählen mit 
+ YouTube @Handle Ca. 30 Zeichen, nur Buchstaben/Ziffern/Punkte/Unterstriche/Bindestriche 
+ WhatsApp Profilname Ca. 25 Zeichen 
+ WhatsApp Info Ca. 139 Zeichen 
+ Discord Anzeigename Ca. 32 Zeichen 
+ Discord Server-Nickname Ca. 32 Zeichen, pro Server einzeln gesetzt 
+ Spiele Typischer Nickname Ca. 6–16 Zeichen je Spiel — dem In-Game-Zähler vertrauen 
+ Spiele Umbenennungskosten Karten oder Währung in den meisten Spielen; vor dem Ausgeben prüfen 
+ Roblox Anzeigename 3–20 Zeichen; Änderungen ca. 1× pro 7 Tage möglich 
+ Roblox @username 3–20 Zeichen, nur Buchstaben/Ziffern/Unterstrich 
+ Fortnite Anzeigename Ca. 3–16 Zeichen — dem Epic-Einstellungsfeld vertrauen 
+ Fortnite Namenswechsel Epic begrenzt Änderungen; vor dem Bestätigen prüfen 
+ Call of Duty Spitzname Ca. 16 Zeichen je Version — dem In-Game-Zähler vertrauen 
+ Call of Duty Clan-Tag Meist 4–5 Zeichen, separat vor dem Namen 
+Wie teuer ist ein Fehler?
+ Bevor du einen Namen festlegst, weiß, was eine spätere Änderung kostet. Kurzvergleich — die genauen Schritte stehen auf jeder Plattform-Seite.
+ Plattform Namen ändern Fazit 
+ Discord Kostenlos, jederzeit Der beste Spielplatz — probiere riskante Stile zuerst hier. 
+ Instagram Kostenlos, mit Frequenzlimit Unbedenklich zum Stylen, aber nicht ständig hin und her wechseln. 
+ Roblox Kostenlos, moderates Tempo Okay für den Anzeigenamen; der Username selbst ist der teure Teil. 
+ Fortnite An Epic-Konto gebunden Einmal sorgfältig wählen — Epic-Änderungen sind am langsamsten rückgängig. 
+ Call of Duty / Warzone Kostet COD Points Umbenennungen wie Einkäufe behandeln: String vorher in Discord testen. 
+Soziale Plattformen
+ In Instagram Fonts
+ Ⓘⓝⓢⓣⓐ — Zierfonts für dein Instagram-Bio und Captions. 180+ Unicode-Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+ Ti TikTok Fonts
+ 𝗧𝗶𝗸𝗧𝗼𝗸-Schrift, die in Captions und Bios auffällt. 180+ Unicode-Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+ Fa Facebook Fonts
+ Fancy Fonts für deinen Facebook-Namen und Kurzbeschreibung. Stile erscheinen beim Tippen, ein Tipp zum Kopieren — Suche und @Erwähnungen bleiben schlicht.
+ Yo YouTube Fonts
+ Fancy Fonts für deinen YouTube-Kanalnamen (ca. 100 Zeichen) und @Handle (ca. 30). Live-Vorschau, ein Tipp zum Kopieren — der Handle bleibt schlicht.
+ Wh WhatsApp Fonts
+ Unicode-Fonts für den WhatsApp-Profilnamen (ca. 25 Zeichen) und die Info-Zeile (ca. 139). Stile überleben Nachrichten komplett — kopieren mit einem Tipp.
+ Di Discord Fonts
+ 𝗗𝗶𝘀𝗰𝗼𝗿𝗱-Schrift für Servernamen und Nachrichten. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+Games
+ Sp Spielernamen
+ 𝓖𝓪𝓶𝓮𝓻 — Spielernamen wie diese, Deko inklusive. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+ Ro Roblox Namen
+ Roblox-Anzeigenamen-Stile (ca. 20 Zeichen, Filter-geprüft) und die @Username-Regel: 3–20 schlichte Zeichen. Zwei Kandidaten markieren, dann speichern.
+ Fo Fortnite Namen
+ 𝐕𝐢𝐜𝐭𝐨𝐫𝐲 — Fortnite-Namen wie diese, passend zum ca. 16-Zeichen-Limit. 180+ Stile, ein Tipp zum Kopieren. Gratis.
+ Ca CoD Namen
+ Gestylte CoD-Spitznamen mit ꧁꧂-Rahmen — ca. 16 Zeichen plus Clan-Tag. Kandidaten markieren, paste-testen, dann einen Wechsel spendieren.

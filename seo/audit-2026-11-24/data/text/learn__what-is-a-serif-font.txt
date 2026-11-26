@@ -1,0 +1,45 @@
+URL: /learn/what-is-a-serif-font
+TITLE: What Is a Serif Font? Serif vs Sans, Simply
+H1: What Is a Serif Font? The Little Feet, Explained
+---
+Home 
+ → Guides 
+ → What is a serif 
+What Is a Serif Font? The Little Feet, Explained
+✨ 
+Published 2026.11.22 · Updated 2026.11.22
+On this page
+ Where the feet come from 
+ The four serif families in every font menu 
+ Serif or sans: what actually matters 
+ Serif vibes in copy-paste text 
+ A serif font is a font whose letters carry small strokes — feet, tails and caps — at the ends of their main lines. Times New Roman, Garamond and Georgia are serifs; Helvetica and Arial are sans-serifs: "sans" is French for without, and they go without the feet.
+ This page explains what the feet are for, the classic serif families you&#x27;ll meet in font menus, and the honest answer about when serif actually reads better.
+ Where the feet come from
+ Serifs trace back to Roman stone inscriptions — the capitals carved on monuments like Trajan&#x27;s Column are the ancestor every serif classification still refers to. The exact origin is debated: the strokes may echo brush marks made before chiseling, or the flaring a chisel leaves at the end of a cut. Either way, the feet were never decoration for its own sake: they guide the eye along the line of text and give each letter a stable base.
+ That heritage is why serifs read as classic, editorial and trustworthy — newspapers, books, law firms and luxury brands reach for them when they want history on their side.
+The four serif families in every font menu
+ Family Look Famous examples 
+ Old-style Calligraphic, angled stress, modest contrast Garamond, Baskerville&#x27;s ancestors, EB Garamond 
+ Transitional More upright, sharper serifs Times New Roman, Georgia 
+ Didone (modern) Extreme thick-thin contrast, hairline serifs Bodoni, Didot — fashion magazines 
+ Slab serif Rectangular, brick-like serifs Roboto Slab, courier types 
+Serif or sans: what actually matters
+ The old rule — serif for print, sans for screens — has faded: modern screens render both cleanly, and large bodies of research find no consistent readability winner at normal sizes. What survives is convention and context: longform editorial leans serif, app interfaces lean sans, and mixing them well is a design skill, not a law.
+ One concrete distinction you can see in plain text: Unicode&#x27;s math letters ship in both flavors. 𝐁 is a serif bold, 𝗕 is a sans bold — the same letter with and without the typographic tradition, which is why style cards on this site label them separately.
+Serif vibes in copy-paste text
+ Unicode can&#x27;t reproduce a specific serif like Garamond, but it has moods: script for handwriting elegance, blackletter-style fraktur for old-world weight, small caps for engraved-plate formality. They&#x27;re lookalikes, not the fonts — right for bios, names and captions, not for print work.
+ Try them as you read: the bold pair , the script family and the gothic set each carry the serif-vs-sans labeling on every card. 
+FAQ
+ What is the difference between serif and sans-serif? ＋ The stroke-ends: serifs have small feet and caps at line endings; sans-serifs have plain, uniform stroke ends. It changes the letter&#x27;s silhouette and the mood — serif reads classic, sans reads modern and neutral.
+ Is Times New Roman a serif font? ＋ Yes — a transitional serif, designed in 1931 for The Times of London. Georgia and Garamond are serifs too; Arial, Helvetica and Calibri are the sans side.
+ Which serif style can I copy and paste? ＋ The Unicode serif bold (𝐥𝐢𝐤𝐞 𝐭𝐡𝐢𝐬) and small caps are the closest pasteable looks — real serifs like Garamond are font files that only change text on machines where they&#x27;re installed.
+ Are serif fonts easier to read? ＋ Not reliably — studies find no consistent winner at normal screen sizes. Legibility comes more from size, spacing and line length than from the feet. Choose by context and taste, not by rule.
+Try it yourself
+ Bold generator
+ Serif 𝐁 vs sans 𝗕, side by side.
+ Cursive generator
+ The handwriting end of the family.
+ Gothic fonts
+ Blackletter weight in characters.
+← Guides

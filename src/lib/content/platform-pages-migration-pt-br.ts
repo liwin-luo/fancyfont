@@ -353,7 +353,7 @@ export const platformPagesMigrationPtBr: Record<string, { "pt-br": PlatformPageC
       h1: "Gerador de nomes para Fortnite",
       title: "Gerador de nomes de Fortnite – nomes com estilo",
       description:
-        "Nomes estilosos para Fortnite com molduras e estilos Unicode — o nome de exibição cabe em cerca de 16 caracteres. Veja, copie e salve pela conta Epic.",
+        "𝐕𝐢𝐜𝐭𝐨𝐫𝐲 — nomes de Fortnite assim, dentro do limite de ~16 caracteres. 180+ estilos, copie num toque. Grátis.",
       platform: "Fortnite",
       intro: [
         "O Fortnite mostra seu nome de exibição da Epic em todos os lobbies, telas de abate e replays — um campo, geralmente em torno de 16 caracteres. Linhas como ★彡𝐕𝐈𝐂𝐓𝐎𝐑彡★ e ༺𝐃𝐚𝐫𝐤𝐍𝐢𝐧𝐣𝐚༻ já nascem no tamanho que cabe. Digite abaixo, veja a prévia e copie.",

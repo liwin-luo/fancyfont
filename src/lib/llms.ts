@@ -8,6 +8,7 @@ import { platformPages } from "./platform-pages";
 import { stylePages } from "./style-pages";
 import { cjkStyles } from "./cjk-styles";
 import { textStyles } from "./text-styles";
+import { symbolCategories, symbols } from "./symbols-data";
 
 const esc = (s: string) => s.replace(/\s+/g, " ").trim();
 
@@ -66,7 +67,7 @@ function localeSection(locale: Locale, siteUrl: string): string {
     lines.push(`- [${esc(guide.title)}](${siteUrl}${guidePath(locale, guide.slug)}): ${esc(guide.description)}`);
   }
   if (locale === "en") {
-    lines.push(`- [Symbols Copy and Paste](${siteUrl}/symbols/): 388 symbols in 18 categories — hearts, stars, brackets, kaomoji, wings — each with its Unicode codepoint`);
+    lines.push(`- [Text Symbols & Cool Symbols — Copy and Paste](${siteUrl}/symbols/): ${symbols.length} symbols in ${symbolCategories.length} categories — hearts, stars, chevrons, brackets, kaomoji, wings — each with its Unicode codepoint, plus ready-made decorative combos`);
     lines.push(`- [Blank Space Copy and Paste](${siteUrl}/blank-space/): invisible characters (Hangul filler U+3164 and friends) with a copy tool and per-character breakdown`);
   }
   return `### ${localeNames[locale]} (${localePath(locale, "/")})\n\n${lines.join("\n")}`;
@@ -109,15 +110,15 @@ ${howStylesWork()}
 }
 
 export function llmsFullTxt(siteUrl: string): string {
-  const parts: string[] = [summary(siteUrl), "", `Full page contents: every tool page's intro and FAQ, and every guide's description and FAQ, in all ${ACTIVE_LOCALES.length} locales.`, ""];
+  const parts: string[] = [summary(siteUrl), "", `Full page contents: every tool page's intro, body sections and FAQ, every guide's full body and FAQ, plus the symbol library and blank-space pages, in all ${ACTIVE_LOCALES.length} locales.`, ""];
 
   for (const locale of ACTIVE_LOCALES) {
     parts.push(`## ${localeNames[locale]} page contents`, "");
     const lp = (slug: string) => `${siteUrl}${localePath(locale, `/${slug}/`)}`;
-    const pages: Array<{ title: string; url: string; intro: string[]; faq: { q: string; a: string }[] }> = [];
+    const pages: Array<{ title: string; url: string; intro: string[]; about?: string[]; faq: { q: string; a: string }[] }> = [];
     for (const page of stylePages) {
       const copy = page.copy[locale];
-      if (copy) pages.push({ title: copy.h1, url: lp(page.slug), intro: copy.intro, faq: copy.faq });
+      if (copy) pages.push({ title: copy.h1, url: lp(page.slug), intro: copy.intro, about: copy.about?.paragraphs, faq: copy.faq });
     }
     for (const page of platformPages) {
       const copy = page.copy[locale];
@@ -126,6 +127,9 @@ export function llmsFullTxt(siteUrl: string): string {
     for (const page of pages) {
       parts.push(`### ${page.title} — ${page.url}`, "");
       for (const p of page.intro) parts.push(esc(p), "");
+      if (page.about?.length) {
+        for (const p of page.about) parts.push(esc(p), "");
+      }
       if (page.faq.length) {
         for (const item of page.faq) {
           parts.push(`Q: ${esc(item.q)}`, `A: ${esc(item.a)}`, "");
@@ -134,10 +138,34 @@ export function llmsFullTxt(siteUrl: string): string {
     }
     for (const guide of guidesFor(locale)) {
       parts.push(`### ${guide.h1} — ${siteUrl}${guidePath(locale, guide.slug)}`, "");
-      parts.push(esc(guide.description), "");
+      for (const p of guide.intro) parts.push(esc(p), "");
+      for (const section of guide.sections) {
+        parts.push(`#### ${esc(section.heading)}`, "");
+        for (const p of section.paragraphs ?? []) parts.push(esc(p), "");
+        for (const b of section.bullets ?? []) parts.push(`- ${esc(b)}`);
+        if (section.bullets?.length) parts.push("");
+        if (section.table) {
+          parts.push(`| ${section.table.head.join(" | ")} |`);
+          parts.push(`| ${section.table.head.map(() => "---").join(" | ")} |`);
+          for (const row of section.table.rows) parts.push(`| ${row.map((cell) => esc(cell)).join(" | ")} |`);
+          parts.push("");
+        }
+      }
       for (const item of guide.faq) {
         parts.push(`Q: ${esc(item.q)}`, `A: ${esc(item.a)}`, "");
       }
+    }
+    if (locale === "en") {
+      parts.push(
+        `### Symbols to Copy and Paste — ${siteUrl}/symbols/`,
+        "",
+        esc(`${symbols.length} symbols across ${symbolCategories.length} categories (${symbolCategories.map((c) => c.name).join(", ").toLowerCase()}). Every symbol is a standard Unicode character that copies as plain text. The library also ships ready-made decorative combos — dividers, borders, arrows, gothic and cute frames — copied as one piece. This page does not restyle letters.`),
+        "",
+        `### Blank Space Copy and Paste — ${siteUrl}/blank-space/`,
+        "",
+        esc("Three blank characters: Hangul filler U+3164 and Braille blank U+2800 draw nothing; ideographic space U+3000 is one wide space. Copy 1, 20 or 100 of a blank, or insert 0–5 blanks between letters of any fancy style. Platform acceptance of blank names is not tested here — paste a test into the target app first."),
+        "",
+      );
     }
   }
 

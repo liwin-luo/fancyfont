@@ -1,0 +1,67 @@
+URL: /pt-br/fancy-numbers
+TITLE: Gerador de Números Estilizados — ①𝟙➊ dígitos com estilo
+H1: Gerador de Números Estilizados
+---
+Início 
+ → Estilos de letra 
+ → Números 
+Gerador de Números Estilizados
+①②③ 𝟙𝟚𝟛 ➊➋➌ — todos os estilos de dígito que dá para digitar, em uma página. Digite um número, uma data ou o número de uma sala e os estilos aparecem ao vivo.
+ Estilos de dígitos combinam bem com palavras: turma de 𝟐𝟎𝟐𝟕, ⓿ erros. A página também gera letras, então dá para copiar os rótulos junto com os números.
+ Seu texto N.º1 2026 9 /120 caracteres 
+Buscar estilos… 🔍 
+Negrito Letras + números 
+𝐍.º𝟏 𝟐𝟎𝟐𝟔
+Contorno Letras + números 
+ℕ.º𝟙 𝟚𝟘𝟚𝟞
+Monoespaçada Letras + números 
+𝙽.º𝟷 𝟸𝟶𝟸𝟼
+Sans negrito Letras + números 
+𝗡.º𝟭 𝟮𝟬𝟮𝟲
+Sans negrito itálico Letras + números 
+𝙉.º𝟭 𝟮𝟬𝟮𝟲
+Circulada Letras + números 
+Ⓝ.º① ②⓪②⑥
+Bolha Letras + números 
+🅝.º❶ ❷⓿❷❻
+Circulada escura Letras + números 
+⚠ Costuma aparecer como emoji colorido.
+ 🅝.º❶ ❷⓿❷❻
+Sobrescrito Alguns caracteres 
+ᴺ.º¹ ²⁰²⁶
+Subscrito Alguns caracteres 
+ₙ.º₁ ₂₀₂₆
+Larga Letras + números 
+Ｎ.º１　２０２６
+Versalete Só letras 
+ɴ.º1 2026
+Como usar
+ 1 Digite o número — unidades e letras são bem-vindas (tipo N.º1).
+2 Dígitos circulados servem para numerar listas; negrito serve para anos.
+3 Copie e cole em posts, títulos ou nicknames.
+4 Se aparecerem quadradinhos em aparelhos antigos, troque para negrito ou monoespaçado.
+Seis formas para dez dígitos
+ O Unicode dá aos dígitos 0–9 várias famílias estilizadas: negrito/vazado/monoespaçado no bloco matemático; dígitos circulados no bloco clássico de símbolos, ao lado de ①; bolhas cheias no bloco delimitado. A cobertura de fontes varia por família — sistemas antigos perdem os mais raros.
+ Uma ordem aproximada de confiabilidade: negrito simples > monoespaçado > vazado > circulado > bolha. Ao enviar para aparelhos desconhecidos, prefira o topo da lista.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ O que são fontes Unicode?
+ Fontes fancy não são arquivos de fonte: são caracteres Unicode estilizados. O princípio, onde funcionam, onde falham e o que as torna diferentes.
+ Limites de caracteres
+ Limites de nick e bio no Instagram, TikTok, Discord, WhatsApp, Roblox e Free Fire: como os caracteres contam e o que fazer no limite.
+Perguntas frequentes
+ Posso mandar número de telefone em dígitos estilosos? ＋ Melhor não. Códigos de verificação, números de pedido e telefones precisam ser reconhecidos como dígitos comuns — dígitos estilizados quebram o reconhecimento.
+ Qual a diferença entre ① e ➊? ＋ ① é um círculo fino do bloco clássico de símbolos; ➊ é uma bolha cheia do bloco delimitado — origens, aparências e cobertura de fontes diferentes. Troque um pelo outro quando um renderizar mal.
+ Um ID com dígitos estilosos é pesquisável? ＋ Não. As pessoas não conseguem digitar dígitos estilizados para te achar. Mostre contatos em dígitos comuns ao lado de qualquer versão decorada.
+ Por que dígitos circulados viram quadradinhos em celulares antigos? ＋ Fontes antigas cobrem bem os dígitos em negrito e monoespaçados, mas perdem as famílias mais raras, como bolhas e vazados. Ao enviar para aparelhos desconhecidos, comece pelo topo da lista de confiabilidade — negrito primeiro, bolha por último.
+ Como os leitores de tela lidam com dígitos estilosos? ＋ Podem anunciar ① como “dígito um circulado” ou simplesmente pular o estilo. Nunca use dígitos estilizados em nada que precise ser lido de volta ou discado — um ano num post está ok, um endereço não.
+ O gerador de números é grátis? ＋ Sim — grátis, sem cadastro e sem instalar nada. Dígitos estilizados são caracteres Unicode comuns que você copia como qualquer outro texto.
+Teste outro estilo
+ Negrito
+ 𝐁𝐨𝐥𝐝 — texto grosso que sobrevive em qualquer app. 180+ estilos, copie num toque. Grátis.
+ Bolha
+ Letras bolha bonitas: ⓐ circuladas, quadradas, parênteses e bolhas cheias. Aparecem ao digitar e copiam com um toque, divertidas para nomes e numeração.
+ Versalete
+ Texto pequeno bonito: versalete, sobrescrito e subscrito renderizam ao digitar e copiam com um toque, discretos para bios e assinaturas.
+ Cool
+ Gerador de letras cool para copiar e colar: letras grossas com um raio ⚡, estrelas ★彡 ou asas de clã ꧁༒. Grátis no navegador — digite, compare, copie.

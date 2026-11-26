@@ -11,7 +11,7 @@ export const stylePagesPtBr: Record<string, { [L in Locale]?: StylePageCopy }> =
       h1: "Gerador de Fonte Cursiva",
       title: "Gerador de Letras Cursivas — script, negrito e adornos ♡",
       description:
-        "Letras cursivas bonitas: script claro, script negrito e adornos com ♡ e ✧. Aparecem em tempo real ao digitar e copiam com um toque, para bios e nicknames.",
+        "ℋℯ𝓁𝓁ℴ — transforme texto em cursiva fluida como esta. 180+ estilos, prévia ao vivo, copie num toque. Grátis.",
       intro: [
         "Digite um nome, uma palavra ou uma frase curta na caixa abaixo e as versões cursivas aparecem em todos os cartões na hora. Toque para copiar — sem instalar fonte, sem cadastro, sem limite.",
         "Essas “fontes cursivas” não são fontes de verdade: são caracteres Unicode do bloco de Símbolos Alfanuméricos Matemáticos que por acaso parecem escritos à mão. Como são texto comum, o estilo sobrevive a qualquer copiar e colar em nicknames, bios e assinaturas.",
@@ -63,7 +63,7 @@ export const stylePagesPtBr: Record<string, { [L in Locale]?: StylePageCopy }> =
       h1: "Gerador de Texto em Negrito",
       title: "Gerador de Texto em Negrito — clássico, sans e itálico",
       description:
-        "Negrito bonito de verdade em 4 pesos, números inclusos: renderiza ao digitar e copia com um toque; a ênfase sobrevive a qualquer colagem.",
+        "𝐁𝐨𝐥𝐝 — texto grosso que sobrevive em qualquer app. 180+ estilos, copie num toque. Grátis.",
       intro: [
         "A maioria dos chats e redes sociais não deixa negritar uma palavra — aqui os próprios caracteres já nascem em negrito, então a ênfase sobrevive a qualquer colagem.",
         "São quatro pesos para escolher: negrito clássico, sem serifa em negrito, negrito itálico e itálico. Os números também ganham versão em negrito, então datas e valores funcionam.",
@@ -115,7 +115,7 @@ export const stylePagesPtBr: Record<string, { [L in Locale]?: StylePageCopy }> =
       h1: "Gerador de Fonte Gótica",
       title: "Gerador de Fonte Gótica — blackletter Old English",
       description:
-        "Letras góticas bonitas estilo Old English: dois pesos de fraktur, prévia em tempo real ao digitar e copiar com um toque, para nicknames dark e IDs de jogo.",
+        "𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur como esta, ao vivo do seu texto. 180+ estilos, copie num toque. Grátis.",
       intro: [
         "A gótica (fraktur/blackletter) é a letra dos jornais antigos e dos logos de bandas de metal. Digite uma palavra e os dois pesos aparecem ao vivo — toque em um cartão para copiar.",
         "Combine com decorações ☠ ou ⚔ e você tem um nickname dark pronto. Apenas letras latinas — outros alfabetos passam sem mudança.",
@@ -271,7 +271,7 @@ export const stylePagesPtBr: Record<string, { [L in Locale]?: StylePageCopy }> =
       h1: "Gerador de Fonte Fofa",
       title: "Gerador de Fonte Fofa — corações, laços e miudezas",
       description:
-        "Letras fofas e bonitas: bolha, cursiva e circuladas com adornos de ♡ ୨୧ ✿. Aparecem ao digitar e copiam com um toque, modelos prontos para nomes combinando.",
+        "🅒🅤🅣🅔 — letras suaves e redondas para bios e apelidos. 180+ estilos, copie num toque. Grátis.",
       intro: [
         "Letras bolha, corações, laços e colchetes macios — o kit completo da fofura em uma página. Digite um nome e todos os estilos e combinações aparecem ao vivo; toque para copiar.",
         "As combinações decorativas embrulham o estilo vencedor em um par de símbolos — ♡querida♡. Salve várias versões e troque conforme o humor.",

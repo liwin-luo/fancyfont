@@ -1,0 +1,67 @@
+URL: /de/fancy-numbers
+TITLE: Zierzahlen Generator — Besondere Zahlen zum Kopieren
+H1: Zierzahlen Generator
+---
+Start 
+ → Schriftstile 
+ → Zahlen 
+Zierzahlen Generator
+①②③ 𝟙𝟚𝟛 ➊➋➌ — jeder Ziffern-Stil, den du tippen kannst, auf einer Seite. Gib eine Zahl, ein Datum oder eine Zimmernummer ein und die Stile rendern live.
+ Ziffern-Stile lassen sich gut mit Wörtern mischen: 𝟐𝟎𝟐𝟕-Klasse, ⓿-Fehler. Die Seite gibt auch Buchstaben-Formen aus, damit du Labels zusammen mit Zahlen kopieren kannst.
+ Dein Text Nr.1 2026 9 /120 Zeichen 
+Stile suchen… 🔍 
+Fett Buchstaben + Zahlen 
+𝐍𝐫.𝟏 𝟐𝟎𝟐𝟔
+Kontur Buchstaben + Zahlen 
+ℕ𝕣.𝟙 𝟚𝟘𝟚𝟞
+Monospace Buchstaben + Zahlen 
+𝙽𝚛.𝟷 𝟸𝟶𝟸𝟼
+Sans fett Buchstaben + Zahlen 
+𝗡𝗿.𝟭 𝟮𝟬𝟮𝟲
+Sans fett kursiv Buchstaben + Zahlen 
+𝙉𝙧.𝟭 𝟮𝟬𝟮𝟲
+Im Kreis Buchstaben + Zahlen 
+Ⓝⓡ.① ②⓪②⑥
+Blase Buchstaben + Zahlen 
+🅝🅡.❶ ❷⓿❷❻
+Dunkler Kreis Buchstaben + Zahlen 
+⚠ Wird auf manchen Geräten als farbiges Emoji dargestellt.
+ 🅝🅡.❶ ❷⓿❷❻
+Hochgestellt Einige Zeichen 
+ᴺʳ.¹ ²⁰²⁶
+Tiefgestellt Einige Zeichen 
+ₙᵣ.₁ ₂₀₂₆
+Fullwidth Buchstaben + Zahlen 
+Ｎｒ.１　２０２６
+Kapitälchen Nur Buchstaben 
+ɴʀ.1 2026
+So funktioniert’s
+ 1 Tippe die Zahl ein — Einheiten und Buchstaben sind willkommen (wie Nr. 1).
+2 Eingekreiste Ziffern passen zur Listennummerierung; fette passen zu Jahren.
+3 Kopiere und füge in Posts, Titel oder Nicknames ein.
+4 Wenn Kästchen auf älteren Geräten auftauchen, wechsle zu fett oder Monospace.
+Sechs Formen für zehn Ziffern
+ Unicode gibt 0–9 mehrere stilisierte Familien: mathematical bold/outline/monospace im Mathe-Block; eingekreiste Ziffern im klassischen Symbolblock neben der ①; gefüllte Bubbles im Enclosed-Block. Die Font-Abdeckung unterscheidet sich je Familie — ältere Systeme vermissen die seltensten.
+ Eine grobe Zuverlässigkeitsordnung: plain bold > Monospace > Outline > eingekreist > Bubble. Bei unbekannten Geräten bevorzuge den oberen Teil der Liste.
+Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
+Weitere Guides
+ Was sind Zierfonts?
+ Zierfonts sind keine Font-Dateien, sondern gestylte Unicode-Zeichen. Das Prinzip dahinter, wo es funktioniert, wo es scheitert und was es unterscheidet.
+ Zeichenlimits
+ Spitznamen- und Bio-Limits für Instagram, TikTok, Discord, WhatsApp, Roblox und Shooter — wie Zierzeichen zählen und was du am Limit tun kannst.
+FAQ
+ Kann ich Telefonnummern in Zierzahlen schicken? ＋ Bitte nicht. Verifizierungscodes, Bestellnummern und Telefonnummern müssen als gewöhnliche Ziffern erkannt werden — stilisierte Ziffern brechen die Erkennung.
+ Was ist der Unterschied zwischen ① und ➊? ＋ ① ist ein dünner Kreis aus dem klassischen Symbolblock, ➊ eine gefüllte Bubble aus dem Enclosed-Block — verschiedene Quellen, Looks und Font-Abdeckungen. Tausche sie, wenn einer schlecht rendert.
+ Ist eine Benutzer-ID in Zierzahlen auffindbar? ＋ Nein. Niemand kann stilisierte Ziffern tippen, um dich zu finden. Zeige Kontaktdaten in gewöhnlichen Ziffern neben jeder dekorierten Version.
+ Warum zeigen eingekreiste Ziffern auf älteren Handys Kästchen? ＋ Ältere Fonts decken plain bold und Monospace-Ziffern gut ab, vermissen aber seltenere Familien wie Bubbles und gefüllte Outlines. Bei unbekannten Geräten starte oben in der Zuverlässigkeitsliste — fett zuerst, Bubble zuletzt.
+ Wie gehen Screenreader mit Zierzahlen um? ＋ Sie kündigen ① vielleicht als „circled digit one“ an oder überspringen den Stil ganz. Benutze nie stilisierte Ziffern für alles, was vorgelesen oder gewählt werden muss — ein Jahr in einem Post ist okay, eine Adresse nicht.
+ Ist dieser Generator kostenlos nutzbar? ＋ Ja — kostenlos, kein Konto, nichts zu installieren. Stilisierte Ziffern sind gewöhnliche Unicode-Zeichen, die du wie jeden anderen Text kopierst.
+Anderen Stil ausprobieren
+ Fett
+ 𝐁𝐨𝐥𝐝 — dick und lesbar, überlebt jede App. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+ Blubber
+ Wickle jeden Buchstaben ein: gefüllte Bubbles, dünne Kreise, Klammern und quadratische Badges. Live-Vorschau, ein Tipp zum Kopieren für Namen und Nummerierung.
+ Kapitälchen
+ Ruhige Kapitälchen, Hoch- und Tiefstellung für aufgeräumte Bios. Live-Vorschau, ein Tipp zum Kopieren. Ehrlich: Ein paar Großbuchstaben bleiben unverändert.
+ Cool
+ Cooler Schriftgenerator für Copy-Paste-Namen: fette Buchstaben mit Blitz ⚡, Sternflügeln ★彡 oder 『』-Klammern. Kostenlos — tippen, vergleichen, kopieren.

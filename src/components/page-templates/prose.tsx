@@ -1,7 +1,7 @@
 // 法务/信息页共享模板:标题 + 段落 + 小节。内容对象按 locale 传入。
 
 import { localePath, type Locale } from "@/lib/i18n";
-import { Breadcrumbs } from "@/components/sections";
+import { Breadcrumbs, JsonLd } from "@/components/sections";
 
 export interface ProseSection {
   heading: string;
@@ -18,12 +18,15 @@ export interface ProseContent {
 export function ProsePageTemplate({
   locale,
   content,
+  jsonLd,
 }: {
   locale: Locale;
   content: ProseContent;
+  jsonLd?: object;
 }) {
   return (
     <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
+      {jsonLd ? <JsonLd data={jsonLd} /> : null}
       <Breadcrumbs
         items={[
           { name: localeHomeName(locale), href: localePath(locale, "/") },

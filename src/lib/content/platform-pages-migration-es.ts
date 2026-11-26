@@ -352,7 +352,7 @@ export const platformPagesMigrationEs: Record<string, { es: PlatformPageCopy }> 
       h1: "Generador de nombres para Fortnite",
       title: "Generador de nombres de Fortnite – nombres con estilo",
       description:
-        "Nombres con estilo para Fortnite: marcos y estilos Unicode que caben en unos 16 caracteres. Vista previa, copia y guarda desde tu cuenta de Epic.",
+        "𝐕𝐢𝐜𝐭𝐨𝐫𝐲 — nombres de Fortnite así, dentro del límite de ~16 caracteres. 180+ estilos, copia en un toque. Gratis.",
       platform: "Fortnite",
       intro: [
         "Fortnite muestra tu nombre visible de Epic en cada lobby, kill feed y repetición — un solo campo, normalmente de unos 16 caracteres. Filas como ★彡𝐕𝐈𝐂𝐓𝐎𝐑彡★ y ༺𝐓𝐨𝐫𝐦𝐞𝐧𝐭𝐚༻ vienen medidas para caber. Escribe abajo, mira la vista previa y copia.",

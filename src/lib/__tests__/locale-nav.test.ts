@@ -109,7 +109,8 @@ describe("discoverable routes", () => {
     expect(contextualLinks("en", "coquette-font-generator").map((link) => link.href)).toContain("/berry-avenue-fonts/");
     expect(contextualLinks("de", "roblox-name-generator").map((link) => link.href)).not.toContain("/berry-avenue-fonts/");
     expect(contextualLinks("de", "roblox-name-generator").some((link) => link.href.startsWith("/berry"))).toBe(false);
-    expect(contextualLinks("zh-cn", "game-name-generator")).toEqual([]);
+    // zh 站已补 berry-avenue/adopt-me/coquette 文案(2026-11-22),游戏名上下文入口随之生效
+    expect(contextualLinks("zh-cn", "game-name-generator").map((link) => link.href)).toContain("/zh/berry-avenue-fonts/");
   });
 
   it("features Berry Avenue on homepages where that page exists", () => {
@@ -118,6 +119,9 @@ describe("discoverable routes", () => {
       "/roblox-name-generator/",
       "/adopt-me-fonts/",
       "/coquette-font-generator/",
+      // 2026-11-26 破孤岛:首页给 minecraft/pokemon 入口(仅英文有文案,其他语种自动跳过)
+      "/minecraft-fonts/",
+      "/pokemon-fonts/",
     ]);
     expect(featuredGameTextLinks("es").map((link) => link.href)).toEqual([
       "/es/berry-avenue-fonts/",
@@ -129,7 +133,12 @@ describe("discoverable routes", () => {
       "/de/roblox-name-generator/",
       "/de/coquette-font-generator/",
     ]);
-    expect(featuredGameTextLinks("zh-cn")).toEqual([]);
+    // zh 站已补 berry-avenue/adopt-me/coquette 文案(2026-11-22),首页游戏文本块随之展示
+    expect(featuredGameTextLinks("zh-cn").map((link) => link.href)).toEqual([
+      "/zh/berry-avenue-fonts/",
+      "/zh/adopt-me-fonts/",
+      "/zh/coquette-font-generator/",
+    ]);
     const berry = featuredGameTextLinks("en").find((link) => link.href === "/berry-avenue-fonts/");
     expect(berry?.title.toLowerCase()).toContain("berry");
     expect(berry?.description.toLowerCase()).not.toContain("username accepts");

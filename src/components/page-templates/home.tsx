@@ -215,6 +215,18 @@ export function HomePage({ locale }: { locale: Locale }) {
         </section>
       ) : null}
 
+      {/* 定义模块:直接回答 "what is fancy text" 类问题 */}
+      <section aria-labelledby="def-heading" className="mt-14">
+        <h2 id="def-heading" className="text-2xl font-black">
+          {ui.home.defHeading}
+        </h2>
+        {ui.home.defParagraphs.map((paragraph) => (
+          <p key={paragraph.slice(0, 16)} className="mt-3 text-sm leading-relaxed text-ink-soft">
+            {paragraph}
+          </p>
+        ))}
+      </section>
+
       {/* FAQ */}
       <section aria-labelledby="faq-heading" className="mt-14">
         <h2 id="faq-heading" className="text-2xl font-black">

@@ -1,0 +1,17 @@
+URL: /de/terms
+TITLE: Nutzungsbedingungen — FancyFont
+H1: Nutzungsbedingungen
+---
+Start 
+ → Nutzungsbedingungen 
+ Nutzungsbedingungen
+ Zuletzt aktualisiert: 2026-11-18. Mit der Nutzung von FancyFont akzeptierst du die folgenden Bedingungen.
+ Was dieser Dienst ist
+ Ein kostenloses Werkzeug zur Umwandlung von Unicode-Text, bereitgestellt „wie besehen“, ohne Gewährleistung der Marktgängigkeit oder Eignung für einen bestimmten Zweck. Die Ausgabe sind gewöhnliche Textzeichen; wir beanspruchen keine Rechte daran und machen keine Zusagen darüber, wie irgendeine Plattform oder ein Gerät sie anzeigt.
+Unabhängigkeit
+ Diese Seite ist mit keiner der genannten Plattformen, Spiele oder Apps verbunden, wird von ihnen nicht unterstützt und steht zu ihnen in keiner Beziehung. Namen und Marken gehören ihren jeweiligen Eigentümern und erscheinen nur als Kompatibilitätskontext.
+Deine Verantwortung
+ Die Nutzung der Ausgabe muss den Bedingungen der Zielplattform und deinem örtlichen Recht folgen. Gestylte Zeichen zu verwenden, um Menschen oder Amtsträger zu imitieren, Inhaltsfilter zu umgehen oder Zahlungs-/Verifizierungsdaten zu verschleiern, ist untersagt und geschieht auf deine alleinige Verantwortung.
+ Kompatibilitätsregeln legen die Plattformen fest, und sie ändern sich ohne Ankündigung; „circa“-Werte auf dieser Seite sind nur zur Referenz.
+Haftungsbeschränkung
+ Im gesetzlich zulässigen Höchstmaß haften wir für keinen direkten oder indirekten Schaden, der aus der Nutzung oder Nichtnutzung dieses Dienstes entsteht. Änderungen dieser Bedingungen aktualisieren das Datum dieser Seite.

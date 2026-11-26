@@ -33,6 +33,8 @@ export interface PlatformPageCopy {
   /** 字段对照表(如 显示名/@用户名/聊天/标牌 各字段能否用花体)。 */
   fieldTable?: { heading: string; intro?: string; columns: string[]; rows: string[][] };
   steps: string[];
+  /** 风格限定扩展段(style-qualifier H2,如 "Bold fonts on X"),可选;渲染在步骤之后。 */
+  extraSections?: { heading: string; paragraphs: string[]; links?: { slug: string; label: string }[] }[];
   faq: { q: string; a: string }[];
 }
 
@@ -42,6 +44,8 @@ export interface PlatformPageDef {
   styleIds: Partial<Record<Locale, TextStyleId[]>>;
   /** 各语言是否以中文装饰网格为主(true 时页面里渲染 CJK 网格)。 */
   cjkFirst?: Partial<Record<Locale, boolean>>;
+  /** 生成器 emoji 装饰档位:选中后所有样式预览与复制产物首尾包同一 emoji。 */
+  emojiDecorations?: string[];
   /** 页面主题:头带底色 + 专属图案/AI 插图(游戏页配游戏视觉)。 */
   theme?: { band: string; motif?: import("@/components/illustrations").MotifId; art?: string };
   copy: { [L in Locale]?: PlatformPageCopy };
@@ -55,28 +59,32 @@ const GAME_STYLES: TextStyleId[] = ["bold", "script", "sansBold", "doubleStruck"
 const SHARED: Omit<PlatformPageDef, "copy">[] = [
   {
     slug: "instagram-fonts",
+    emojiDecorations: ["📸", "✨", "💗"],
     styleIds: { de: LATIN_STYLES, en: LATIN_STYLES, "zh-cn": ZH_STYLES, es: LATIN_STYLES, "pt-br": LATIN_STYLES },
     cjkFirst: { "zh-cn": true },
   },
   {
     slug: "tiktok-fonts",
+    emojiDecorations: ["🎵", "✨", "🔥"],
     styleIds: { de: LATIN_STYLES, en: LATIN_STYLES, es: LATIN_STYLES, "pt-br": LATIN_STYLES, "zh-cn": ZH_STYLES },
     cjkFirst: { "zh-cn": true },
   },
-  { slug: "discord-fonts", styleIds: { de: LATIN_STYLES, en: LATIN_STYLES, es: LATIN_STYLES } },
-  { slug: "whatsapp-fonts", styleIds: { de: LATIN_STYLES, en: LATIN_STYLES, es: LATIN_STYLES, "pt-br": LATIN_STYLES } },
-  { slug: "roblox-name-generator", styleIds: { de: GAME_STYLES, en: GAME_STYLES, "pt-br": GAME_STYLES } },
-  { slug: "pubg-name-generator", styleIds: { en: GAME_STYLES } },
-  { slug: "free-fire-name-generator", styleIds: { en: GAME_STYLES, es: GAME_STYLES, "pt-br": GAME_STYLES } },
+  { slug: "discord-fonts", emojiDecorations: ["🎮", "💬", "✨"], styleIds: { de: LATIN_STYLES, en: LATIN_STYLES, es: LATIN_STYLES } },
+  { slug: "whatsapp-fonts", emojiDecorations: ["💬", "💚", "✨"], styleIds: { de: LATIN_STYLES, en: LATIN_STYLES, es: LATIN_STYLES, "pt-br": LATIN_STYLES } },
+  { slug: "roblox-name-generator", emojiDecorations: ["🎮", "🟥", "⭐"], styleIds: { de: GAME_STYLES, en: GAME_STYLES, "pt-br": GAME_STYLES } },
+  { slug: "pubg-name-generator", emojiDecorations: ["🎯", "🍗", "💥"], styleIds: { en: GAME_STYLES } },
+  { slug: "free-fire-name-generator", emojiDecorations: ["🔥", "🎯", "💥"], styleIds: { en: GAME_STYLES, es: GAME_STYLES, "pt-br": GAME_STYLES } },
   {
     slug: "game-name-generator",
+    emojiDecorations: ["🎮", "🔥", "⭐"],
     styleIds: { de: GAME_STYLES, en: GAME_STYLES, "zh-cn": GAME_STYLES, es: GAME_STYLES, "pt-br": GAME_STYLES },
     cjkFirst: { "zh-cn": true, es: false, "pt-br": false },
   },
-  { slug: "douyin-fonts", styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
+  { slug: "douyin-fonts", emojiDecorations: ["🎵", "🎤", "✨"], styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
   // ── 迁移落地页:slug 与旧站一致(保护已收录 URL),文案首版仅英文。──
   {
     slug: "facebook-fonts",
+    emojiDecorations: ["👍", "💬", "✨"],
     styleIds: { de: LATIN_STYLES,
       en: ["script", "bold", "sansBold", "smallCaps", "fullwidth", "bubble", "circled", "monospace", "doubleStruck", "spaced"],
       es: ["script", "bold", "sansBold", "smallCaps", "fullwidth", "bubble", "circled", "monospace", "doubleStruck", "spaced"],
@@ -85,6 +93,7 @@ const SHARED: Omit<PlatformPageDef, "copy">[] = [
   },
   {
     slug: "youtube-fonts",
+    emojiDecorations: ["▶️", "🔥", "✨"],
     styleIds: { de: LATIN_STYLES,
       en: ["bold", "sansBold", "monospace", "doubleStruck", "script", "smallCaps", "fullwidth", "circled", "bubble", "spaced"],
       es: ["bold", "sansBold", "monospace", "doubleStruck", "script", "smallCaps", "fullwidth", "circled", "bubble", "spaced"],
@@ -93,6 +102,7 @@ const SHARED: Omit<PlatformPageDef, "copy">[] = [
   },
   {
     slug: "adopt-me-fonts",
+    emojiDecorations: ["🐾", "🥚", "💛"],
     styleIds: {
       en: ["bold", "script", "sansBold", "doubleStruck", "bubble", "circled", "smallCaps", "fullwidth", "monospace", "spaced"],
       es: ["bold", "script", "sansBold", "doubleStruck", "bubble", "circled", "smallCaps", "fullwidth", "monospace", "spaced"],
@@ -101,6 +111,7 @@ const SHARED: Omit<PlatformPageDef, "copy">[] = [
   },
   {
     slug: "berry-avenue-fonts",
+    emojiDecorations: ["🏠", "💗", "✨"],
     styleIds: {
       en: ["script", "boldScript", "smallCaps", "bubble", "circled", "spaced", "italic", "sansItalic", "fullwidth", "parenthesized"],
       es: ["script", "boldScript", "smallCaps", "bubble", "circled", "spaced", "italic", "sansItalic", "fullwidth", "parenthesized"],
@@ -109,6 +120,7 @@ const SHARED: Omit<PlatformPageDef, "copy">[] = [
   },
   {
     slug: "cod-name-generator",
+    emojiDecorations: ["🎯", "🪖", "💥"],
     styleIds: { de: GAME_STYLES,
       en: ["bold", "script", "sansBold", "doubleStruck", "slash", "monospace", "fraktur", "smallCaps", "negativeCircled", "spaced"],
       es: ["bold", "script", "sansBold", "doubleStruck", "slash", "monospace", "fraktur", "smallCaps", "negativeCircled", "spaced"],
@@ -117,20 +129,23 @@ const SHARED: Omit<PlatformPageDef, "copy">[] = [
   },
   {
     slug: "fortnite-name-generator",
+    emojiDecorations: ["🎯", "🛡️", "⚡"],
     styleIds: { de: GAME_STYLES,
       en: ["bold", "sansBold", "doubleStruck", "script", "fraktur", "slash", "monospace", "circled", "smallCaps", "fullwidth"],
       es: ["bold", "sansBold", "doubleStruck", "script", "fraktur", "slash", "monospace", "circled", "smallCaps", "fullwidth"],
       "pt-br": ["bold", "sansBold", "doubleStruck", "script", "fraktur", "slash", "monospace", "circled", "smallCaps", "fullwidth"],
     },
   },
-  { slug: "xiaohongshu-fonts", styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
-  { slug: "weibo-fonts", styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
-  { slug: "wechat-fonts", styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
-  { slug: "qq-fonts", styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
-  { slug: "bilibili-fonts", styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
+  { slug: "xiaohongshu-fonts", emojiDecorations: ["📕", "✨", "🌸"], styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
+  { slug: "weibo-fonts", emojiDecorations: ["🔥", "👀", "✨"], styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
+  { slug: "wechat-fonts", emojiDecorations: ["💬", "🌟", "✨"], styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
+  { slug: "qq-fonts", emojiDecorations: ["🐧", "✨", "💫"], styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
+  { slug: "bilibili-fonts", emojiDecorations: ["📺", "⚡", "✨"], styleIds: { "zh-cn": ZH_STYLES }, cjkFirst: { "zh-cn": true } },
   // ── 缺口新页(content-gaps.md P0,50k+ 需求族):首版仅英文。──
-  { slug: "twitter-fonts", styleIds: { en: LATIN_STYLES } },
+  { slug: "twitter-fonts", emojiDecorations: ["🐦", "🔥", "✨"], styleIds: { en: LATIN_STYLES } },
   { slug: "minecraft-fonts", styleIds: { en: GAME_STYLES } },
+  // ── 涨势词新页(rising-searches 2026-11):首版仅英文。──
+  { slug: "pokemon-fonts", emojiDecorations: ["⚡", "🎮", "🔥"], styleIds: { en: GAME_STYLES } },
 ];
 
 // 按 slug 深合并:同一页面在多个语言文件里都有条目,浅展开会整键覆盖。
@@ -167,6 +182,7 @@ const PLATFORM_THEMES: Record<string, NonNullable<PlatformPageDef["theme"]>> = {
   // 缺口新页:暂无 AI 插图,仅配底色与图案。
   "twitter-fonts": { band: "bg-pop-blue/10", motif: "social" },
   "minecraft-fonts": { band: "bg-pop-green/10", motif: "blocks" },
+  "pokemon-fonts": { band: "bg-pop-yellow/10", motif: "game" },
 };
 
 export const platformPages: PlatformPageDef[] = SHARED.map((def) => ({

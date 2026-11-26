@@ -6,6 +6,18 @@ import type { Metadata } from "next";
 import { getSiteUrl, ogImageAlt, ogImagePath, siteName } from "./site";
 import { ACTIVE_LOCALES, defaultLocale, hreflang, localePath, type Locale, type PageMeta } from "./i18n";
 
+/**
+ * Meta description 关键词守卫:部分文案以花体字形开头(如 ＡＥＳＴＨＥＴＩＣ / 𝐁𝐨𝐥𝐝),
+ * 字形是不同码位,ASCII 主关键词等于缺席。检测到缺席时把 slug 短语前置,并截断到 155 字符。
+ * 只在英文(defaultLocale)使用——本地化页的关键词需按该语言研究,不能直接塞英文短语。
+ */
+export function withAsciiKeyword(description: string, phrase: string): string {
+  if (description.toLowerCase().includes(phrase.toLowerCase())) return description;
+  const prefixed = `${phrase.charAt(0).toUpperCase()}${phrase.slice(1)} — ${description}`;
+  if (prefixed.length <= 155) return prefixed;
+  return `${prefixed.slice(0, 152).trimEnd()}…`;
+}
+
 export function pageMetadata(
   locale: Locale,
   path: string,

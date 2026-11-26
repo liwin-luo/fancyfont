@@ -1,0 +1,16 @@
+URL: /pt-br/guia
+TITLE: Guias — Princípios, limites e compatibilidade
+H1: Guias
+---
+Início 
+ → Guias 
+ Guias
+ Princípios, solução dos quadradinhos □, regras das plataformas e combinações de estilo — o resultado é texto Unicode comum, verificado.
+ Guia 1 O que são fontes Unicode?
+ Fontes fancy não são arquivos de fonte: são caracteres Unicode estilizados. O princípio, onde funcionam, onde falham e o que as torna diferentes.
+Guia 2 Por que aparecem quadradinhos
+ Quadradinhos (□) significam que o receptor não tem o glifo: a cópia não veio quebrada. O mecanismo, estilos de risco e como resolver.
+Guia 3 Limites de caracteres
+ Limites de nick e bio no Instagram, TikTok, Discord, WhatsApp, Roblox e Free Fire: como os caracteres contam e o que fazer no limite.
+Guia 4 Risco de ban
+ Nomes estilizados são texto comum — não disparam ban. Onde as plataformas realmente traçam a linha: listas brancas, busca que não casa e falsificação.

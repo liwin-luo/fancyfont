@@ -1,0 +1,38 @@
+URL: /learn/dyslexia-font
+TITLE: Dyslexia Fonts: What the Evidence Actually Says
+H1: Dyslexia Fonts: What the Evidence Actually Says
+---
+Home 
+ → Guides 
+ → Dyslexia fonts 
+Dyslexia Fonts: What the Evidence Actually Says
+✨ 
+Published 2026.11.22 · Updated 2026.11.22
+On this page
+ The fonts people are searching for 
+ What the studies found 
+ What actually helps 
+ Where decorative text fits — mostly, it doesn&#x27;t 
+ Fonts designed for dyslexic readers — OpenDyslexic, Dyslexie — keep trending in search, promising easier reading through heavier bottoms and wider letterforms. The honest summary of the research: the promises haven&#x27;t held up in trials, and the tweaks that do help are simpler than a special font.
+ This page walks through what these fonts are, what studies actually found, what accessibility guidance recommends instead, and where decorative text fits in — mostly, it doesn&#x27;t.
+ The fonts people are searching for
+ OpenDyslexic is a free, open-licensed typeface released in 2011 by Abbie Gonzalez; Dyslexie is a commercial font from 2008 by Dutch designer Christian Boer, who has dyslexia. Both reshape letters — weighted bottoms, extra spacing, distinct forms — aiming to stop letters from rotating or blurring together.
+ They&#x27;re well-made fonts with a huge user base, and trying them costs nothing (OpenDyslexic is free). The catch is what the trials found, not how they look.
+What the studies found
+ Short version: no reliable reading benefit. An eye-tracking study by Rello and Baeza-Yates found OpenDyslexic did not significantly improve reading time or reduce fixations. A 2018 trial in Annals of Dyslexia titled its result plainly — "Dyslexie font does not benefit reading in children with or without dyslexia" — and found children actually preferred Arial; across studies, a reader&#x27;s own preferred font tends to perform best.
+ Wikipedia&#x27;s summary of the field is blunt: no research to date has found a statistically significant beneficial effect on reading for dyslexic readers from any font specifically designed for dyslexia. That doesn&#x27;t make the fonts harmful — just not the lever people hope for.
+What actually helps
+ The levers with evidence are typographic, not cosmetic: a 2020 Annals of Dyslexia study found letter and word spacing drives readability — spacing and size beat typeface choice. British Dyslexia Association style guidance, as widely cited, points to familiar sans-serif fonts like Arial, Verdana and Comic Sans.
+ So the practical recipe is plain: go bigger (larger text sizes), add breathing room (spacing, shorter lines), keep strong contrast, left-align text — and let each reader use whichever familiar font they prefer, since preference itself predicted the best results.
+Where decorative text fits — mostly, it doesn&#x27;t
+ Styled Unicode is the opposite of dyslexia-friendly text: unusual letterforms slow decoding for every reader, and screen readers spell styled characters out or skip them. Keep fancy text where it belongs — short names, bios, one-line captions — and never for anything a person needs to actually read.
+ The same honesty applies to size: shrunken styles like the tiny and small-caps looks are decoration for accents, not for messages. If you style anything, style a label — and leave the reading plain.
+FAQ
+ Do dyslexia fonts work? ＋ Trials haven&#x27;t found a reliable benefit: OpenDyslexic showed no significant improvement in eye-tracking studies, and a 2018 Annals of Dyslexia trial found Dyslexie did not benefit reading — participants preferred Arial. Spacing and size have better evidence than any typeface swap.
+ What font is best for dyslexic readers? ＋ Familiar sans-serif fonts — Arial, Verdana, Comic Sans are the commonly cited picks in accessibility guidance — and, per the trials, whichever font the reader personally prefers performed best. There&#x27;s no magic typeface.
+ What helps more than the font? ＋ Bigger text, extra letter and word spacing, shorter lines, strong contrast and left alignment — the factors studies actually found driving readability, rather than the typeface itself.
+ Is fancy text bad for dyslexic readers? ＋ It works against readability for everyone — unusual letterforms slow decoding, and screen readers handle styled characters poorly. Use styled text only for short decorative labels, and keep anything meant to be read in plain text.
+Try it yourself
+ Bold generator
+ Weight, not typeface — the lever with evidence.
+← Guides

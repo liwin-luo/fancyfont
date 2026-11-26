@@ -3,6 +3,7 @@
 
 import { FancyTextTool } from "@/components/fancy-text-tool";
 import { CopyChips } from "@/components/copy-chips";
+import { CopyableExamples } from "@/components/copyable-examples";
 import { ZalgoCleaner } from "@/components/zalgo-cleaner";
 import { HeaderBand } from "@/components/illustrations";
 import { Breadcrumbs, CompatNote, Faq, JsonLd, RelatedTools, Steps, faqJsonLd } from "@/components/sections";
@@ -62,6 +63,7 @@ export function StylePageTemplate({ locale, page }: { locale: Locale; page: Styl
         bandClass={page.theme?.band}
         motif={page.theme?.motif}
         artSrc={page.theme?.art}
+        artAlt={`${c.h1} — style preview`}
         glyphs={
           page.extraCjk || !page.styleIds[0]
             ? ["꧁字꧂", "『』", "♡♡", "ｈｅｌｌｏ"]
@@ -79,10 +81,12 @@ export function StylePageTemplate({ locale, page }: { locale: Locale; page: Styl
       <FancyTextTool
         locale={locale}
         styleIds={page.styleIds}
+        featuredIds={page.featuredStyleIds}
         placeholder={sampleInput}
         showCjk={page.extraCjk}
         showCategories={page.styleIds.length > 2}
         showLatin={!page.extraCjk}
+        emojiDecorations={page.emojiDecorations}
       />
 
       {page.cleaner ? <ZalgoCleaner locale={locale} /> : null}
@@ -144,6 +148,33 @@ export function StylePageTemplate({ locale, page }: { locale: Locale; page: Styl
           </p>
         ))}
       </section>
+
+      {(c.extraSections ?? []).map((section, index) => (
+        <section key={section.heading} aria-labelledby={`extra-${index}`} className="mt-12">
+          <h2 id={`extra-${index}`} className="text-xl font-black">
+            {section.heading}
+          </h2>
+          <div className="mt-3 space-y-3 text-sm leading-relaxed text-ink-soft">
+            {section.paragraphs.map((paragraph) => (
+              <p key={paragraph.slice(0, 16)}>{paragraph}</p>
+            ))}
+          </div>
+          {section.links?.length ? (
+            <ul className="mt-3 flex flex-wrap gap-2 text-sm font-bold">
+              {section.links.map((link) => (
+                <li key={link.slug}>
+                  <a href={lp(link.slug)} className="hover:underline">
+                    {link.label} →
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+          {section.examples?.length ? (
+            <CopyableExamples items={section.examples} copyLabel={ui.tool.copy} copiedLabel={ui.tool.copied} />
+          ) : null}
+        </section>
+      ))}
 
       {page.extraCjk ? null : <CompatNote locale={locale} />}
 

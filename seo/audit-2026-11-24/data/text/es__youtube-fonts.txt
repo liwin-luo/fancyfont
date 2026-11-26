@@ -1,0 +1,434 @@
+URL: /es/youtube-fonts
+TITLE: Fuentes para YouTube – Nombre y descripción del canal
+H1: Generador de fuentes para YouTube
+---
+Inicio 
+ → Por plataforma 
+ → YouTube 
+Generador de fuentes para YouTube
+YouTube no tiene selector de fuentes, pero el nombre del canal y la descripción son texto plano — los estilos Unicode como 𝐆𝐚𝐦𝐢𝐧𝐠 𝐜𝐨𝐧 𝐌𝐚𝐱 o ★ Fábrica de Píxeles ★ se ven en tu página de canal. Escribe abajo y toca para copiar.
+ El límite está en el @usuario: letras minúsculas, dígitos, guiones bajos y puntos, solo planos — un @usuario con estilo no se resuelve en búsquedas ni menciones. Pon el estilo en el nombre del canal y en la descripción.
+ Reglas y límites de YouTube
+ Nombre del canal Unos 100 caracteres — el campo que se llena primero 
+ @usuario Unos 30 caracteres, en minúsculas planas: letras/dígitos/guiones bajos/puntos 
+ Descripción Unos 1.000 caracteres — un nombre con estilo más una frase normal cabe de sobra 
+ Conteo Algunos contadores tratan una letra con estilo como varios — haz caso al contador de YouTube 
+😎
+ 𝐆𝐚𝐦𝐢𝐧𝐠 𝐜𝐨𝐧 𝐌𝐚𝐱
+ la bio también acepta ✨
+ YouTube
+✏️ Copy 
+Dónde funciona y dónde no
+ ■ Nombre del canal: el texto con estilo normalmente se guarda; confírmalo en la página pública después de publicar 
+ ■ @usuario: solo plano, siempre — las fuentes rompen menciones y coincidencias de búsqueda 
+ ■ Descripción y Acerca de: el texto con estilo funciona, pero deja palabras clave y enlaces en caracteres planos para que la búsqueda los lea 
+ ■ Comentarios: los estilos Unicode se muestran; algunos dispositivos dibujan cuadros para glifos raros 
+Apodos listos para copiar
+ Córialos tal cual o úsalos como plantilla para el tuyo.
+ 𝐆𝐚𝐦𝐢𝐧𝐠 𝐜𝐨𝐧 𝐌𝐚𝐱
+ 𝓒𝓸𝓬𝓲𝓷𝓪 𝓒𝓻𝓮𝓪𝓽𝓲𝓿𝓪
+ ★ Fábrica de Píxeles ★
+ ᴠʟᴏɢꜱ ᴅɪᴀʀɪᴏꜱ
+ 𝕂𝕚𝕥 𝔼𝕤𝕡𝕒𝕔𝕚𝕒𝕝
+ ミ★ noches lo-fi 彡★
+ 𝘋𝘪𝘢𝘳𝘪𝘰 𝘌𝘹𝘱𝘳𝘦𝘴𝘴
+Tu texto luna 4 /120 caracteres 
+Buscar estilos… 🔍 
+Con emoji 
+ Negrita Letras + números 
+𝐥𝐮𝐧𝐚
+Sans negrita Letras + números 
+𝗹𝘂𝗻𝗮
+Monoespaciada Letras + números 
+𝚕𝚞𝚗𝚊
+Contorno Letras + números 
+𝕝𝕦𝕟𝕒
+Cursiva Solo letras 
+𝓁𝓊𝓃𝒶
+Versalitas Solo letras 
+ʟᴜɴᴀ
+Ancha Letras + números 
+ｌｕｎａ
+Encerrada Letras + números 
+ⓛⓤⓝⓐ
+Burbuja Letras + números 
+🅛🅤🅝🅐
+Espaciada Cualquier carácter 
+l u n a
+Cursiva negrita Solo letras 
+𝓵𝓾𝓷𝓪
+Gótica Solo letras 
+𝔩𝔲𝔫𝔞
+Gótica negrita Solo letras 
+𝖑𝖚𝖓𝖆
+Itálica Solo letras 
+𝑙𝑢𝑛𝑎
+Negrita itálica Solo letras 
+𝒍𝒖𝒏𝒂
+Sans itálica Solo letras 
+𝘭𝘶𝘯𝘢
+Sans negrita itálica Letras + números 
+𝙡𝙪𝙣𝙖
+Superíndice Algunos caracteres 
+ˡᵘⁿᵃ
+Subíndice Algunos caracteres 
+ₗᵤₙₐ
+Entre paréntesis Algunos caracteres 
+⒧⒰⒩⒜
+Cuadrada Solo letras 
+⚠ A menudo se muestra como emoji a color.
+ 🄻🅄🄽🄰
+Circulada oscura Letras + números 
+⚠ A menudo se muestra como emoji a color.
+ 🅛🅤🅝🅐
+Cuadrada oscura Solo letras 
+⚠ A menudo se muestra como emoji a color.
+ 🅻🆄🅽🅰
+Katakana (romaji) Algunos caracteres 
+ルナ
+Jamo coreano (decorativo) Algunos caracteres 
+ㄴㅜㄴㅏ
+Boca abajo Letras + números 
+ɐunl
+Tachado Cualquier carácter 
+l̶u̶n̶a̶
+Subrayado Cualquier carácter 
+l̲u̲n̲a̲
+Doble subrayado Cualquier carácter 
+l̳u̳n̳a̳
+Con barra Cualquier carácter 
+l̸u̸n̸a̸
+Negrita tachada Letras + números 
+𝐥̶𝐮̶𝐧̶𝐚̶
+Negrita subrayada Letras + números 
+𝐥̲𝐮̲𝐧̲𝐚̲
+Itálica subrayada Solo letras 
+𝑙̲𝑢̲𝑛̲𝑎̲
+Glitch suave Cualquier carácter 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ l̘ùn̹a
+Glitch medio Cualquier carácter 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ ĺ̪̃ů͎ñ̢̃a̺̾
+Glitch fuerte Cualquier carácter 
+⚠ Demasiados símbolos pueden romper el diseño o la copia en algunas apps.
+ l̜̘̾͊̇u̼̹̩̽̈́̓n͎͉̋̾̂ǡ̙̥͇
+Cursiva con tachado Solo letras 
+𝓁̶𝓊̶𝓃̶𝒶̶
+Cursiva con subrayado Solo letras 
+𝓁̲𝓊̲𝓃̲𝒶̲
+Cursiva con doble subrayado Solo letras 
+𝓁̳𝓊̳𝓃̳𝒶̳
+Cursiva con barra Solo letras 
+𝓁̷𝓊̷𝓃̷𝒶̷
+Cursiva con espaciado Solo letras 
+𝓁 𝓊 𝓃 𝒶
+Cursiva con glitch Solo letras 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ 𝓁̓𝓊̈𝓃𝒶̭
+Cursiva negrita con tachado Solo letras 
+𝓵̶𝓾̶𝓷̶𝓪̶
+Cursiva negrita con subrayado Solo letras 
+𝓵̲𝓾̲𝓷̲𝓪̲
+Gótica con tachado Solo letras 
+𝔩̶𝔲̶𝔫̶𝔞̶
+Gótica con subrayado Solo letras 
+𝔩̲𝔲̲𝔫̲𝔞̲
+Gótica con barra Solo letras 
+𝔩̷𝔲̷𝔫̷𝔞̷
+Gótica con espaciado Solo letras 
+𝔩 𝔲 𝔫 𝔞
+Gótica con glitch Solo letras 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ 𝔩̓𝔲̈𝔫𝔞̭
+Gótica con doble subrayado Solo letras 
+𝔩̳𝔲̳𝔫̳𝔞̳
+Gótica negrita con tachado Solo letras 
+𝖑̶𝖚̶𝖓̶𝖆̶
+Gótica negrita con subrayado Solo letras 
+𝖑̲𝖚̲𝖓̲𝖆̲
+Negrita con espaciado Letras + números 
+𝐥 𝐮 𝐧 𝐚
+Itálica con tachado Solo letras 
+𝑙̶𝑢̶𝑛̶𝑎̶
+Itálica con espaciado Solo letras 
+𝑙 𝑢 𝑛 𝑎
+Negrita con sobrelineado Letras + números 
+𝐥̅𝐮̅𝐧̅𝐚̅
+Itálica con glitch Solo letras 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ 𝑙̓𝑢̈𝑛𝑎̭
+Negrita con doble subrayado Letras + números 
+𝐥̳𝐮̳𝐧̳𝐚̳
+Negrita con glitch Letras + números 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ 𝐥̓𝐮̈𝐧𝐚̭
+Sans negrita con tachado Letras + números 
+𝗹̶𝘂̶𝗻̶𝗮̶
+Sans negrita con subrayado Letras + números 
+𝗹̲𝘂̲𝗻̲𝗮̲
+Sans negrita con espaciado Letras + números 
+𝗹 𝘂 𝗻 𝗮
+Sans negrita con glitch Letras + números 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ 𝗹̓𝘂̈𝗻𝗮̭
+Contorno con tachado Letras + números 
+𝕝̶𝕦̶𝕟̶𝕒̶
+Versalitas con tachado Solo letras 
+ʟ̶ᴜ̶ɴ̶ᴀ̶
+Versalitas con subrayado Solo letras 
+ʟ̲ᴜ̲ɴ̲ᴀ̲
+Versalitas con espaciado Solo letras 
+ʟ ᴜ ɴ ᴀ
+Versalitas con glitch Solo letras 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ ʟ̬ᴜ̫ɴ̢͌ᴀ̘̊
+Superíndice con espaciado Algunos caracteres 
+ˡ ᵘ ⁿ ᵃ
+Subíndice con espaciado Algunos caracteres 
+ₗ ᵤ ₙ ₐ
+Superíndice con subrayado Algunos caracteres 
+ˡ̲ᵘ̲ⁿ̲ᵃ̲
+Encerrada con tachado Letras + números 
+ⓛ̶ⓤ̶ⓝ̶ⓐ̶
+Encerrada con espaciado Letras + números 
+ⓛ ⓤ ⓝ ⓐ
+Cuadrada con espaciado Solo letras 
+🄻 🅄 🄽 🄰
+Circulada oscura con tachado Letras + números 
+🅛̶🅤̶🅝̶🅐̶
+Ancha con tachado Letras + números 
+ｌ̶ｕ̶ｎ̶ａ̶
+Ancha con subrayado Letras + números 
+ｌ̲ｕ̲ｎ̲ａ̲
+Ancha con doble subrayado Letras + números 
+ｌ̳ｕ̳ｎ̳ａ̳
+Ancha con barra Letras + números 
+ｌ̷ｕ̷ｎ̷ａ̷
+Ancha con glitch Letras + números 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ ｌ͍͂ｕ̰̄ｎ̂ａ
+Espaciada con tachado Cualquier carácter 
+l̶ ̶u̶ ̶n̶ ̶a̶
+Espaciada con subrayado Cualquier carácter 
+l̲ ̲u̲ ̲n̲ ̲a̲
+Espaciada con glitch Cualquier carácter 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ l̘ ̙́ũ ̡ň ͅa
+Boca abajo con tachado Letras + números 
+ɐ̶u̶n̶l̶
+Boca abajo con subrayado Letras + números 
+ɐ̲u̲n̲l̲
+Boca abajo con doble subrayado Letras + números 
+ɐ̳u̳n̳l̳
+Boca abajo con barra Letras + números 
+ɐ̷u̷n̷l̷
+Boca abajo con espaciado Letras + números 
+ɐ u n l
+Boca abajo con glitch Letras + números 
+⚠ Los símbolos densos pueden confundir a algunas apps y lectores de pantalla.
+ ɐ̖̌ùn̹l
+Boca abajo con sobrelineado Letras + números 
+ɐ̅u̅n̅l̅
+Al revés Cualquier carácter 
+anul
+Al revés con espaciado Cualquier carácter 
+a n u l
+Cursiva negrita con barra Solo letras 
+𝓵̷𝓾̷𝓷̷𝓪̷
+Cursiva negrita con espaciado Solo letras 
+𝓵 𝓾 𝓷 𝓪
+Cursiva negrita con glitch Solo letras 
+⚠ 密集符号可能让部分应用和屏幕阅读器困惑。
+ 𝓵̓𝓾̈𝓷𝓪̭
+Cursiva negrita con doble subrayado Solo letras 
+𝓵̳𝓾̳𝓷̳𝓪̳
+Cursiva negrita con sobrelineado Solo letras 
+𝓵̅𝓾̅𝓷̅𝓪̅
+Cursiva con sobrelineado Solo letras 
+𝓁̅𝓊̅𝓃̅𝒶̅
+Cursiva con aura Solo letras 
+𝓁̊𝓊̊𝓃̊𝒶̊
+Cursiva con ondulado Solo letras 
+𝓁̴𝓊̴𝓃̴𝒶̴
+Cursiva con punteado Solo letras 
+𝓁̇𝓊̇𝓃̇𝒶̇
+Cursiva con flecha Solo letras 
+𝓁⃗𝓊⃗𝓃⃗𝒶⃗
+Gótica con sobrelineado Solo letras 
+𝔩̅𝔲̅𝔫̅𝔞̅
+Gótica con aura Solo letras 
+𝔩̊𝔲̊𝔫̊𝔞̊
+Gótica con ondulado Solo letras 
+𝔩̴𝔲̴𝔫̴𝔞̴
+Gótica con punteado Solo letras 
+𝔩̇𝔲̇𝔫̇𝔞̇
+Gótica con flecha Solo letras 
+𝔩⃗𝔲⃗𝔫⃗𝔞⃗
+Gótica negrita con barra Solo letras 
+𝖑̷𝖚̷𝖓̷𝖆̷
+Gótica negrita con espaciado Solo letras 
+𝖑 𝖚 𝖓 𝖆
+Gótica negrita con glitch Solo letras 
+⚠ 密集符号可能让部分应用和屏幕阅读器困惑。
+ 𝖑̓𝖚̈𝖓𝖆̭
+Gótica negrita con doble subrayado Solo letras 
+𝖑̳𝖚̳𝖓̳𝖆̳
+Gótica negrita con sobrelineado Solo letras 
+𝖑̅𝖚̅𝖓̅𝖆̅
+Negrita con aura Letras + números 
+𝐥̊𝐮̊𝐧̊𝐚̊
+Negrita con ondulado Letras + números 
+𝐥̴𝐮̴𝐧̴𝐚̴
+Negrita con punteado Letras + números 
+𝐥̇𝐮̇𝐧̇𝐚̇
+Negrita con barra Letras + números 
+𝐥̷𝐮̷𝐧̷𝐚̷
+Itálica con doble subrayado Solo letras 
+𝑙̳𝑢̳𝑛̳𝑎̳
+Itálica con sobrelineado Solo letras 
+𝑙̅𝑢̅𝑛̅𝑎̅
+Itálica con aura Solo letras 
+𝑙̊𝑢̊𝑛̊𝑎̊
+Itálica con barra Solo letras 
+𝑙̷𝑢̷𝑛̷𝑎̷
+Negrita itálica con tachado Solo letras 
+𝒍̶𝒖̶𝒏̶𝒂̶
+Negrita itálica con subrayado Solo letras 
+𝒍̲𝒖̲𝒏̲𝒂̲
+Sans negrita con barra Letras + números 
+𝗹̷𝘂̷𝗻̷𝗮̷
+Sans negrita con sobrelineado Letras + números 
+𝗹̅𝘂̅𝗻̅𝗮̅
+Sans negrita con aura Letras + números 
+𝗹̊𝘂̊𝗻̊𝗮̊
+Sans negrita con ondulado Letras + números 
+𝗹̴𝘂̴𝗻̴𝗮̴
+Sans negrita con punteado Letras + números 
+𝗹̇𝘂̇𝗻̇𝗮̇
+Sans negrita con doble subrayado Letras + números 
+𝗹̳𝘂̳𝗻̳𝗮̳
+Contorno con subrayado Letras + números 
+𝕝̲𝕦̲𝕟̲𝕒̲
+Contorno con barra Letras + números 
+𝕝̷𝕦̷𝕟̷𝕒̷
+Contorno con espaciado Letras + números 
+𝕝 𝕦 𝕟 𝕒
+Monoespaciada con tachado Letras + números 
+𝚕̶𝚞̶𝚗̶𝚊̶
+Versalitas con barra Solo letras 
+ʟ̷ᴜ̷ɴ̷ᴀ̷
+Versalitas con sobrelineado Solo letras 
+ʟ̅ᴜ̅ɴ̅ᴀ̅
+Versalitas con aura Solo letras 
+ʟ̊ᴜ̊ɴ̊ᴀ̊
+Versalitas con ondulado Solo letras 
+ʟ̴ᴜ̴ɴ̴ᴀ̴
+Versalitas con punteado Solo letras 
+ʟ̇ᴜ̇ɴ̇ᴀ̇
+Versalitas con doble subrayado Solo letras 
+ʟ̳ᴜ̳ɴ̳ᴀ̳
+Superíndice con tachado Algunos caracteres 
+ˡ̶ᵘ̶ⁿ̶ᵃ̶
+Subíndice con tachado Algunos caracteres 
+ₗ̶ᵤ̶ₙ̶ₐ̶
+Superíndice con barra Algunos caracteres 
+ˡ̷ᵘ̷ⁿ̷ᵃ̷
+Versalitas con flecha Solo letras 
+ʟ⃗ᴜ⃗ɴ⃗ᴀ⃗
+Cuadrada oscura con tachado Solo letras 
+🅻̶🆄̶🅽̶🅰̶
+Cuadrada oscura con espaciado Solo letras 
+🅻 🆄 🅽 🅰
+Entre paréntesis con espaciado Algunos caracteres 
+⒧ ⒰ ⒩ ⒜
+Burbuja con espaciado Letras + números 
+🅛 🅤 🅝 🅐
+Burbuja con tachado Letras + números 
+🅛̶🅤̶🅝̶🅐̶
+Cuadrada con tachado Solo letras 
+🄻̶🅄̶🄽̶🄰̶
+Encerrada con subrayado Letras + números 
+ⓛ̲ⓤ̲ⓝ̲ⓐ̲
+Encerrada con sobrelineado Letras + números 
+ⓛ̅ⓤ̅ⓝ̅ⓐ̅
+Encerrada con ondulado Letras + números 
+ⓛ̴ⓤ̴ⓝ̴ⓐ̴
+Circulada oscura con subrayado Letras + números 
+🅛̲🅤̲🅝̲🅐̲
+Ancha con sobrelineado Letras + números 
+ｌ̅ｕ̅ｎ̅ａ̅
+Ancha con aura Letras + números 
+ｌ̊ｕ̊ｎ̊ａ̊
+Ancha con ondulado Letras + números 
+ｌ̴ｕ̴ｎ̴ａ̴
+Ancha con punteado Letras + números 
+ｌ̇ｕ̇ｎ̇ａ̇
+Ancha con flecha Letras + números 
+ｌ⃗ｕ⃗ｎ⃗ａ⃗
+Espaciada con barra Cualquier carácter 
+l̷ ̷u̷ ̷n̷ ̷a̷
+Espaciada con doble subrayado Cualquier carácter 
+l̳ ̳u̳ ̳n̳ ̳a̳
+Espaciada con sobrelineado Cualquier carácter 
+l̅ ̅u̅ ̅n̅ ̅a̅
+Espaciada con aura Cualquier carácter 
+l̊ ̊ů ̊n̊ ̊å
+Espaciada con ondulado Cualquier carácter 
+l̴ ̴u̴ ̴n̴ ̴a̴
+Al revés con tachado Cualquier carácter 
+a̶n̶u̶l̶
+Al revés con subrayado Cualquier carácter 
+a̲n̲u̲l̲
+Al revés con doble subrayado Cualquier carácter 
+a̳n̳u̳l̳
+Al revés con barra Cualquier carácter 
+a̷n̷u̷l̷
+Al revés con glitch Cualquier carácter 
+⚠ 密集符号可能让部分应用和屏幕阅读器困惑。
+ àn̙̊ũl
+Al revés con aura Cualquier carácter 
+ån̊ůl̊
+Boca abajo con aura Letras + números 
+ɐ̊ůn̊l̊
+Boca abajo con ondulado Letras + números 
+ɐ̴u̴n̴l̴
+Boca abajo con punteado Letras + números 
+ɐ̇u̇ṅl̇
+Boca abajo con flecha Letras + números 
+ɐ⃗u⃗n⃗l⃗
+Sobrelineado Cualquier carácter 
+l̅u̅n̅a̅
+Doble sobrelineado Cualquier carácter 
+l̿u̿n̿a̿
+Punteado Cualquier carácter 
+l̇u̇ṅȧ
+Aura Cualquier carácter 
+l̊ůn̊å
+Ondulado Cualquier carácter 
+l̴u̴n̴a̴
+Flecha Cualquier carácter 
+l⃗u⃗n⃗a⃗
+Tachado subrayado Cualquier carácter 
+l̶̲u̶̲n̶̲a̶̲
+Subrayado ondulado Cualquier carácter 
+l̰ṵn̰a̰
+Puntos abajo Cualquier carácter 
+ḷụṇạ
+Con x Cualquier carácter 
+l̽u̽n̽a̽
+Cómo usarlo
+ 1 Estiliza el nombre del canal aquí y copia tu favorito.
+2 Abre YouTube Studio → Personalización → Información básica → pega en Nombre del canal (y en la Descripción si quieres).
+3 Publica, abre tu página de canal pública y confirma que cada carácter se dibujó.
+4 Deja el @usuario intacto — es plano por diseño y nunca acepta estilos.
+Guías relacionadas
+ Límites de longitud
+ Límites de nick y bio en Instagram, TikTok, Discord, WhatsApp, Roblox y Free Fire: cómo cuentan los caracteres y qué hacer en el límite.
+YouTube: preguntas frecuentes
+ ¿Mi @usuario de YouTube puede llevar una fuente? ＋ No. El @usuario es un nombre plano en minúsculas: letras, dígitos, guiones bajos y puntos. Pon el estilo en el nombre del canal y en la descripción, que son campos aparte.
+ ¿Dónde pego un nombre de canal con estilo? ＋ Cópialo aquí, abre YouTube Studio → Personalización → Información básica, pégalo en el nombre del canal y publica. Revisa la página pública del canal después de guardar.
+ ¿Un nombre de canal con estilo perjudica mi canal en la búsqueda? ＋ Un poco, sí. La búsqueda coincide con texto, y un nombre totalmente con estilo es más difícil de igualar textualmente. Un patrón seguro: nombre con estilo para el look, y tu nombre de canal plano una vez en la descripción para que la búsqueda lo lea.
+ ¿Cuánto pueden medir el nombre y la descripción? ＋ Planea con unos 100 caracteres para el nombre y unos 1.000 para la descripción. Las letras con estilo pueden contar como más de uno en algunos contadores, así que deja margen y haz caso al contador de YouTube.
+ ¿Por qué mi nombre con estilo sale en cuadritos en algunos dispositivos? ＋ El dispositivo de quien mira no tiene el glifo para ese carácter. Los alfabetos comunes — negrita, versalitas, fullwidth — se ven en casi todo; las pilas de símbolos exóticos son las que se vuelven cuadros.
+ ¿Es una herramienta oficial de YouTube? ＋ No. FancyFont es independiente. YouTube y sus marcas pertenecen a Google. Esta página solo convierte los caracteres en tu navegador.

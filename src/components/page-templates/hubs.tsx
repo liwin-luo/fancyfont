@@ -3,7 +3,7 @@
 // 每组底部不放"查看全部"(hub 本身就是全部)。
 
 import Link from "next/link";
-import { Breadcrumbs, JsonLd } from "@/components/sections";
+import { Breadcrumbs, DataTable, JsonLd } from "@/components/sections";
 import { PlatformChipInner, StyleCardGlyph } from "@/components/illustrations";
 import { getUi } from "@/lib/ui-strings";
 import { localePath, type Locale } from "@/lib/i18n";
@@ -51,6 +51,12 @@ export function StylesHubPage({ locale }: { locale: Locale }) {
         <h1 className="text-3xl font-black tracking-tight sm:text-4xl">{c.h1}</h1>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">{c.intro}</p>
       </header>
+
+      <section aria-labelledby="style-guide-heading" className="mt-10">
+        <h2 id="style-guide-heading" className="text-xl font-black">{c.guideHeading}</h2>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">{c.guideIntro}</p>
+        <DataTable columns={c.guideColumns} rows={c.guideRows} />
+      </section>
 
       {groups.map((group, groupIndex) => (
         <section key={group.key} aria-labelledby={`group-${group.key}`} className="mt-10">
@@ -118,6 +124,26 @@ export function PlatformsHubPage({ locale }: { locale: Locale }) {
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">{c.intro}</p>
       </header>
 
+      <section aria-labelledby="limits-heading" className="mt-10">
+        <h2 id="limits-heading" className="text-xl font-black">{c.limitsHeading}</h2>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">{c.limitsIntro}</p>
+        <DataTable
+          columns={c.limitsColumns}
+          rows={groups.flatMap((group) =>
+            group.pages.flatMap((page) => {
+              const copy = page.copy[locale]!;
+              return copy.limits.slice(0, 2).map((limit) => [copy.platform, limit.label, limit.value]);
+            }),
+          )}
+        />
+      </section>
+
+      <section aria-labelledby="rename-heading" className="mt-10">
+        <h2 id="rename-heading" className="text-xl font-black">{c.renameHeading}</h2>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">{c.renameIntro}</p>
+        <DataTable columns={c.renameColumns} rows={c.renameRows} />
+      </section>
+
       {groups.map((group) => (
         <section key={group.key} aria-labelledby={`pgroup-${group.key}`} className="mt-10">
           <h2 id={`pgroup-${group.key}`} className="text-xl font-black">
@@ -141,6 +167,27 @@ export function PlatformsHubPage({ locale }: { locale: Locale }) {
           </div>
         </section>
       ))}
+
+      {/* 符号库/空白字符是迁移工具页,首版仅英文(与 styles hub 的 More tools 对齐)。 */}
+      {locale === "en" ? (
+        <section aria-labelledby="phub-tools" className="mt-10">
+          <h2 id="phub-tools" className="text-xl font-black">More tools</h2>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <Link
+              href="/symbols/"
+              className="card-pop px-4 py-3 text-sm font-black transition-all duration-100 hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-pop-sm"
+            >
+              Symbols →
+            </Link>
+            <Link
+              href="/blank-space/"
+              className="card-pop px-4 py-3 text-sm font-black transition-all duration-100 hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-pop-sm"
+            >
+              Blank space →
+            </Link>
+          </div>
+        </section>
+      ) : null}
     </div>
   );
 }

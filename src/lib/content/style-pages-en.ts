@@ -3,6 +3,17 @@
 
 import type { Locale } from "../i18n";
 import type { StylePageCopy } from "../style-pages";
+import { convertText } from "../text-styles";
+
+// 花体字母表:引擎实时生成,保证字形与生成器输出一致。
+const CURSIVE_LOWER = "abcdefghijklmnopqrstuvwxyz"
+  .split("")
+  .map((letter) => `${letter} → ${convertText(letter, "script")}`)
+  .join(" · ");
+const CURSIVE_UPPER = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+  .split("")
+  .map((letter) => `${letter} → ${convertText(letter, "script")}`)
+  .join(" · ");
 
 export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
   "cursive-fonts": {
@@ -11,7 +22,7 @@ export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
       h1: "Cursive Font Generator",
       title: "Cursive Font Generator — Script Styles, Copy & Paste",
       description:
-        "Turn English words into fancy cursive. Script and bold script update as you type — one tap to copy for bios, signatures and display names.",
+        "ℋℯ𝓁𝓁ℴ — turn plain letters into flowing cursive like this. 180+ styles, live preview, one-tap copy for IG, TikTok and game names. Free.",
       intro: [
         "Type an English word, name or short phrase below and the cursive versions appear on every card in real time. Tap to copy — no font files, no sign-up, no limits.",
         "These “cursive fonts” aren't fonts at all: they're Unicode characters from the Mathematical Alphanumeric Symbols block that happen to look handwritten. Because they're ordinary text, the style survives any copy-paste into nicknames, bios and signatures.",
@@ -29,6 +40,29 @@ export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
           "Because every letter needs a matching glyph, cursive only covers A–Z. Chinese, Japanese and Arabic have no styled forms in Unicode — that's why Chinese nicknames rely on decorative frames instead (see the nickname decorator, Chinese site only).",
         ],
       },
+
+      extraSections: [
+        {
+          heading: "Cursive letters A–Z",
+          paragraphs: [
+            `Lowercase, converted by the same engine as the generator above: ${CURSIVE_LOWER}.`,
+            `Uppercase: ${CURSIVE_UPPER}. Copy any single letter the same way as a whole word — the style is one character per letter, so mixed plain-and-cursive text like "Anna 𝒜𝓃𝓃𝒂" works too. This is also where single-letter searches (cursive i, fancy p) land: every letter converts live in the tool.`,
+          ],
+          links: [
+            { slug: "signature-font-generator", label: "Signature Font Generator" },
+          ],
+        },
+        {
+          heading: "Want a cursive image? Honest answer",
+          paragraphs: [
+            "Some searches ask for a cursive font download or a PNG signature. This site has no font files to download and no image export — cursive letters are characters, and characters cannot carry a blur, an ink texture or a handwriting scan.",
+            "If you need an image, the honest path is: convert your text here, screenshot the card you like, and clean it up in any image editor. For print work (wedding invitations and similar), generate the text, paste it into a document and print to PDF — the letters carry over because they are text.",
+          ],
+          links: [
+            { slug: "elegant-font-generator", label: "Elegant Font Generator" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Where can I paste cursive text?",
@@ -63,7 +97,7 @@ export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
       h1: "Bold Text Generator",
       title: "Bold Font Generator — Serif, Sans & Bold Italic",
       description:
-        "Make genuinely bold fancy-text characters in four styles — serif, clean sans, bold italic and italic. Updates as you type; one tap to copy anywhere.",
+        "𝐁𝐨𝐥𝐝 — thick, readable text that survives every app. 180+ styles, live preview, one-tap copy for names, bios and titles. Free.",
       intro: [
         "Most chat apps and social platforms can't bold a single word — here the characters themselves are bold, so the emphasis survives every paste.",
         "Four weights to choose from: classic bold, clean sans bold, bold italic and italic. Digits get bold forms too, so dates and numbers work.",
@@ -115,7 +149,7 @@ export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
       h1: "Gothic Font Generator",
       title: "Gothic Font Generator — Old English Blackletter",
       description:
-        "Turn text into Fraktur blackletter in two weights — the dark fancy-text look for IDs, band names and moody bios. Updates as you type, one tap to copy.",
+        "𝔊𝔬𝔱𝔥𝔦𝔠 — turn text into Fraktur blackletter like this. Two weights plus the full catalog, live preview, one-tap copy. Free, no sign-up.",
       intro: [
         "Gothic (Fraktur/Blackletter) is the lettering on old newspaper mastheads and metal band logos. Type an English word and both weights render live — tap a card to copy.",
         "Pair it with ☠ or ⚔ decorations and you have a ready-made dark-themed nickname. Latin letters only — other scripts pass through unchanged.",
@@ -271,7 +305,7 @@ export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
       h1: "Cute Font Generator",
       title: "Cute Font Generator — Hearts, Bows & Soft Frames",
       description:
-        "Sweet fancy-text bubble, script and circled letters wrapped in ♡ ୨୧ ✿ frames. Live preview, one-tap copy for soft, matching names.",
+        "🅒🅤🅣🅔 — soft, rounded letters like this for bios and nicknames. 180+ styles, live preview, one-tap copy. Free.",
       intro: [
         "Bubble letters, hearts, bows and soft brackets — the whole sweet-toolkit on one page. Type a name and every style and combo renders live; tap to copy.",
         "Decoration combos wrap the winning style in a symbol pair — ♡Sweetie♡. Save several variants and switch with your mood.",
@@ -497,6 +531,19 @@ export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
           "The denser the stack, the more layout engines struggle: rows get clipped, counters explode, and screen readers recite every mark. Heavy zalgo belongs in short copy only — never in anything important.",
         ],
       },
+
+      extraSections: [
+        {
+          heading: "Blurred and glitched text — what Unicode can and can't do",
+          paragraphs: [
+            "People search for a blurred text generator, but Unicode has no blur effect — there is no character that renders smudged. The closest honest approximation is dense zalgo: stacking many combining marks above and below each letter makes the word look noisy and hard to read at a glance, which is often the effect people want.",
+            "For a real blur you need an image: type the styled text somewhere, screenshot it and apply a blur filter in any image editor. What you cannot do is paste a genuinely blurred character as text — anyone promising otherwise is dressing up zalgo marks under a different name.",
+          ],
+          links: [
+            { slug: "crazy-font-generator", label: "Crazy Font Generator" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Can zalgo text damage my account?",

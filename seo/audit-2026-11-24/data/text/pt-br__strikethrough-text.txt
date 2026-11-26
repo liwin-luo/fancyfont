@@ -1,0 +1,61 @@
+URL: /pt-br/strikethrough-text
+TITLE: Gerador de Texto Riscado — sublinhado e barras
+H1: Gerador de Texto Riscado
+---
+Início 
+ → Estilos de letra 
+ → Riscado 
+Gerador de Texto Riscado
+Apps de mensagem não deixam riscar uma palavra — aqui o traço já vem embutido nos caracteres, então sobrevive a qualquer colagem e funciona em qualquer texto.
+ Riscado para piadas e correções, sublinhado para ênfase; seis variações, da linha única ao sublinhado duplo.
+ Seu texto Riscado 7 /120 caracteres 
+Buscar estilos… 🔍 
+Riscado Qualquer caractere 
+R̶i̶s̶c̶a̶d̶o̶
+Com barra Qualquer caractere 
+R̸i̸s̸c̸a̸d̸o̸
+Negrito riscado Letras + números 
+𝐑̶𝐢̶𝐬̶𝐜̶𝐚̶𝐝̶𝐨̶
+Sublinhado Qualquer caractere 
+R̲i̲s̲c̲a̲d̲o̲
+Sublinhado duplo Qualquer caractere 
+R̳i̳s̳c̳a̳d̳o̳
+Negrito sublinhado Letras + números 
+𝐑̲𝐢̲𝐬̲𝐜̲𝐚̲𝐝̲𝐨̲
+Itálico sublinhado Só letras 
+𝑅̲𝑖̲𝑠̲𝑐̲𝑎̲𝑑̲𝑜̲
+Negrito Letras + números 
+𝐑𝐢𝐬𝐜𝐚𝐝𝐨
+Monoespaçada Letras + números 
+𝚁𝚒𝚜𝚌𝚊𝚍𝚘
+Glitch leve Qualquer caractere 
+⚠ Símbolos densos podem confundir alguns apps e leitores de tela.
+ Ri̜̇s̩̃c͈äd̙̃o
+Como usar
+ 1 Digite a palavra ou a frase que vai ganhar um traço.
+2 Riscado passa a ideia de “cortado”; sublinhado passa a ideia de ênfase.
+3 Copie e cole no chat, na bio ou em um comentário.
+4 O alinhamento da linha depende da fonte de quem lê — pequenos desalinhamentos são normais.
+Como as marcas de combinação desenham linhas
+ Os traços não são figuras — são marcas de combinação do Unicode (U+0336 e companhia) empilhadas sobre cada caractere. A renderização desenha a linha atravessando o glifo anterior, e é por isso que o truque funciona também em emoji.
+ O custo: o texto copiado conta quase o dobro — cada caractere visível carrega uma marca invisível. Fique de olho no contador nos campos rígidos.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ Limites de caracteres
+ Limites de nick e bio no Instagram, TikTok, Discord, WhatsApp, Roblox e Free Fire: como os caracteres contam e o que fazer no limite.
+Perguntas frequentes
+ Riscado funciona com qualquer texto? ＋ Sim — todo caractere ganha o traço também. Algumas fontes desenham o traço mais fino em certos glifos; o efeito varia por plataforma.
+ Por que minha contagem de caracteres dobrou? ＋ Cada caractere visível carrega uma marca de combinação invisível que os contadores incluem. Texto riscado tem quase o dobro do tamanho aparente.
+ Posso usar texto sublinhado como nome de jogo? ＋ Depende do jogo. A maioria aceita marcas de combinação; validações rígidas antifraude podem recusar. Teste na tela de renomear antes de gastar um cartão de mudança de nome.
+ Leitores de tela ainda leem texto riscado? ＋ Sim — as marcas de combinação não alteram os caracteres base, então as palavras passam. Só que a piada do “cortado” se perde para quem ouve; não conte com o traço para carregar significado.
+ Como tiro o riscado depois? ＋ Apague o texto e digite de novo — as marcas fazem parte dos caracteres, então nada pode desligá-las. Uma ferramenta que remove marcas de combinação (como um limpador de zalgo) também desfaz.
+ Dá para riscar emoji também? ＋ Dá — as marcas de combinação se empilham sobre qualquer caractere, emoji incluído. A renderização varia: alguns apps desenham o traço limpo, outros o deslocam ou pulam o glifo do emoji.
+Teste outro estilo
+ Negrito
+ 𝐁𝐨𝐥𝐝 — texto grosso que sobrevive em qualquer app. 180+ estilos, copie num toque. Grátis.
+ Zalgo
+ Texto zalgo chamativo em 3 intensidades e limpador incluído: aparece ao digitar e copia com um toque; leitores de tela e contadores sofrem.
+ Números
+ Números bonitos e estilosos: negrito, vazado, monoespaçado, circulado ① e bolha ➊. Renderizam ao digitar e copiam com um toque, para anos e listas.
+ Itálico
+ Gerador de texto itálico que cola em qualquer lugar: itálico serif clássico e sans limpo, com prévia ao digitar. Para bios, legendas e chats — grátis.

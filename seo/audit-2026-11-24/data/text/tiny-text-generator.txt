@@ -1,0 +1,64 @@
+URL: /tiny-text-generator
+TITLE: Tiny Text Generator — Superscript & Subscript to Copy
+H1: Tiny Text Generator
+---
+Home 
+ → Font styles 
+ → Tiny 
+Tiny Text Generator
+Shrink your words to whisper size. Superscript floats your text above the line; subscript sinks it below. Both copy as plain text, straight into bios, footnotes and side comments.
+ Tiny text uses Unicode superscript and subscript modifier letters — the same characters footnote markers and chemical formulas are built from. It is the most partial style on the site: most lowercase letters convert, but some have no tiny form at all, and the honest ones stay normal size.
+ Your text Tiny Text 9 /120 characters 
+Search styles… 🔍 
+Superscript Some characters 
+ᵀⁱⁿʸ ᵀᵉˣᵗ
+Subscript Some characters 
+ₜᵢₙy ₜₑₓₜ
+Small caps Letters only 
+ᴛɪɴʏ ᴛᴇxᴛ
+Spaced Any character 
+T i n y T e x t
+Monospace Letters + digits 
+𝚃𝚒𝚗𝚢 𝚃𝚎𝚡𝚝
+Circled Letters + digits 
+Ⓣⓘⓝⓨ Ⓣⓔⓧⓣ
+Parenthesized Some characters 
+🄣⒤⒩⒴ 🄣⒠⒳⒯
+Bubble Letters + digits 
+🅣🅘🅝🅨 🅣🅔🅧🅣
+Fullwidth Letters + digits 
+Ｔｉｎｙ　Ｔｅｘｔ
+Sans italic Letters only 
+𝘛𝘪𝘯𝘺 𝘛𝘦𝘹𝘵
+How to use
+ 1 Type the word or aside you want tiny — whisper, H2O, note:.
+2 Pick superscript for a lifted look or subscript for a sunken one; tiny digits are fully covered.
+3 Copy and paste into a bio, a footnote-style aside or a quiet side comment.
+4 If the gaps where letters stay normal bother you, small caps give a similar quiet feel with full coverage.
+Whisper size, honest gaps
+ Anything without a tiny form — most capitals, q in superscript, and b, c, d, f, g, q, w, y and z in subscript — stays normal size, which is why mixed results are normal here. The generator does not fake missing letters with lookalikes that may not render. Digits are the exception: superscript and subscript digits are fully covered, from ⁰ to ⁹ and ₀ to ₉.
+ Best fit: footnote-style asides in bios — she/her, tiny credits — chemistry and math inverts in study accounts, and quiet side comments next to louder text. It is best for a word or two, not sentences, and never for information someone must be able to read.
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ Screen reader safety
+ Screen readers may announce 𝗕𝗼𝗹𝗱 as “mathematical bold capital B…” — cool for you, noise for blind users. The real costs and the boundaries.
+ Dyslexia fonts
+ Do OpenDyslexic and Dyslexie help reading? What studies found, what guidance recommends instead, and why fancy text works against readability.
+FAQ
+ Why are some letters big and some tiny? ＋ Unicode has no superscript or subscript form for every letter. The missing ones stay normal size — a known trade-off of the style, not a bug in the generator.
+ Can I write tiny numbers? ＋ Yes — superscript and subscript digits are fully covered, from ⁰ to ⁹ and ₀ to ₉. That is why H₂O works perfectly.
+ Is tiny text readable? ＋ At bio sizes, mostly. It is best for a word or two, not sentences — and never for information that must be accessible.
+ Can I use tiny text in my Instagram bio? ＋ Yes — superscript and subscript letters paste into Instagram bios and display names. They count as normal characters toward the limit, so keep the tiny part to a word or two.
+ Is tiny text accessible? ＋ Not really. Screen readers may skip the modifier letters or read them out of order, and the size strains readers at bio scale. Use it for flavor, never for substance.
+ Why does tiny text look uneven on some phones? ＋ Fonts draw the modifier letters at slightly different sizes, and where letters are missing the full-size originals create gaps. Small caps are the steadier option if the mix bothers you.
+Try another style
+ Small caps
+ Quiet small caps, superscript and subscript for clean bios. Updates as you type, one tap to copy. Honest fancy-text coverage: a few capitals stay unchanged.
+ Numbers
+ Turn digits into ① 𝟙 ➊ — six fancy digit families for dates, door numbers and IDs. Honest coverage notes; copy in one tap.
+ Aesthetic
+ ＡＥＳＴＨＥＴＩＣ fullwidth letters — the vaporwave fancy-text look — with ✧ ｡ﾟ heart combos. Live preview, one tap to copy for bios and captions.
+ Bubble
+ Wrap every letter in fancy bubbles: filled bubbles, thin circles, parentheses and squared badges. Live preview, one tap to copy for names and numbering.
+ Superscript
+ Type x2 and get ˣ² — fancy superscript and subscript letters for math notes, chemistry and bios. Live preview, copy in one tap, notes on missing glyphs.

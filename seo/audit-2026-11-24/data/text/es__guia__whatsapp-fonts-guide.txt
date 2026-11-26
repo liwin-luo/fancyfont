@@ -1,0 +1,42 @@
+URL: /es/guia/whatsapp-fonts-guide
+TITLE: Fuentes para WhatsApp — Códigos nativos y límites reales
+H1: Trucos de texto en WhatsApp: formato nativo y fuentes Unicode
+---
+Inicio 
+ → Guías 
+ → Guía de texto para WhatsApp 
+Trucos de texto en WhatsApp: formato nativo y fuentes Unicode
+✨ 
+Publicado 2026.11.18 · Actualizado 2026.11.18
+En esta página
+ Los cuatro formatos que WhatsApp trae de serie 
+ Dónde funcionan de verdad las fuentes Unicode 
+ Qué no hacer 
+ Casi nadie usa los cuatro formatos de texto que WhatsApp trae de fábrica: negrita, cursiva, tachado y monoespaciado, activados con simple puntuación. Son códigos, no caracteres: quien recibe el mensaje ve el estilo, nunca el asterisco.
+ Más allá de esos códigos nativos, los caracteres Unicode con estilo atraviesan WhatsApp de punta a punta, porque aquí — a diferencia de la mayoría de las apps — los caracteres SON el estilo. Esta guía cubre primero los formatos nativos y después dónde funcionan fuentes, símbolos y espacios invisibles, con los números.
+ Los cuatro formatos que WhatsApp trae de serie
+ Son marcas de formato, la misma idea que la negrita de un procesador de textos: etiquetas invisibles que WhatsApp dibuja al recibir. Funcionan en todos los chats, grupos y respuestas, sin ajustes, y sobreviven al reenvío.
+ Todo lo demás que la gente llama «fuentes para WhatsApp» es el segundo truco: cambiar letras por caracteres Unicode con estilo. A diferencia de los códigos nativos, son caracteres reales: cuentan para la longitud, sobreviven a cualquier pegado y se ven incluso donde el formato propio de WhatsApp no llega (como el nombre del perfil).
+ ■ *negrita* — envuelve la palabra en asteriscos: *hola* se envía como hola en negrita. 
+ ■ _cursiva_ — guiones bajos a ambos lados. 
+ ■ ~tachado~ — virgulillas a ambos lados. 
+ ■ ```monoespaciado``` — tres acentos graves antes y después del texto; útil para códigos y coordenadas. 
+Dónde funcionan de verdad las fuentes Unicode
+ ■ Nombre del perfil: aprox. 25 caracteres — acepta fuentes con estilo; lo ven todos tus chats. 
+ ■ Info (About): aprox. 139 caracteres — aceptado, aparece en tu tarjeta de contacto. 
+ ■ Mensajes: aprox. 65.536 caracteres — el estilo sobrevive completo; los caracteres son el estilo. 
+ ■ Grupos: tu nombre se muestra por grupo — mantenlo reconocible en grupos de trabajo y familia. 
+Qué no hacer
+ ■ No hace falta ninguna app — lo que promete «instalar fuentes en WhatsApp» vuelve a empaquetar los mismos caracteres Unicode. 
+ ■ Evita zalgo y acumulaciones de símbolos: los lectores de pantalla los deletrean letra por letra y los dispositivos viejos dibujan cuadros. 
+ ■ Deja un ancla encontrable: un nombre con estilo no coincide en las búsquedas — guarda la escritura normal en un mensaje a ti mismo o en tu Info. 
+Preguntas frecuentes
+ ¿WhatsApp tiene un cambiador de letras integrado? ＋ Sí — cuatro formatos con puntuación: *negrita*, _cursiva_, ~tachado~ y ```monoespaciado```. Todo lo demás son caracteres Unicode con estilo, que tampoco necesitan app: generar, copiar, pegar.
+ ¿Por qué mis letras con estilo se ven como cuadros a algunos contactos? ＋ La fuente de su dispositivo no tiene el glifo de ese carácter. Los estilos populares — cursiva, negrita, versalitas, marcos finos — se ven en casi todo; los símbolos exóticos son el origen de los cuadros.
+ ¿Puedo usar un nombre con estilo en WhatsApp Business? ＋ Sí — el nombre y la Info funcionan igual. En un perfil comercial mantén el estilo sutil y deja el nombre del negocio legible: los clientes buscan la escritura normal.
+Pruébalo
+ Generador de fuentes para WhatsApp
+ Estilos a medida del nombre y la Info, con límites a la vista.
+ Generador de letras cursivas
+ Letras cursivas fluidas para tu nombre de perfil.
+← Guías

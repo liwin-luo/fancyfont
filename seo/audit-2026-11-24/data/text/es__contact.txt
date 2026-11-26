@@ -1,0 +1,13 @@
+URL: /es/contact
+TITLE: Contacto — FancyFont
+H1: Contáctanos
+---
+Inicio 
+ → Contacto 
+ Contáctanos
+ Un solo buzón llega al equipo: hello@fancyfont.tools
+ Cuéntanos en qué página estabas, qué navegador o dispositivo usas y qué pasó — las capturas de pantalla ayudan. Solemos responder en menos de una semana.
+ Lo que recibimos con gusto
+ Reportes de errores (estilos que se ven mal, páginas que fallan); pedidos de estilos y adornos; correcciones cuando cambian las reglas de una plataforma; consultas de alianzas — preséntanos a tu organización, por favor.
+Lo que no atendemos
+ Apelaciones de cuentas: no estamos afiliados a ninguna plataforma y no podemos actuar sobre baneos. Espacios pagados: no se aceptan. Pedidos para «esquivar la validación de una plataforma»: esas validaciones existen para proteger a la gente y no vamos a responder.

@@ -1,0 +1,240 @@
+URL: /blank-space
+TITLE: Blank Space Copy and Paste — Invisible Characters
+H1: Blank Space Copy and Paste
+---
+Home 
+ → Blank Space Copy and Paste 
+Blank Space Copy and Paste
+ Pick one blank character and copy it, or place that same blank between letters in any of the fancy Unicode styles. No sign-up.
+ Blank character
+U+3164 . One character wide, and it draws blank.
+ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ The box holds 20 U+3164 characters. The buttons copy 1, 20 or 100.
+A keyboard space is U+0020. Chats trim it, and web pages collapse a run of them. These three keep their width.
+Blank between fancy letters
+ Your name Blanks between letters 
+ 0 leaves the fancy text unchanged, including spaces you typed. 1–5 removes those spaces and uses the selected blank for every gap.
+Cursive 7 characters ℓㅤ𝓊ㅤ𝓃ㅤ𝒶
+Bold cursive 7 characters 𝓛ㅤ𝓾ㅤ𝓷ㅤ𝓪
+Gothic 7 characters 𝔏ㅤ𝔲ㅤ𝔫ㅤ𝔞
+Bold gothic 7 characters 𝕷ㅤ𝖚ㅤ𝖓ㅤ𝖆
+Bold 7 characters 𝐋ㅤ𝐮ㅤ𝐧ㅤ𝐚
+Italic 7 characters 𝐿ㅤ𝑢ㅤ𝑛ㅤ𝑎
+Bold italic 7 characters 𝑳ㅤ𝒖ㅤ𝒏ㅤ𝒂
+Sans bold 7 characters 𝗟ㅤ𝘂ㅤ𝗻ㅤ𝗮
+Sans italic 7 characters 𝘓ㅤ𝘶ㅤ𝘯ㅤ𝘢
+Sans bold italic 7 characters 𝙇ㅤ𝙪ㅤ𝙣ㅤ𝙖
+Outline 7 characters 𝕃ㅤ𝕦ㅤ𝕟ㅤ𝕒
+Monospace 7 characters 𝙻ㅤ𝚞ㅤ𝚗ㅤ𝚊
+Small caps 7 characters ʟㅤᴜㅤɴㅤᴀ
+Superscript 7 characters ᴸㅤᵘㅤⁿㅤᵃ
+Subscript 7 characters ₗㅤᵤㅤₙㅤₐ
+Bubble 7 characters 🅛ㅤ🅤ㅤ🅝ㅤ🅐
+Circled 7 characters Ⓛㅤⓤㅤⓝㅤⓐ
+Parenthesized 7 characters 🄛ㅤ⒰ㅤ⒩ㅤ⒜
+Squared 7 characters ! 🄻ㅤ🅄ㅤ🄽ㅤ🄰
+Negative circled 7 characters ! 🅛ㅤ🅤ㅤ🅝ㅤ🅐
+Negative squared 7 characters ! 🅻ㅤ🆄ㅤ🅽ㅤ🅰
+Fullwidth 7 characters Ｌㅤｕㅤｎㅤａ
+Spaced 7 characters Lㅤuㅤnㅤa
+Katakana (Romaji) 3 characters ルㅤナ
+Korean jamo (looks-like) 7 characters ㄴㅤㅜㅤㄴㅤㅏ
+Upside down 7 characters ɐㅤuㅤnㅤ˥
+Strikethrough 11 characters L̶ㅤu̶ㅤn̶ㅤa̶
+Underline 11 characters L̲ㅤu̲ㅤn̲ㅤa̲
+Double underline 11 characters L̳ㅤu̳ㅤn̳ㅤa̳
+Slashed 11 characters L̸ㅤu̸ㅤn̸ㅤa̸
+Bold strikethrough 11 characters 𝐋̶ㅤ𝐮̶ㅤ𝐧̶ㅤ𝐚̶
+Bold underline 11 characters 𝐋̲ㅤ𝐮̲ㅤ𝐧̲ㅤ𝐚̲
+Italic underline 11 characters 𝐿̲ㅤ𝑢̲ㅤ𝑛̲ㅤ𝑎̲
+Glitch light 10 characters ! L̻ㅤùㅤn̹ㅤa
+Glitch medium 17 characters ! Ĺ̹̖ㅤů͎ㅤñ̢̃ㅤa̺̾
+Glitch heavy 30 characters ! L̫̹̜̜̆̂̇ㅤu̼̹̩̽̈́̓ㅤn͎͉̋̾̂ㅤǡ̙̥͇
+Cursive Strikethrough 11 characters ℓ̶ㅤ𝓊̶ㅤ𝓃̶ㅤ𝒶̶
+Cursive Underline 11 characters ℓ̲ㅤ𝓊̲ㅤ𝓃̲ㅤ𝒶̲
+Cursive Double underline 11 characters ℓ̳ㅤ𝓊̳ㅤ𝓃̳ㅤ𝒶̳
+Cursive Slashed 11 characters ℓ̷ㅤ𝓊̷ㅤ𝓃̷ㅤ𝒶̷
+Cursive Spaced 7 characters ℓㅤ𝓊ㅤ𝓃ㅤ𝒶
+Cursive Glitch 9 characters ! ℓㅤ𝓊̈ㅤ𝓃ㅤ𝒶̭
+Bold cursive Strikethrough 11 characters 𝓛̶ㅤ𝓾̶ㅤ𝓷̶ㅤ𝓪̶
+Bold cursive Underline 11 characters 𝓛̲ㅤ𝓾̲ㅤ𝓷̲ㅤ𝓪̲
+Gothic Strikethrough 11 characters 𝔏̶ㅤ𝔲̶ㅤ𝔫̶ㅤ𝔞̶
+Gothic Underline 11 characters 𝔏̲ㅤ𝔲̲ㅤ𝔫̲ㅤ𝔞̲
+Gothic Slashed 11 characters 𝔏̷ㅤ𝔲̷ㅤ𝔫̷ㅤ𝔞̷
+Gothic Spaced 7 characters 𝔏ㅤ𝔲ㅤ𝔫ㅤ𝔞
+Gothic Glitch 10 characters ! 𝔏̓ㅤ𝔲̈ㅤ𝔫ㅤ𝔞̭
+Gothic Double underline 11 characters 𝔏̳ㅤ𝔲̳ㅤ𝔫̳ㅤ𝔞̳
+Bold gothic Strikethrough 11 characters 𝕷̶ㅤ𝖚̶ㅤ𝖓̶ㅤ𝖆̶
+Bold gothic Underline 11 characters 𝕷̲ㅤ𝖚̲ㅤ𝖓̲ㅤ𝖆̲
+Bold Spaced 7 characters 𝐋ㅤ𝐮ㅤ𝐧ㅤ𝐚
+Italic Strikethrough 11 characters 𝐿̶ㅤ𝑢̶ㅤ𝑛̶ㅤ𝑎̶
+Italic Spaced 7 characters 𝐿ㅤ𝑢ㅤ𝑛ㅤ𝑎
+Bold Overline 11 characters 𝐋̅ㅤ𝐮̅ㅤ𝐧̅ㅤ𝐚̅
+Italic Glitch 10 characters ! 𝐿̓ㅤ𝑢̈ㅤ𝑛ㅤ𝑎̭
+Bold Double underline 11 characters 𝐋̳ㅤ𝐮̳ㅤ𝐧̳ㅤ𝐚̳
+Bold Glitch 10 characters ! 𝐋̓ㅤ𝐮̈ㅤ𝐧ㅤ𝐚̭
+Sans bold Strikethrough 11 characters 𝗟̶ㅤ𝘂̶ㅤ𝗻̶ㅤ𝗮̶
+Sans bold Underline 11 characters 𝗟̲ㅤ𝘂̲ㅤ𝗻̲ㅤ𝗮̲
+Sans bold Spaced 7 characters 𝗟ㅤ𝘂ㅤ𝗻ㅤ𝗮
+Sans bold Glitch 10 characters ! 𝗟̓ㅤ𝘂̈ㅤ𝗻ㅤ𝗮̭
+Outline Strikethrough 11 characters 𝕃̶ㅤ𝕦̶ㅤ𝕟̶ㅤ𝕒̶
+Small caps Strikethrough 11 characters ʟ̶ㅤᴜ̶ㅤɴ̶ㅤᴀ̶
+Small caps Underline 11 characters ʟ̲ㅤᴜ̲ㅤɴ̲ㅤᴀ̲
+Small caps Spaced 7 characters ʟㅤᴜㅤɴㅤᴀ
+Small caps Glitch 13 characters ! ʟ̬ㅤᴜ̫ㅤɴ̢͌ㅤᴀ̘̊
+Superscript Spaced 7 characters ᴸㅤᵘㅤⁿㅤᵃ
+Subscript Spaced 7 characters ₗㅤᵤㅤₙㅤₐ
+Superscript Underline 11 characters ᴸ̲ㅤᵘ̲ㅤⁿ̲ㅤᵃ̲
+Circled Strikethrough 11 characters Ⓛ̶ㅤⓤ̶ㅤⓝ̶ㅤⓐ̶
+Circled Spaced 7 characters Ⓛㅤⓤㅤⓝㅤⓐ
+Squared Spaced 7 characters 🄻ㅤ🅄ㅤ🄽ㅤ🄰
+Negative circled Strikethrough 11 characters 🅛̶ㅤ🅤̶ㅤ🅝̶ㅤ🅐̶
+Fullwidth Strikethrough 11 characters Ｌ̶ㅤｕ̶ㅤｎ̶ㅤａ̶
+Fullwidth Underline 11 characters Ｌ̲ㅤｕ̲ㅤｎ̲ㅤａ̲
+Fullwidth Double underline 11 characters Ｌ̳ㅤｕ̳ㅤｎ̳ㅤａ̳
+Fullwidth Slashed 11 characters Ｌ̷ㅤｕ̷ㅤｎ̷ㅤａ̷
+Fullwidth Glitch 12 characters ! Ｌ̜͂ㅤｕ̰̄ㅤｎ̂ㅤａ
+Spaced Strikethrough 11 characters L̶ㅤu̶ㅤn̶ㅤa̶
+Spaced Underline 11 characters L̲ㅤu̲ㅤn̲ㅤa̲
+Spaced Glitch 10 characters ! L̻ㅤũㅤňㅤa
+Upside down Strikethrough 11 characters ɐ̶ㅤu̶ㅤn̶ㅤ˥̶
+Upside down Underline 11 characters ɐ̲ㅤu̲ㅤn̲ㅤ˥̲
+Upside down Double underline 11 characters ɐ̳ㅤu̳ㅤn̳ㅤ˥̳
+Upside down Slashed 11 characters ɐ̷ㅤu̷ㅤn̷ㅤ˥̷
+Upside down Spaced 7 characters ɐㅤuㅤnㅤ˥
+Upside down Glitch 12 characters ! ɐ̖̌ㅤùㅤn̹ㅤ˥̓
+Upside down Overline 11 characters ɐ̅ㅤu̅ㅤn̅ㅤ˥̅
+Reversed 7 characters aㅤnㅤuㅤL
+Reversed Spaced 7 characters aㅤnㅤuㅤL
+Bold cursive Slashed 11 characters 𝓛̷ㅤ𝓾̷ㅤ𝓷̷ㅤ𝓪̷
+Bold cursive Spaced 7 characters 𝓛ㅤ𝓾ㅤ𝓷ㅤ𝓪
+Bold cursive Glitch 10 characters ! 𝓛̓ㅤ𝓾̈ㅤ𝓷ㅤ𝓪̭
+Bold cursive Double underline 11 characters 𝓛̳ㅤ𝓾̳ㅤ𝓷̳ㅤ𝓪̳
+Bold cursive Overline 11 characters 𝓛̅ㅤ𝓾̅ㅤ𝓷̅ㅤ𝓪̅
+Cursive Overline 11 characters ℓ̅ㅤ𝓊̅ㅤ𝓃̅ㅤ𝒶̅
+Cursive Halo 11 characters ℓ̊ㅤ𝓊̊ㅤ𝓃̊ㅤ𝒶̊
+Cursive Wavy 11 characters ℓ̴ㅤ𝓊̴ㅤ𝓃̴ㅤ𝒶̴
+Cursive Dotted 11 characters ℓ̇ㅤ𝓊̇ㅤ𝓃̇ㅤ𝒶̇
+Cursive Arrow 11 characters ℓ⃗ㅤ𝓊⃗ㅤ𝓃⃗ㅤ𝒶⃗
+Gothic Overline 11 characters 𝔏̅ㅤ𝔲̅ㅤ𝔫̅ㅤ𝔞̅
+Gothic Halo 11 characters 𝔏̊ㅤ𝔲̊ㅤ𝔫̊ㅤ𝔞̊
+Gothic Wavy 11 characters 𝔏̴ㅤ𝔲̴ㅤ𝔫̴ㅤ𝔞̴
+Gothic Dotted 11 characters 𝔏̇ㅤ𝔲̇ㅤ𝔫̇ㅤ𝔞̇
+Gothic Arrow 11 characters 𝔏⃗ㅤ𝔲⃗ㅤ𝔫⃗ㅤ𝔞⃗
+Bold gothic Slashed 11 characters 𝕷̷ㅤ𝖚̷ㅤ𝖓̷ㅤ𝖆̷
+Bold gothic Spaced 7 characters 𝕷ㅤ𝖚ㅤ𝖓ㅤ𝖆
+Bold gothic Glitch 10 characters ! 𝕷̓ㅤ𝖚̈ㅤ𝖓ㅤ𝖆̭
+Bold gothic Double underline 11 characters 𝕷̳ㅤ𝖚̳ㅤ𝖓̳ㅤ𝖆̳
+Bold gothic Overline 11 characters 𝕷̅ㅤ𝖚̅ㅤ𝖓̅ㅤ𝖆̅
+Bold Halo 11 characters 𝐋̊ㅤ𝐮̊ㅤ𝐧̊ㅤ𝐚̊
+Bold Wavy 11 characters 𝐋̴ㅤ𝐮̴ㅤ𝐧̴ㅤ𝐚̴
+Bold Dotted 11 characters 𝐋̇ㅤ𝐮̇ㅤ𝐧̇ㅤ𝐚̇
+Bold Slashed 11 characters 𝐋̷ㅤ𝐮̷ㅤ𝐧̷ㅤ𝐚̷
+Italic Double underline 11 characters 𝐿̳ㅤ𝑢̳ㅤ𝑛̳ㅤ𝑎̳
+Italic Overline 11 characters 𝐿̅ㅤ𝑢̅ㅤ𝑛̅ㅤ𝑎̅
+Italic Halo 11 characters 𝐿̊ㅤ𝑢̊ㅤ𝑛̊ㅤ𝑎̊
+Italic Slashed 11 characters 𝐿̷ㅤ𝑢̷ㅤ𝑛̷ㅤ𝑎̷
+Bold italic Strikethrough 11 characters 𝑳̶ㅤ𝒖̶ㅤ𝒏̶ㅤ𝒂̶
+Bold italic Underline 11 characters 𝑳̲ㅤ𝒖̲ㅤ𝒏̲ㅤ𝒂̲
+Sans bold Slashed 11 characters 𝗟̷ㅤ𝘂̷ㅤ𝗻̷ㅤ𝗮̷
+Sans bold Overline 11 characters 𝗟̅ㅤ𝘂̅ㅤ𝗻̅ㅤ𝗮̅
+Sans bold Halo 11 characters 𝗟̊ㅤ𝘂̊ㅤ𝗻̊ㅤ𝗮̊
+Sans bold Wavy 11 characters 𝗟̴ㅤ𝘂̴ㅤ𝗻̴ㅤ𝗮̴
+Sans bold Dotted 11 characters 𝗟̇ㅤ𝘂̇ㅤ𝗻̇ㅤ𝗮̇
+Sans bold Double underline 11 characters 𝗟̳ㅤ𝘂̳ㅤ𝗻̳ㅤ𝗮̳
+Outline Underline 11 characters 𝕃̲ㅤ𝕦̲ㅤ𝕟̲ㅤ𝕒̲
+Outline Slashed 11 characters 𝕃̷ㅤ𝕦̷ㅤ𝕟̷ㅤ𝕒̷
+Outline Spaced 7 characters 𝕃ㅤ𝕦ㅤ𝕟ㅤ𝕒
+Monospace Strikethrough 11 characters 𝙻̶ㅤ𝚞̶ㅤ𝚗̶ㅤ𝚊̶
+Small caps Slashed 11 characters ʟ̷ㅤᴜ̷ㅤɴ̷ㅤᴀ̷
+Small caps Overline 11 characters ʟ̅ㅤᴜ̅ㅤɴ̅ㅤᴀ̅
+Small caps Halo 11 characters ʟ̊ㅤᴜ̊ㅤɴ̊ㅤᴀ̊
+Small caps Wavy 11 characters ʟ̴ㅤᴜ̴ㅤɴ̴ㅤᴀ̴
+Small caps Dotted 11 characters ʟ̇ㅤᴜ̇ㅤɴ̇ㅤᴀ̇
+Small caps Double underline 11 characters ʟ̳ㅤᴜ̳ㅤɴ̳ㅤᴀ̳
+Superscript Strikethrough 11 characters ᴸ̶ㅤᵘ̶ㅤⁿ̶ㅤᵃ̶
+Subscript Strikethrough 11 characters ₗ̶ㅤᵤ̶ㅤₙ̶ㅤₐ̶
+Superscript Slashed 11 characters ᴸ̷ㅤᵘ̷ㅤⁿ̷ㅤᵃ̷
+Small caps Arrow 11 characters ʟ⃗ㅤᴜ⃗ㅤɴ⃗ㅤᴀ⃗
+Negative squared Strikethrough 11 characters 🅻̶ㅤ🆄̶ㅤ🅽̶ㅤ🅰̶
+Negative squared Spaced 7 characters 🅻ㅤ🆄ㅤ🅽ㅤ🅰
+Parenthesized Spaced 7 characters 🄛ㅤ⒰ㅤ⒩ㅤ⒜
+Bubble Spaced 7 characters 🅛ㅤ🅤ㅤ🅝ㅤ🅐
+Bubble Strikethrough 11 characters 🅛̶ㅤ🅤̶ㅤ🅝̶ㅤ🅐̶
+Squared Strikethrough 11 characters 🄻̶ㅤ🅄̶ㅤ🄽̶ㅤ🄰̶
+Circled Underline 11 characters Ⓛ̲ㅤⓤ̲ㅤⓝ̲ㅤⓐ̲
+Circled Overline 11 characters Ⓛ̅ㅤⓤ̅ㅤⓝ̅ㅤⓐ̅
+Circled Wavy 11 characters Ⓛ̴ㅤⓤ̴ㅤⓝ̴ㅤⓐ̴
+Negative circled Underline 11 characters 🅛̲ㅤ🅤̲ㅤ🅝̲ㅤ🅐̲
+Fullwidth Overline 11 characters Ｌ̅ㅤｕ̅ㅤｎ̅ㅤａ̅
+Fullwidth Halo 11 characters Ｌ̊ㅤｕ̊ㅤｎ̊ㅤａ̊
+Fullwidth Wavy 11 characters Ｌ̴ㅤｕ̴ㅤｎ̴ㅤａ̴
+Fullwidth Dotted 11 characters Ｌ̇ㅤｕ̇ㅤｎ̇ㅤａ̇
+Fullwidth Arrow 11 characters Ｌ⃗ㅤｕ⃗ㅤｎ⃗ㅤａ⃗
+Spaced Slashed 11 characters L̷ㅤu̷ㅤn̷ㅤa̷
+Spaced Double underline 11 characters L̳ㅤu̳ㅤn̳ㅤa̳
+Spaced Overline 11 characters L̅ㅤu̅ㅤn̅ㅤa̅
+Spaced Halo 11 characters L̊ㅤůㅤn̊ㅤå
+Spaced Wavy 11 characters L̴ㅤu̴ㅤn̴ㅤa̴
+Reversed Strikethrough 11 characters a̶ㅤn̶ㅤu̶ㅤL̶
+Reversed Underline 11 characters a̲ㅤn̲ㅤu̲ㅤL̲
+Reversed Double underline 11 characters a̳ㅤn̳ㅤu̳ㅤL̳
+Reversed Slashed 11 characters a̷ㅤn̷ㅤu̷ㅤL̷
+Reversed Glitch 12 characters ! àㅤn̙̊ㅤũㅤL̖
+Reversed Halo 11 characters åㅤn̊ㅤůㅤL̊
+Upside down Halo 11 characters ɐ̊ㅤůㅤn̊ㅤ˥̊
+Upside down Wavy 11 characters ɐ̴ㅤu̴ㅤn̴ㅤ˥̴
+Upside down Dotted 11 characters ɐ̇ㅤu̇ㅤṅㅤ˥̇
+Upside down Arrow 11 characters ɐ⃗ㅤu⃗ㅤn⃗ㅤ˥⃗
+Overline 11 characters L̅ㅤu̅ㅤn̅ㅤa̅
+Double overline 11 characters L̿ㅤu̿ㅤn̿ㅤa̿
+Dotted 11 characters L̇ㅤu̇ㅤṅㅤȧ
+Halo 11 characters L̊ㅤůㅤn̊ㅤå
+Wavy 11 characters L̴ㅤu̴ㅤn̴ㅤa̴
+Arrow 11 characters L⃗ㅤu⃗ㅤn⃗ㅤa⃗
+Crossed underline 15 characters L̶̲ㅤu̶̲ㅤn̶̲ㅤa̶̲
+Wavy underline 11 characters L̰ㅤṵㅤn̰ㅤa̰
+Dotted under 11 characters Ḷㅤụㅤṇㅤạ
+X-marked 11 characters L̽ㅤu̽ㅤn̽ㅤa̽
+How to use it
+ 1 Choose Hangul filler, Braille blank or ideographic space.
+2 Copy 1, 20 or 100 of that character.
+3 To space out fancy letters, type a name, set the gap from 0 to 5, and copy a style. The count includes the blanks.
+What gets copied
+ Hangul filler is U+3164, Braille blank is U+2800 and ideographic space is U+3000. Each one takes a character position. Hangul filler and Braille blank draw nothing; ideographic space is a wide space.
+ Fancy letters are the same Unicode styles as the fancy text generator. The style is applied first; the blank is then inserted between grapheme clusters, so a strikethrough or glitch mark stays on its letter.
+ With the gap at 0, the line matches that style and keeps the spaces you typed. Above 0, those spaces are removed and the selected blank is used for every gap.
+ People also use these blanks to send a message that looks empty in chat apps. Whether a given app accepts a particular blank is up to that app and is not tested here — copy one and send it to yourself in that app first.
+The three blank characters compared
+ All three occupy one character position, but they come from different scripts and behave differently across apps. None is tested on any platform here — always paste a test into the target app first.
+ Character Unicode Width when displayed Typical use 
+ Hangul filler U+3164 Draws nothing (blank) Blank nicknames and empty chat messages — the most widely accepted blank 
+ Braille blank U+2800 Draws nothing (blank) Alternative blank when an app filters the Hangul filler 
+ Ideographic space U+3000 One wide space Visible spacing between letters and words 
+Related tools
+ Symbols to Copy and Paste
+ Hearts, stars, crowns, wings, kaomoji and invisible characters in one library.
+ Cursive Font Generator
+ Turn plain text into flowing script styles.
+ Glitch Text Generator
+ Cursed Zalgo text in three intensities, plus a cleaner.
+Related guides
+ Name length limits
+ Nickname and bio character limits for Instagram, TikTok, Discord, WhatsApp, Roblox and shooters — how fancy characters count, and what to do at the limit.
+ LingoJam alternatives
+ LingoJam still works — but when it&#x27;s down or too basic for you: honest alternatives compared, symbol libraries, IG-focused tools and live-preview generators.
+ WhatsApp text guide
+ WhatsApp has native *bold* and _italic_ codes most people never use — plus where Unicode fonts work: name ~25, About ~139, messages ~65,536. Honest limits.
+ Best fancy font generator
+ What separates a good fancy font generator from a bad one: style depth, live preview, safety, extras and cost — a checklist you can apply to any tool.
+ Blank space copy & paste
+ Why one blank pastes fine and another vanishes: the five invisible characters compared, with per-platform recipes and a troubleshooting matrix.
+ Yellow font on TikTok
+ The yellow font meme on TikTok explained: what it signals, where it started, how creators color captions — and why you can&#x27;t paste colored text anywhere.
+Frequently asked questions
+ Why does the box look empty? ＋ These characters draw blank. The border shows where the 20-character line is. The buttons copy the real character — 1, 20 or 100 of them.
+ What does the number on each style mean? ＋ It counts Unicode code points. Bold “Luna” with 3 blanks between the letters is 13. A strikethrough or glitch mark is its own character, so those rows are longer.
+ Where are zero-width characters? ＋ They stay in the invisible category of the symbol library. This page does not insert them: repeating a zero-width character still takes no space, and between letters it can change how marks or emoji display.
+ Can I send a blank message with these? ＋ People use them for that in chat apps. Whether WhatsApp, Messenger or any other app accepts a particular blank is up to that app and is not tested here — copy the blank and send it to yourself in that app first.
+ Can I make an invisible name on TikTok, Discord or Instagram? ＋ Often yes. Replace your whole display name with one blank character, save, and check the app&#x27;s own preview. Some apps accept a blank name; others strip it on save or reject it — the rules change, so test in the app you are styling.
+ Why was my invisible name rejected? ＋ Blank-only names are a common thing for apps to filter. Try the Hangul filler (U+3164) first — it is the most widely accepted — or keep one real letter and pad with blanks. If the app removes it, there is no workaround; the rule is theirs.

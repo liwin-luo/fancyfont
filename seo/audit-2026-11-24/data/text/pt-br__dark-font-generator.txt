@@ -1,0 +1,71 @@
+URL: /pt-br/dark-font-generator
+TITLE: Gerador de letras sombrias — gótica, caveiras e adagas
+H1: Gerador de letras sombrias
+---
+Início 
+ → Estilos de letra 
+ → Sombria 
+Gerador de letras sombrias
+Digite uma palavra e as linhas sombrias a constroem em letra gótica com um símbolo dark em cada uma — uma caveira ☠ ou um par de adagas cruzadas ⚔. O lettering emo é exatamente essa mistura: fraktur mais uma marca. O alfabeto nu, sem caveiras, fica na página gótica.
+ As letras são Unicode Fraktur; o corte negrito carrega as decorações e continua legível em tamanho pequeno. Os dígitos ficam como você digitou — o Unicode não tem números fraktur — e a caveira é um símbolo que pode mudar um pouco de cara em cada celular.
+ Seu texto Sombrio 7 /120 caracteres 
+Buscar estilos… 🔍 
+Com emoji 
+ Gótica Só letras 
+𝔖𝔬𝔪𝔟𝔯𝔦𝔬
+Gótica negrito Só letras 
+𝕾𝖔𝖒𝖇𝖗𝖎𝖔
+Negrito Letras + números 
+𝐒𝐨𝐦𝐛𝐫𝐢𝐨
+Negrito riscado Letras + números 
+𝐒̶𝐨̶𝐦̶𝐛̶𝐫̶𝐢̶𝐨̶
+Com barra Qualquer caractere 
+S̸o̸m̸b̸r̸i̸o̸
+Contorno Letras + números 
+𝕊𝕠𝕞𝕓𝕣𝕚𝕠
+Monoespaçada Letras + números 
+𝚂𝚘𝚖𝚋𝚛𝚒𝚘
+Glitch leve Qualquer caractere 
+⚠ Símbolos densos podem confundir alguns apps e leitores de tela.
+ Ŝombr͈io
+Circulada escura Letras + números 
+⚠ Costuma aparecer como emoji colorido.
+ 🅢🅞🅜🅑🅡🅘🅞
+Negrito sublinhado Letras + números 
+𝐒̲𝐨̲𝐦̲𝐛̲𝐫̲𝐢̲𝐨̲
+Combinações decorativas
+ Usando “Sombrio” como exemplo: o estilo principal envolto em cada par decorativo. Copie e troque pelo seu texto.
+ Caveiras
+ ☠ 𝔖𝔬𝔪𝔟𝔯𝔦𝔬 ☠
+ Estrutura : ☠ + … + ☠
+Espadas
+ ⚔ 𝔖𝔬𝔪𝔟𝔯𝔦𝔬 ⚔
+ Estrutura : ⚔ + … + ⚔
+Como usar
+ 1 Digite seu nome de uma palavra ou um lema — Noite, Corvo, o que deve parecer sombrio.
+2 Compare as linhas da caveira e das adagas com o fraktur negrito puro embaixo; há variantes riscadas, cortadas e sublinhadas também.
+3 Copie uma linha e cole num apelido do Discord, numa bio ou num post de Halloween.
+4 Se a caveira virar um quadrado vazio no celular, copie a linha das adagas ou a do fraktur puro.
+O visual sombrio decorado
+ Os dois estilos fraktur convertem só A–Z e a–z — dígitos, acentos e outros alfabetos passam intactos. A caveira e as adagas são símbolos à parte nas linhas decoradas e, como as letras, contam no limite do nome.
+ Onde funciona: bios sombrias e apelidos do Discord, nomes emo de uma palavra e frases de Halloween que ainda precisam copiar como texto. Jogos que exigem ASCII puro rejeitam o fraktur por completo, então confira a prévia do próprio jogo antes de renomear algo importante.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ Por que aparecem quadradinhos
+ Quadradinhos (□) significam que o receptor não tem o glifo: a cópia não veio quebrada. O mecanismo, estilos de risco e como resolver.
+Perguntas frequentes
+ Texto emo é diferente de gótico? ＋ Gótico, neste site, é o alfabeto blackletter nu. Emo é esse alfabeto mais uma caveira, uma adaga ou uma lua — ou seja, esta página.
+ Posso baixar uma fonte sombria? ＋ Não. Você copia caracteres. Um arquivo de fonte precisaria ser instalado, e aqui não se instala nada — e é por isso que o estilo sobrevive à colagem.
+ Por que algumas letras parecem diferentes das outras? ＋ O fraktur guarda formas históricas para C, H, I, R e Z, e o Unicode não tem dígitos fraktur, então os números ficam simples. Esse desenho é o alfabeto, não uma falha.
+ Texto sombrio funciona na bio do Instagram? ＋ Sim — as letras fraktur colam em bios e nomes de exibição do Instagram em celulares modernos. O @usuário fica simples, e alguns Androids antigos podem não ter todos os glifos.
+ Jogos aceitam nomes em letra gótica? ＋ Muitos rejeitam. Jogos com campos de nome só ASCII eliminam o fraktur por completo, então teste na prévia de troca de nome do próprio jogo antes de fechar a tag sombria.
+ Texto sombrio é seguro para leitores de tela? ＋ Como os outros alfabetos matemáticos, o fraktur pode ser soletrado letra por letra ou pulado. Reserve para nomes e linhas curtas — nunca para informação que alguém precisa ler.
+Teste outro estilo
+ Gótica
+ 𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur como esta, ao vivo do seu texto. 180+ estilos, copie num toque. Grátis.
+ Zalgo
+ Texto zalgo chamativo em 3 intensidades e limpador incluído: aparece ao digitar e copia com um toque; leitores de tela e contadores sofrem.
+ Cool
+ Gerador de letras cool para copiar e colar: letras grossas com um raio ⚡, estrelas ★彡 ou asas de clã ꧁༒. Grátis no navegador — digite, compare, copie.
+ Chicana
+ Gerador de letra chicana para copiar e colar: gótica com um enfeite por linha, mais uma linha script. Grátis no navegador — não é uma fonte nem um estêncil.

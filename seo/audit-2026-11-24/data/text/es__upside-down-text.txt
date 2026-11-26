@@ -1,0 +1,60 @@
+URL: /es/upside-down-text
+TITLE: Generador de texto al revés — escribe hola, lee ɐloɥ
+H1: Generador de texto al revés
+---
+Inicio 
+ → Estilos de letra 
+ → Al revés 
+Generador de texto al revés
+ɐloɥ — cada letra en espejo y luego la cadena del revés, y la línea entera se lee patas arriba. Escribe, mira, copia.
+ Las letras, los dígitos del 1 al 9 y la puntuación común tienen todas forma al revés. El chino no tiene y pasa tal cual, así que el texto mixto se voltea a medias, lo cual es divertido a su manera.
+ Tu texto Gíralo 6 /120 caracteres 
+Buscar estilos… 🔍 
+Boca abajo Letras + números 
+olɐɹí⅁
+Espaciada Cualquier carácter 
+G í r a l o
+Tachado Cualquier carácter 
+G̶í̶r̶a̶l̶o̶
+Con barra Cualquier carácter 
+G̸í̸r̸a̸l̸o̸
+Encerrada Letras + números 
+Ⓖíⓡⓐⓛⓞ
+Burbuja Letras + números 
+🅖í🅡🅐🅛🅞
+Versalitas Solo letras 
+ɢíʀᴀʟᴏ
+Monoespaciada Letras + números 
+𝙶í𝚛𝚊𝚕𝚘
+Negrita Letras + números 
+𝐆í𝐫𝐚𝐥𝐨
+Ancha Letras + números 
+Ｇíｒａｌｏ
+Cómo usarlo
+ 1 Escribe la frase que quieras voltear.
+2 Revisa la vista previa: la puntuación también se voltea.
+3 Copia y pega en una firma o un comentario.
+4 ¿Quieres que la parte en chino también se vea rara? Agrégale un marco o espaciado con símbolos simples, tipo 『 』.
+No es rotación: es sustitución
+ El texto al revés no es un efecto gráfico: el motor cambia cada letra por su parecido Unicode (a→ɐ, e→ǝ) y luego invierte la cadena, así que el orden de lectura corre de derecha a izquierda y la línea se ve invertida.
+ El mapa cubre ambos casos, dígitos y puntuación común; los caracteres sin forma al revés (como la W o el chino) se quedan como están. Sigue siendo texto ordinario: copiar, pegar y contar se comportan normal.
+Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
+Guías relacionadas
+ ¿Qué son las fuentes Unicode?
+ Las fuentes fancy no son archivos de fuente: son caracteres Unicode con estilo. El principio, dónde funcionan, dónde fallan y qué las hace diferentes.
+Preguntas frecuentes
+ ¿El texto volteado se ve bien en celulares? ＋ Sí: los caracteres en espejo son letras ordinarias cubiertas por las fuentes de los sistemas principales. Algunas formas se ven un poco raras por naturaleza.
+ ¿Por qué el chino no se volteó? ＋ Unicode no tiene glifos han en espejo, así que el chino pasa tal cual. Encuéntralo con un marco o espácialo para lograr el efecto de «algo anda raro».
+ ¿Cómo lo leo de vuelta? ＋ Pégalo otra vez en el cuadro y voltéalo de nuevo: la transformación es su propia inversa.
+ ¿Los lectores de pantalla entienden el texto al revés? ＋ No: leen las letras en espejo tal como están escritas, lo que suena a galimatías, y la inversión desordena más el orden. Voltea solo líneas cortas y decorativas.
+ ¿Por qué algunas letras quedaron derechas? ＋ Algunos caracteres no tienen parecido al revés; la W es la famosa, así que se quedan como se escribieron. Es un hueco en la tabla de espejo de Unicode, no un error del generador.
+ ¿Puedo usar texto al revés como nombre de usuario? ＋ Los nombres visibles suelen aceptarlo; los @usuarios estrictos y los campos de acceso suelen rechazar los caracteres en espejo. Prueba primero en el campo real, y recuerda que nadie podrá escribirlo para buscarte.
+Prueba otro estilo
+ Zalgo
+ Texto zalgo llamativo en 3 intensidades y limpiador incluido. Se ve en vivo al escribir y se copia con un toque; lectores de pantalla y contadores sufren.
+ Burbuja
+ Letras burbuja bonitas: ⓐ circuladas, cuadradas, paréntesis y rellenas. Se ven en vivo al escribir y se copian con un toque, para nombres y numeración.
+ Tachado
+ Tacha o subraya cualquier texto bonito, incluso en chino y emojis; se dibuja en vivo al escribir y se copia con un toque. Ojo: el contador casi se duplica.
+ Loca
+ Letras locas para bios, nombres de juego y chats: zalgo, texto al revés, barras y letras espaciadas en un solo lugar. Copia con un toque — gratis, sin registro.

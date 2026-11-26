@@ -152,14 +152,41 @@ export const platformPagesMigrationEn: Record<string, { en: PlatformPageCopy }> 
         "@username: never accepts styles, in Adopt Me or anywhere else on Roblox",
         "Chat: styled text works, but Roblox's filter can hash blocked words into #### — send the plain backup",
       ],
-      examples: ["🤍 ᴍɪʟᴀ 🤍", "♥ ᴄʟᴏᴠᴇʀ", "♡ sᴋʏʟᴀʀ ♡", "୨୧ ʙᴜɴɴʏ", "☆ ᴘᴇᴀᴄʜʏ ☆", "𝒮𝓌𝑒𝑒𝑡𝑝𝑒𝑎", "🤍 ᴘʀɪɴᴄᴇss ᴋ"],
+      examples: ["🤍 ᴍɪʟᴀ 🤍", "♥ ᴄʟᴏᴠᴇʀ", "♡ sᴋʏʟᴀʀ ♡", "୨୧ ʙᴜɴɴʏ", "☆ ᴘᴇᴀᴄʜʏ ☆", "𝒮𝓌𝑒𝑒𝑡𝑝𝑒𝑎", "🤍 ᴘʀɪɴᴄᴇss ᴋ", "🐾 ʙᴇᴀɴ 🐾", "♡ ᴘᴇᴛᴀʟ ♡"],
       steps: [
         "Draft the display name here — keep it about 20 characters including every heart.",
         "Open Roblox → Settings → Account info → Display name (Adopt Me uses your Roblox name).",
         "Paste, watch Roblox's own preview, and save only when it accepts the name.",
         "If it's refused, swap to the next candidate instead of tweaking symbols — changes are limited to about one per 7 days.",
       ],
+      extraSections: [
+        {
+          heading: "Pet names: the other place fonts show up",
+          paragraphs: [
+            "Your pets carry their own names, and half of what players mean by \"Adopt Me fonts\" is pet styling: ꜰʀᴏɢ ʙʀᴏ on a Neon Frog, 🐾 ʙᴇᴀɴ 🐾 on a pet food pal, кєяσρρι-style lettering for the frog family. Pet names ride the same Roblox name fields and the same filter as your display name, so the rules repeat: stay inside the short limit, favor whole-glyph styles over stacked rare symbols, and keep a plain candidate ready if the filter refuses the first try.",
+            "One difference worth knowing: a pet rename can be retried far more cheaply than your account's once-per-7-days display-name change, so pets are the low-risk place to experiment with the fancier looks.",
+          ],
+          links: [
+            { slug: "roblox-name-generator", label: "Roblox Name Generator" },
+            { slug: "berry-avenue-fonts", label: "Berry Avenue Fonts" },
+          ],
+        },
+        {
+          heading: "The preppy look, assembled",
+          paragraphs: [
+            "The style people search for under \"Adopt Me font\" is preppy: lowercase small caps wrapped in single hearts or bows — ♡ sᴋʏʟᴀʀ ♡, ୨୧ ʙᴜɴɴʏ ୨୧ — never full gothic or zalgo. Build it by pairing a soft style with one decoration pair; the preppy and coquette generators carry more of the same family.",
+          ],
+          links: [
+            { slug: "preppy-font-generator", label: "Preppy Font Generator" },
+            { slug: "coquette-font-generator", label: "Coquette Font Generator" },
+          ],
+        },
+      ],
       faq: [
+        {
+          q: "What font is the Adopt Me logo?",
+          a: "The rounded game logo is custom artwork, not a typeface you can type with — no generator outputs it as characters, and it isn't needed for names anyway. The fonts players actually copy into Adopt Me are Unicode styles like the rows above.",
+        },
         {
           q: "Can my Adopt Me username use these fonts?",
           a: "No. The username is the Roblox login name: letters, digits and one underscore. Put the style in the display name — that's the field other players see above your avatar.",
@@ -352,7 +379,7 @@ export const platformPagesMigrationEn: Record<string, { en: PlatformPageCopy }> 
       h1: "Fortnite Name Generator",
       title: "Fortnite Name Generator – Stylish Display Names",
       description:
-        "Stylish Fortnite names with frames and Unicode styles — the display name fits about 16 characters. Preview, copy, then save from your Epic account.",
+        "𝐕𝐢𝐜𝐭𝐨𝐫𝐲 — Fortnite names like this, built for the ~16-character limit. 180+ styles, live preview, one-tap copy. Free.",
       platform: "Fortnite",
       intro: [
         "Fortnite shows your Epic display name in every lobby, kill feed and replay — one field, usually around 16 characters. Rows like ★彡𝐕𝐈𝐂𝐓𝐎𝐑彡★ and ༺𝐃𝐚𝐫𝐤𝐍𝐢𝐧𝐣𝐚༻ are sized to fit. Type below, preview, and copy.",

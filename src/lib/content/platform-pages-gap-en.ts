@@ -37,6 +37,41 @@ export const platformPagesGapEn: Record<string, { [L in Locale]?: PlatformPageCo
         "Save, then view your public profile and confirm every glyph drew.",
         "Leave the @handle untouched — it is plain by design and never resolves styled.",
       ],
+
+      extraSections: [
+        {
+          heading: "Bold fonts for Twitter and X",
+          paragraphs: [
+            "Unicode bold — 𝗹𝗶𝗸𝗲 𝘁𝗵𝗶𝘀 — works in your display name and bio because both are plain text fields. It also works in posts, but remember posts count styled letters by weight: many bold glyphs count as 2 toward the 280 limit, so a fully bold post loses half its room.",
+            "Serif and sans bold include digits; bold italic covers letters only. Type your name below, pick the bold row and copy — the @handle below your name never takes styles.",
+          ],
+          links: [
+            { slug: "bold-fonts", label: "Bold Font Generator" },
+          ],
+        },
+        {
+          heading: "Tiny and small text for bios",
+          paragraphs: [
+            "Small caps give a bio a clean, quiet look — ʟɪᴋᴇ ᴛʜɪs — and they count as one character each, so a 160-character bio still fits. Superscript letters are smaller still but cover fewer characters; check the preview card before copying.",
+            "Because X counts some styled letters as two in posts, small caps are safest in the bio and display name, where counting stays one-for-one.",
+          ],
+          links: [
+            { slug: "small-fonts", label: "Small Text Generator" },
+            { slug: "tiny-text-generator", label: "Tiny Text Generator" },
+          ],
+        },
+        {
+          heading: "Aesthetic fonts for X profiles",
+          paragraphs: [
+            "Fullwidth letters — ｌｉｋｅ ｔｈｉｓ — are the classic vaporwave look for display names. They are one character each in name and bio, but they count as two per letter in posts, another reason to keep heavy styles out of the timeline.",
+            "Combine the style with a sparkle or star symbol from the symbol library for the full aesthetic profile without losing readability.",
+          ],
+          links: [
+            { slug: "aesthetic-fonts", label: "Aesthetic Font Generator" },
+            { slug: "symbols", label: "Symbols to Copy and Paste" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Does X allow fancy fonts in my name and bio?",
@@ -163,6 +198,65 @@ export const platformPagesGapEn: Record<string, { [L in Locale]?: PlatformPageCo
         {
           q: "What about my clan tag?",
           a: "It is a separate, shorter field. Keep it readable — small caps like ᴄʀᴇᴡ ᴍᴀɪɴ survive every device, while full frames rarely fit the tag budget.",
+        },
+      ],
+    },
+  },
+  "pokemon-fonts": {
+    en: {
+      navName: "Pokémon",
+      h1: "Pokémon Font Generator",
+      title: "Pokémon Font Generator — Where Styled Text Works",
+      description:
+        "The Pokémon logo is custom lettering, not a font — style your Discord server, stream titles and fan-community names instead. Copy in one tap, honest limits.",
+      platform: "Pokémon",
+      intro: [
+        "Honest answer first: the Pokémon logo is hand-drawn lettering from the original 1996 branding — there is no official font, so no generator can output \"the Pokémon font\" as characters. Fan recreations exist (Pokemon Solid, Pokemon Hollow), but those are font files that change text only on the machine where they are installed.",
+        "Where styled text does work: the Discord server you run for trades and raids, your Twitch and YouTube titles, fan-forum signatures, trainer-card captions — anywhere plain Unicode goes. Style those here — tap a card to copy.",
+      ],
+      limits: [
+        { label: "Pokémon GO nickname", value: "Goes through a strict name filter — plain letters and digits are the safe zone, styled letters risk rejection" },
+        { label: "Console game names", value: "Typed on the console's on-screen keyboard — styled characters cannot be entered at all" },
+        { label: "Pokémon HOME & official apps", value: "Names come from the game keyboard — no styled input" },
+        { label: "Trademark", value: "Pokémon is a Nintendo/Game Freak/Creatures trademark — styled text is fan homage, not official branding" },
+      ],
+      compat: [
+        "Pokémon GO: the nickname filter rejects most non-standard code points — keep the trainer name plain",
+        "Switch games: the in-game keyboard has no styled alphabet, so fancy names are impossible by design",
+        "Discord: server names, nicknames and channel topics render styled Unicode fine",
+        "Streams and clips: titles and overlays accept styled text — check how your platform weighs characters",
+      ],
+      examples: ["꧁ Pika Squad ꧂", "⚡ Volt Tackle ⚡", "𝐌𝐚𝐬𝐭𝐞𝐫 ʙᴀʟʟ", "★ Team Instinct ★", "ᴘᴏᴋᴇ ꜰᴀɴ", "Kanto ✦ 1996", "Shiny Hunter"],
+      steps: [
+        "Style your team, stream or community name here and copy the favorite.",
+        "Paste it into the Discord server name, stream title or forum signature.",
+        "For Pokémon GO and the Switch games: keep the in-game name plain — the keyboard and filter have no styled letters.",
+        "For logo-style artwork: install a fan font (Pokemon Solid/Hollow) and render it in an image — never in a name field.",
+      ],
+      extraSections: [
+        {
+          heading: "About those \"Pokémon font\" downloads",
+          paragraphs: [
+            "The names that come up are Pokemon Solid (the filled logo look) and Pokemon Hollow (the outlined version), plus Pokemon GB for the Game Boy screen typeface — all fan-made recreations, most labeled personal-use on the font sites that host them. They are files for artwork, thumbnails and fan projects; none of them helps in a name field, because name fields take characters, not fonts.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "What font is the Pokémon logo?",
+          a: "None — it is custom hand-drawn lettering from the original branding, which is why font sites can only offer approximations. The popular recreations are the fan fonts Pokemon Solid and Pokemon Hollow, made for download, not for pasting.",
+        },
+        {
+          q: "Can I use fancy fonts in my Pokémon GO name?",
+          a: "Practically no — the trainer nickname goes through a strict filter that expects ordinary letters and digits. Style the community side instead: your Discord server, stream titles, clip captions and forum signatures all render styled Unicode.",
+        },
+        {
+          q: "Why do fancy letters show as boxes in games?",
+          a: "Game text draws from a fixed font pack that only has pictures for the characters it ships with. Styled Unicode letters are different code points with no picture, so you get the missing-glyph box — the styled text itself still copies fine, it just cannot draw there.",
+        },
+        {
+          q: "Is it safe to use a styled Pokémon name?",
+          a: "The characters are ordinary text — nothing to ban, and styling has no special effect in games. The real constraints are filters (in-game names) and trademark (don't brand a public server or channel as official Pokémon).",
         },
       ],
     },

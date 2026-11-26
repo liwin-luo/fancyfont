@@ -30,8 +30,31 @@ export interface UiStrings {
   };
   /** 中间层 hub 页(分类目录)。 */
   hub: {
-    styles: { title: string; h1: string; description: string; intro: string };
-    platforms: { title: string; h1: string; description: string; intro: string };
+    styles: {
+      title: string;
+      h1: string;
+      description: string;
+      intro: string;
+      /** 独有正文:按场景选风格决策表。 */
+      guideHeading: string;
+      guideIntro: string;
+      guideColumns: [string, string, string];
+      guideRows: [string, string, string][];
+    };
+    platforms: {
+      title: string;
+      h1: string;
+      description: string;
+      intro: string;
+      limitsHeading: string;
+      limitsIntro: string;
+      limitsColumns: [string, string, string];
+      /** 独有正文:改名成本与风险对比(hub 合成结论,非叶子页搬运)。 */
+      renameHeading: string;
+      renameIntro: string;
+      renameColumns: [string, string, string];
+      renameRows: [string, string, string][];
+    };
     styleGroups: Record<"script" | "gothic" | "cute" | "bold" | "small", string>;
     platformGroups: Record<"social" | "games" | "chat", string>;
   };
@@ -57,6 +80,8 @@ export interface UiStrings {
     cjkBannerLink: string;
     favoritesEmpty: string;
     recentEmpty: string;
+    /** 网格折叠态的展开按钮;{n} 为全目录样式数。 */
+    showAll: string;
     clear: string;
     removeAria: string;
     searchPlaceholder: string;
@@ -83,6 +108,10 @@ export interface UiStrings {
       copyResult: string;
       copied: string;
     };
+    /** emoji 装饰档标签(场景页生成器用)。 */
+    emojiDecor: string;
+    /** 收藏/最近项的编辑入口标签。 */
+    edit: string;
   };
   /** 装饰组合名称键 -> 各语言标签。 */
   wrapperLabels: {
@@ -97,8 +126,12 @@ export interface UiStrings {
     flowers: string;
     bows: string;
     gamerFrame: string;
+    christmasTree: string;
+    snowflake: string;
+    sparkleBorder: string;
   };
   sections: {
+    toc: string;
     steps: string;
     faq: string;
     relatedTools: string;
@@ -125,6 +158,8 @@ export interface UiStrings {
   home: {
     badge: string;
     h1: string;
+    defHeading: string;
+    defParagraphs: string[];
     h1Sub: string;
     intro: string;
     statStyles: string;
@@ -202,6 +237,7 @@ const EN: UiStrings = {
     favoritesEmpty:
       "No favorites yet. Tap the ☆ on a style card to save it — data stays on this device only.",
     recentEmpty: "Results you copy appear here, so you can find them again.",
+    showAll: "Show all {n} styles →",
     clear: "Clear",
     removeAria: "Remove this entry",
     searchPlaceholder: "Search styles…",
@@ -230,6 +266,8 @@ const EN: UiStrings = {
       copyResult: "Copy result",
       copied: "Copied ✓",
     },
+    emojiDecor: "Emoji",
+    edit: "Edit",
   },
   wrapperLabels: {
     hearts: "Hearts",
@@ -243,9 +281,13 @@ const EN: UiStrings = {
     flowers: "Flowers",
     bows: "Bows",
     gamerFrame: "Gamer frames",
+    christmasTree: "Christmas trees",
+    snowflake: "Snowflakes",
+    sparkleBorder: "Sparkle borders",
   },
   sections: {
     steps: "How to use",
+    toc: 'On this page',
     faq: "FAQ",
     relatedTools: "Related tools",
     relatedGuides: "Related guides",
@@ -262,12 +304,35 @@ const EN: UiStrings = {
       h1: "All font styles",
       description: "Browse every fancy font style — cursive, gothic, cute, bold, small and glitch generators — grouped by look. Copy and paste, free.",
       intro: `Every generator on FancyFont, grouped by look. Open one, type, and copy — every page carries the full ${textStyles.length}-style catalog with honest notes on where each look works.`,
+      guideHeading: "Which style fits your goal?",
+      guideIntro: "A quick way to choose: match what you're posting to the look that survives it. Details live on each generator page.",
+      guideColumns: ["You're posting", "Start with", "Why"],
+      guideRows: [
+        ["Instagram or TikTok bio", "Cursive fonts", "Reads as elegant at small sizes; keeps letters countable within bio limits."],
+        ["Gaming username (Fortnite, COD, Roblox)", "Gothic fonts", "Dark, aggressive looks stand out in lobbies — but check the game's rename rules first."],
+        ["Display name in chat apps", "Bold fonts", "Bold Unicode survives Discord and WhatsApp formatting without getting stripped."],
+        ["Quiet, minimal username", "Small fonts", "Small caps and superscript read as understated — see the tiny-text page for glyph gaps."],
+        ["Cute or soft aesthetic profile", "Cute fonts", "Rounded, decorated letters; pairs well with heart and sparkle symbols."],
+      ],
     },
     platforms: {
       title: "Fancy Fonts for Every Platform",
       h1: "Fonts by platform",
       description: "Fancy fonts and nicknames for Instagram, TikTok, Discord, Roblox and more — character limits and compatibility for each platform.",
       intro: "Each platform page is built for its app: name limits, what renders safely, and ready-made combos. Pick where you're posting.",
+      limitsColumns: ["Platform", "Field", "Approximate limit"],
+      limitsHeading: "Character limits at a glance",
+      limitsIntro: "Approximate field limits, collected from each platform page. Numbers are published values, not tested here — the platform page has the details and the rules.",
+      renameHeading: "How costly is a mistake?",
+      renameIntro: "Before you commit a fancy name, know what changing it later costs. This comparison is the short version — each platform page has the exact steps.",
+      renameColumns: ["Platform", "Changing your name", "Takeaway"],
+      renameRows: [
+        ["Discord", "Free, any time", "The best place to experiment — try risky styles here first."],
+        ["Instagram", "Free, limited rate", "Safe to style, but space changes out before switching back repeatedly."],
+        ["Roblox", "Free, moderate rate", "Fine for display names; the username itself is the expensive part."],
+        ["Fortnite", "Bound to Epic account", "One careful choice — Epic-level changes are the slowest to undo."],
+        ["Call of Duty / Warzone", "Costs COD Points", "Treat renames as purchases: test the exact string in Discord first."],
+      ],
     },
     styleGroups: {
       script: "Cursive & script", gothic: "Gothic & dark", cute: "Cute & aesthetic",
@@ -294,6 +359,11 @@ const EN: UiStrings = {
   home: {
     badge: "Free · No sign-up · Nothing uploaded",
     h1: "Fancy Font Generator",
+    defHeading: 'What is fancy text?',
+    defParagraphs: [
+      'Fancy text is ordinary text whose letters have been swapped one-for-one for styled Unicode characters — 𝒍𝒊𝒌𝒆 𝒕𝒉𝒊𝒔 or ʟɪᴋᴇ ᴛʜɪꜱ. The style is part of each character, not a font file, so it survives every copy and paste into names, bios and messages.',
+      'There is no magic and no upload: a generator like this one replaces each letter with the styled character at the same code position. That is also the boundary — only letters and digits have styled forms, and lookup fields such as @handles reject them.',
+    ],
     h1Sub: `${textStyles.length} styles for letters & numbers, ${cjkStyles.length} decorations for nicknames — copy and paste anywhere`,
     intro:
       "Type a nickname, phrase or word and every style renders live. Tap a card to copy, then paste it into Instagram, TikTok, Discord, WhatsApp or your game ID — the output is Unicode text, so no font files are needed and it displays no matter what fonts the app has.",
@@ -400,6 +470,7 @@ const ZH: UiStrings = {
     cjkBannerLink: "花式昵称装饰",
     favoritesEmpty: "还没有收藏。点样式卡片右侧的 ☆ 把喜欢的存下来,数据只留在本机。",
     recentEmpty: "复制过一次的结果会出现在这里,方便回找。",
+    showAll: "展开全部 {n} 种样式 →",
     clear: "清空",
     removeAria: "删除这条记录",
     searchPlaceholder: "搜索样式…",
@@ -426,6 +497,8 @@ const ZH: UiStrings = {
       copyResult: "复制结果",
       copied: "已复制 ✓",
     },
+    emojiDecor: "Emoji 装饰",
+    edit: "编辑",
   },
   wrapperLabels: {
     hearts: "爱心",
@@ -439,9 +512,13 @@ const ZH: UiStrings = {
     flowers: "小花",
     bows: "蝴蝶结",
     gamerFrame: "电竞框",
+    christmasTree: "圣诞树",
+    snowflake: "雪花",
+    sparkleBorder: "星光边",
   },
   sections: {
     steps: "使用步骤",
+    toc: '本页内容',
     faq: "常见问题",
     relatedTools: "相关工具",
     relatedGuides: "相关指南",
@@ -458,12 +535,35 @@ const ZH: UiStrings = {
       h1: "全部样式",
       description: "浏览全部花式字体样式——花体、哥特、可爱、粗体、小字与乱码生成器,按风格分组,复制即用。",
       intro: `FancyFont 的全部生成器按风格分组。打开即用,每页收录全部 ${textStyles.length} 种样式,并诚实标注各样式的适用范围。`,
+      guideHeading: "按用途选风格",
+      guideIntro: "快速选型:先想你要发在哪里,再挑能活下来的样式。细节见各生成器页。",
+      guideColumns: ["使用场景", "推荐起点", "理由"],
+      guideRows: [
+        ["小红书 / 抖音简介", "花体字", "小字号下仍显精致,字母可数,不挤爆简介限制。"],
+        ["游戏昵称(原神、和平精英、Roblox)", "哥特字体", "暗黑系在大厅里辨识度最高——先查游戏的改名规则。"],
+        ["微信 / QQ 昵称", "粗体字体", "粗体 Unicode 在聊天工具里不会被吞格式。"],
+        ["低调极简昵称", "小字字体", "小型大写与上标显得克制——注意缺字问题见小字页说明。"],
+        ["可爱系资料页", "可爱字体", "圆润带装饰,搭配爱心和星星符号效果最好。"],
+      ],
     },
     platforms: {
       title: "各平台花式字体",
       h1: "按平台选字体",
       description: "抖音、小红书、微信、QQ、B 站等平台的花式字体与昵称——各平台字数限制与兼容性一目了然。",
       intro: "每个平台专页针对对应应用:昵称字数、安全渲染与现成组合。选你要发的平台。",
+      limitsColumns: ["平台", "字段", "近似上限"],
+      renameHeading: "改错名的代价有多大?",
+      renameIntro: "起花式昵称前,先知道以后改回来要付出什么。这是精简对比——完整步骤见各平台页。",
+      renameColumns: ["平台", "改名规则", "结论"],
+      renameRows: [
+        ["QQ / 微信", "免费,随时可改", "最适合试验——激进样式先在这里试。"],
+        ["抖音", "免费,有频率限制", "可以放心改样式,但别反复横跳。"],
+        ["小红书", "免费,有频率限制", "昵称安全,注意 ID 号改动次数更少。"],
+        ["B 站", "免费,有冷却期", "改之前把完整字符串先在别处试好。"],
+        ["游戏(和平精英 / 原神)", "部分游戏收费或限次", "把改名当消费:先在 QQ 里验证精确字符。"],
+      ],
+      limitsHeading: "各平台字数限制速览",
+      limitsIntro: "汇总自各平台专页的字段上限,均为公开值、未在本站实测——细节与规则见对应平台页。",
     },
     styleGroups: {
       script: "花体手写", gothic: "哥特暗黑", cute: "可爱美学",
@@ -490,6 +590,11 @@ const ZH: UiStrings = {
   home: {
     badge: "免费 · 无需注册 · 文本不上传",
     h1: "花式字体生成器",
+    defHeading: '什么是花式字体？',
+    defParagraphs: [
+      '花式字体就是普通文本：把每个字母一对一换成带样式的 Unicode 字符。样式属于字符本身，不是字体文件，所以复制粘贴到昵称、简介、消息里都不会丢。',
+      '没有任何上传和魔法：生成器只是把每个字母换成同一码位的带样式字符。边界也在这里——只有拉丁字母和数字有样式形态，@用户名 这类查找字段会拒绝它们。',
+    ],
     h1Sub: `英文变 ${textStyles.length} 种样式,中文套 ${cjkStyles.length} 种装饰 —— 复制直接用`,
     intro:
       "输入昵称、短句或名字,所有样式实时生成。点击卡片复制,粘贴到抖音、微信、QQ、微博、游戏 ID—— 本质是 Unicode 字符,不需要下载字体,平台装什么字体都显示。",
@@ -595,6 +700,7 @@ const ES: UiStrings = {
     favoritesEmpty:
       "Aún no hay favoritos. Toca la ☆ de una tarjeta para guardarla — los datos se quedan en este dispositivo.",
     recentEmpty: "Lo que copies aparece aquí para que lo encuentres de nuevo.",
+    showAll: "Ver los {n} estilos →",
     clear: "Vaciar",
     removeAria: "Eliminar esta entrada",
     searchPlaceholder: "Buscar estilos…",
@@ -623,6 +729,8 @@ const ES: UiStrings = {
       copyResult: "Copiar resultado",
       copied: "Copiado ✓",
     },
+    emojiDecor: "Con emoji",
+    edit: "Editar",
   },
   wrapperLabels: {
     hearts: "Corazones",
@@ -636,9 +744,13 @@ const ES: UiStrings = {
     flowers: "Flores",
     bows: "Moños",
     gamerFrame: "Marcos gamer",
+    christmasTree: "Árboles de Navidad",
+    snowflake: "Copos de nieve",
+    sparkleBorder: "Bordes de destellos",
   },
   sections: {
     steps: "Cómo usarlo",
+    toc: 'En esta página',
     faq: "Preguntas frecuentes",
     relatedTools: "Herramientas relacionadas",
     relatedGuides: "Guías relacionadas",
@@ -655,12 +767,35 @@ const ES: UiStrings = {
       h1: "Todos los estilos",
       description: "Explora todos los generadores: cursiva, gótica, mono, negrita, pequeña y glitch, agrupados por estilo. Copia y pega gratis.",
       intro: `Todos los generadores de FancyFont agrupados por estilo. Abre uno, escribe y copia: cada página incluye los ${textStyles.length} estilos completos.`,
+      guideHeading: "¿Qué estilo encaja con tu objetivo?",
+      guideIntro: "Elección rápida: piensa dónde vas a publicar y elige el estilo que sobrevive ahí. Los detalles están en cada página.",
+      guideColumns: ["Dónde publicas", "Empieza con", "Por qué"],
+      guideRows: [
+        ["Bio de Instagram o TikTok", "Letras cursivas", "Se leen elegantes en tamaño pequeño y mantienen las letras contables dentro del límite."],
+        ["Nombre de juego (Free Fire, Roblox)", "Letras góticas", "Los estilos oscuros destacan en el lobby — revisa antes las reglas de cambio de nombre."],
+        ["Nombre en apps de chat", "Letras en negrita", "El Unicode en negrita sobrevive al formato de WhatsApp y Discord sin perderse."],
+        ["Usuario discreto y minimalista", "Letras pequeñas", "Small caps y superíndices se leen sutiles — mira los caracteres faltantes en la página de texto pequeño."],
+        ["Perfil estético y tierno", "Letras bonitas / cute", "Letras redondeadas y decoradas; combinan bien con símbolos de corazones y destellos."],
+      ],
     },
     platforms: {
       title: "Letras para cada plataforma",
       h1: "Letras por plataforma",
       description: "Letras fancy para Instagram, TikTok, Discord, Free Fire y más: límites de caracteres y compatibilidad de cada plataforma.",
       intro: "Cada página se ajusta a su app: límites de nombre, renderizado seguro y combinaciones listas. Elige dónde vas a publicar.",
+      limitsColumns: ["Plataforma", "Campo", "Límite aproximado"],
+      renameHeading: "¿Cuánto cuesta equivocarse?",
+      renameIntro: "Antes de comprometer un nombre fancy, sabe qué cuesta cambiarlo después. Comparación breve — los pasos exactos están en cada página.",
+      renameColumns: ["Plataforma", "Cambiar el nombre", "Conclusión"],
+      renameRows: [
+        ["Discord", "Gratis, cuando quieras", "El mejor sitio para experimentar — prueba aquí los estilos arriesgados."],
+        ["Instagram", "Gratis, con límite de frecuencia", "Seguro para estilizar, pero no vayas cambiando de un lado a otro."],
+        ["Free Fire", "Gratis, con cooldown", "Prueba la cadena exacta en otro sitio antes de cambiarla aquí."],
+        ["Roblox", "Gratis, ritmo moderado", "Bien para el nombre visible; el username es lo caro."],
+        ["PUBG / Call of Duty", "Cuesta WC / COD Points", "Trata los cambios como compras: valida antes en Discord."],
+      ],
+      limitsHeading: "Límites de caracteres de un vistazo",
+      limitsIntro: "Límites aproximados recopilados de cada página de plataforma. Son valores publicados, no probados aquí — la página de cada plataforma tiene los detalles.",
     },
     styleGroups: {
       script: "Cursiva y script", gothic: "Gótica y oscura", cute: "Mono y estética",
@@ -687,6 +822,11 @@ const ES: UiStrings = {
   home: {
     badge: "Gratis · Sin registro · Nada se sube",
     h1: "Generador de Letras Bonitas",
+    defHeading: '¿Qué es el texto fancy?',
+    defParagraphs: [
+      'El texto fancy es texto ordinario cuyas letras fueron cambiadas una a una por caracteres Unicode con estilo. El estilo es parte de cada carácter, no un archivo de fuente, así que sobrevive a cualquier copiado y pegado en nombres, bios y mensajes.',
+      'Sin magia ni subidas: un generador como este cambia cada letra por el carácter estilizado de la misma posición de código. El límite también: solo letras y dígitos tienen forma estilizada, y los campos de búsqueda como los @usuarios los rechazan.',
+    ],
     h1Sub: `${textStyles.length} estilos para letras y números, ${cjkStyles.length} marcos para apodos — copia y pega donde quieras`,
     intro:
       "Escribe un apodo, frase o palabra y todos los estilos se generan al instante. Toca una tarjeta para copiar y pégalo en Instagram, TikTok, Discord, WhatsApp o en tu ID de juego — el resultado es texto Unicode, sin archivos de fuente, y se ve igual pase lo que pase con las fuentes de la app.",
@@ -795,6 +935,7 @@ const PT: UiStrings = {
     favoritesEmpty:
       "Nenhum favorito ainda. Toque na ☆ de um cartão para salvar — os dados ficam só neste dispositivo.",
     recentEmpty: "O que você copiar aparece aqui para achar de novo.",
+    showAll: "Ver todos os {n} estilos →",
     clear: "Limpar",
     removeAria: "Remover este item",
     searchPlaceholder: "Buscar estilos…",
@@ -823,6 +964,8 @@ const PT: UiStrings = {
       copyResult: "Copiar resultado",
       copied: "Copiado ✓",
     },
+    emojiDecor: "Com emoji",
+    edit: "Editar",
   },
   wrapperLabels: {
     hearts: "Corações",
@@ -836,9 +979,13 @@ const PT: UiStrings = {
     flowers: "Flores",
     bows: "Laços",
     gamerFrame: "Molduras gamer",
+    christmasTree: "Árvores de Natal",
+    snowflake: "Flocos de neve",
+    sparkleBorder: "Bordas de brilho",
   },
   sections: {
     steps: "Como usar",
+    toc: 'Nesta página',
     faq: "Perguntas frequentes",
     relatedTools: "Ferramentas relacionadas",
     relatedGuides: "Guias relacionadas",
@@ -855,12 +1002,35 @@ const PT: UiStrings = {
       h1: "Todos os estilos",
       description: "Explore todos os geradores: cursiva, gótica, fofa, negrito, pequena e glitch, agrupados por estilo. Copie e cole de graça.",
       intro: `Todos os geradores do FancyFont agrupados por estilo. Abra um, digite e copie: cada página inclui os ${textStyles.length} estilos completos.`,
+      guideHeading: "Qual estilo combina com seu objetivo?",
+      guideIntro: "Escolha rápida: pense onde você vai postar e escolha o estilo que sobrevive lá. Os detalhes ficam em cada página.",
+      guideColumns: ["Onde você posta", "Comece com", "Por quê"],
+      guideRows: [
+        ["Bio do Instagram ou TikTok", "Fontes cursivas", "Ficam elegantes em tamanho pequeno e mantêm as letras contáveis dentro do limite."],
+        ["Nome de jogo (Free Fire, Roblox)", "Fontes góticas", "Estilos dark se destacam no lobby — confira antes as regras de troca de nome."],
+        ["Nome em apps de chat", "Fontes em negrito", "Unicode em negrito sobrevive à formatação do WhatsApp e Discord sem sumir."],
+        ["Nome discreto e minimalista", "Fontes pequenas", "Small caps e sobrescritos parecem sutis — veja os caracteres faltantes na página de letras pequenas."],
+        ["Perfil fofo / aesthetic", "Fontes fofas", "Letras arredondadas e decoradas; combinam com símbolos de corações e brilhos."],
+      ],
     },
     platforms: {
       title: "Fontes para cada plataforma",
       h1: "Fontes por plataforma",
       description: "Letras estilizadas para Instagram, TikTok, Discord, Free Fire e mais: limites de caracteres e compatibilidade.",
       intro: "Cada página é feita para o app: limites de nome, renderização segura e combinações prontas. Escolha onde você vai postar.",
+      limitsColumns: ["Plataforma", "Campo", "Limite aproximado"],
+      renameHeading: "Quanto custa errar?",
+      renameIntro: "Antes de escolher um nome estilizado, saiba o que custa trocar depois. Comparação curta — os passos exatos ficam em cada página.",
+      renameColumns: ["Plataforma", "Trocar o nome", "Conclusão"],
+      renameRows: [
+        ["Discord", "Grátis, quando quiser", "O melhor lugar para testar — experimente aqui os estilos arriscados."],
+        ["Instagram", "Grátis, com limite de frequência", "Seguro para estilizar, mas evite ficar trocando de volta."],
+        ["Free Fire", "Grátis, com cooldown", "Teste a string exata em outro lugar antes de trocar aqui."],
+        ["Roblox", "Grátis, ritmo moderado", "Vale para o nome visível; o username é a parte cara."],
+        ["PUBG / Call of Duty", "Custa WC / COD Points", "Trate trocas como compras: valide antes no Discord."],
+      ],
+      limitsHeading: "Limites de caracteres de relance",
+      limitsIntro: "Limites aproximados coletados de cada página de plataforma. São valores publicados, não testados aqui — a página de cada plataforma tem os detalhes.",
     },
     styleGroups: {
       script: "Cursiva e script", gothic: "Gótica e sombria", cute: "Fofa e estética",
@@ -887,6 +1057,11 @@ const PT: UiStrings = {
   home: {
     badge: "Grátis · Sem cadastro · Nada é enviado",
     h1: "Gerador de Letras Diferentes",
+    defHeading: 'O que é texto fancy?',
+    defParagraphs: [
+      'Texto fancy é texto comum cujas letras foram trocadas uma a uma por caracteres Unicode estilizados. O estilo faz parte de cada caractere, não é um arquivo de fonte, por isso sobrevive a qualquer copiar e colar em nomes, bios e mensagens.',
+      'Sem mágica e sem envio: um gerador como este substitui cada letra pelo caractere estilizado da mesma posição de código. O limite também: só letras e dígitos têm forma estilizada, e campos de busca como @usuários os rejeitam.',
+    ],
     h1Sub: `${textStyles.length} estilos para letras e números, ${cjkStyles.length} molduras para apelidos — copie e cole onde quiser`,
     intro:
       "Digite um apelido, frase ou palavra e todos os estilos aparecem na hora. Toque em um cartão para copiar e cole no Instagram, TikTok, Discord, WhatsApp ou no seu ID de jogo — o resultado é texto Unicode, sem arquivo de fonte, e aparece igual independente das fontes do app.",
@@ -995,6 +1170,7 @@ const DE: UiStrings = {
     favoritesEmpty:
       "Noch keine Favoriten. Tippe auf einer Stilkarte auf ☆, um sie zu speichern — die Daten bleiben nur auf diesem Gerät.",
     recentEmpty: "Kopierte Ergebnisse erscheinen hier, damit du sie wiederfindest.",
+    showAll: "Alle {n} Stile anzeigen →",
     clear: "Leeren",
     removeAria: "Diesen Eintrag entfernen",
     searchPlaceholder: "Stile suchen…",
@@ -1023,6 +1199,8 @@ const DE: UiStrings = {
       copyResult: "Ergebnis kopieren",
       copied: "Kopiert ✓",
     },
+    emojiDecor: "Mit Emoji",
+    edit: "Bearbeiten",
   },
   wrapperLabels: {
     hearts: "Herzen",
@@ -1036,9 +1214,13 @@ const DE: UiStrings = {
     flowers: "Blumen",
     bows: "Schleifen",
     gamerFrame: "Gamer-Rahmen",
+    christmasTree: "Weihnachtsbäume",
+    snowflake: "Schneeflocken",
+    sparkleBorder: "Funkelränder",
   },
   sections: {
     steps: "So funktioniert’s",
+    toc: 'Auf dieser Seite',
     faq: "FAQ",
     relatedTools: "Weitere Tools",
     relatedGuides: "Weitere Guides",
@@ -1055,12 +1237,35 @@ const DE: UiStrings = {
       h1: "Alle Schriftstile",
       description: "Stöbere durch alle Fancy-Schriftstile — Schreibschrift, Gothic, Cute, Bold, Small und Glitch — gruppiert nach Look. Kostenlos kopieren und einfügen.",
       intro: `Alle Generatoren auf FancyFont, gruppiert nach Look. Einen öffnen, tippen, kopieren — jede Seite enthält den kompletten Katalog mit ${textStyles.length} Stilen und ehrlichen Hinweisen, wo jeder Look funktioniert.`,
+      guideHeading: "Welcher Stil passt zu deinem Ziel?",
+      guideIntro: "Schnelle Auswahl: Überlege, wo du postest, und nimm den Stil, der dort überlebt. Details stehen auf jeder Generator-Seite.",
+      guideColumns: ["Wo du postest", "Beginne mit", "Warum"],
+      guideRows: [
+        ["Instagram- oder TikTok-Bio", "Schreibschrift-Fonts", "Wirkt elegant in kleiner Größe und bleibt innerhalb der Bio-Limits zählbar."],
+        ["Gaming-Name (Fortnite, Roblox)", "Gothic-Fonts", "Dunkle Looks fallen in der Lobby auf — prüfe zuerst die Umbenennungsregeln des Spiels."],
+        ["Anzeigename in Chat-Apps", "Bold-Fonts", "Fettes Unicode überlebt Discord- und WhatsApp-Formatierung ohne Verlust."],
+        ["Ruhiger, minimaler Name", "Small-Fonts", "Small Caps und Hochzeichen wirken dezent — fehlende Glyphen stehen auf der Tiny-Text-Seite."],
+        ["Niedriges, ästhetisches Profil", "Cute-Fonts", "Runde, verzierte Buchstaben; passt gut zu Herz- und Glitzer-Symbolen."],
+      ],
     },
     platforms: {
       title: "Fancy Fonts für jede Plattform",
       h1: "Fonts nach Plattform",
       description: "Fancy Fonts und Nicknames für Instagram, TikTok, Discord, Roblox und mehr — Zeichenlimits und Kompatibilität für jede Plattform.",
       intro: "Jede Plattform-Seite ist auf ihre App zugeschnitten: Namens-Limits, was sicher gerendert wird und fertige Kombinationen. Wähle, wo du postest.",
+      limitsColumns: ["Plattform", "Feld", "Ungefähres Limit"],
+      renameHeading: "Wie teuer ist ein Fehler?",
+      renameIntro: "Bevor du einen Namen festlegst, weiß, was eine spätere Änderung kostet. Kurzvergleich — die genauen Schritte stehen auf jeder Plattform-Seite.",
+      renameColumns: ["Plattform", "Namen ändern", "Fazit"],
+      renameRows: [
+        ["Discord", "Kostenlos, jederzeit", "Der beste Spielplatz — probiere riskante Stile zuerst hier."],
+        ["Instagram", "Kostenlos, mit Frequenzlimit", "Unbedenklich zum Stylen, aber nicht ständig hin und her wechseln."],
+        ["Roblox", "Kostenlos, moderates Tempo", "Okay für den Anzeigenamen; der Username selbst ist der teure Teil."],
+        ["Fortnite", "An Epic-Konto gebunden", "Einmal sorgfältig wählen — Epic-Änderungen sind am langsamsten rückgängig."],
+        ["Call of Duty / Warzone", "Kostet COD Points", "Umbenennungen wie Einkäufe behandeln: String vorher in Discord testen."],
+      ],
+      limitsHeading: "Zeichenlimits auf einen Blick",
+      limitsIntro: "Ungefähre Feld-Limits aus den jeweiligen Plattform-Seiten. Es sind veröffentlichte Werte, hier nicht getestet — Details und Regeln stehen auf der Plattform-Seite.",
     },
     styleGroups: {
       script: "Schreibschrift & Script", gothic: "Gothic & Dark", cute: "Cute & Ästhetisch",
@@ -1087,6 +1292,11 @@ const DE: UiStrings = {
   home: {
     badge: "Kostenlos · Keine Anmeldung · Nichts wird hochgeladen",
     h1: "Fancy Font Generator",
+    defHeading: 'Was ist Fancy-Text?',
+    defParagraphs: [
+      'Fancy-Text ist gewöhnlicher Text, dessen Buchstaben eins-zu-eins gegen stilisierte Unicode-Zeichen getauscht wurden — 𝒍𝒊𝒌𝒆 𝒕𝒉𝒊𝒔 oder ʟɪᴋᴇ ᴛʜɪꜱ. Der Stil steckt im Zeichen selbst, nicht in einer Font-Datei, darum überlebt er jedes Kopieren und Einfügen in Namen, Bios und Nachrichten.',
+      'Keine Magie und kein Upload: Ein Generator wie dieser ersetzt jeden Buchstaben durch das stilisierte Zeichen an derselben Codeposition. Das ist auch die Grenze — nur Buchstaben und Ziffern haben stilisierte Formen, und Nachschlage-Felder wie @Handles lehnen sie ab.',
+    ],
     h1Sub: `${textStyles.length} Stile für Buchstaben & Zahlen, ${cjkStyles.length} Dekorationen für Nicknames — kopieren und überall einfügen`,
     intro:
       "Gib einen Nickname, einen Satz oder ein Wort ein und jeder Stil wird live gerendert. Tippe auf eine Karte zum Kopieren und füge es in Instagram, TikTok, Discord, WhatsApp oder deine Game-ID ein — das Ergebnis ist Unicode-Text, daher werden keine Font-Dateien benötigt und es wird angezeigt, egal welche Fonts die App mitbringt.",

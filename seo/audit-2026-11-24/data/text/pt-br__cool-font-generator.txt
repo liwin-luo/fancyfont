@@ -1,0 +1,73 @@
+URL: /pt-br/cool-font-generator
+TITLE: Gerador de letras cool — raios, estrelas e negrito
+H1: Gerador de letras cool
+---
+Início 
+ → Estilos de letra 
+ → Cool 
+Gerador de letras cool
+Digite um nome e as versões cool se montam enquanto você digita: negrito pesado, uma linha de versaletes mais quieta e fileiras decoradas com um raio ⚡, uma asa de estrela ★彡 ou colchetes 『』. Toque em um cartão para copiar — sem arquivo de fonte, sem cadastro, tudo no navegador.
+ A linha pesada é o negrito matemático do Unicode: o peso está gravado nos próprios caracteres e sobrevive a qualquer colagem. Quem chega aqui buscando texto stylish ou tag de clã procura o mesmo visual — letras grossas com um par de símbolos, não outro alfabeto.
+ Seu texto Nombre 2026 11 /120 caracteres 
+Buscar estilos… 🔍 
+Com emoji 
+ Negrito Letras + números 
+𝐍𝐨𝐦𝐛𝐫𝐞 𝟐𝟎𝟐𝟔
+Sans negrito Letras + números 
+𝗡𝗼𝗺𝗯𝗿𝗲 𝟮𝟬𝟮𝟲
+Sans negrito itálico Letras + números 
+𝙉𝙤𝙢𝙗𝙧𝙚 𝟮𝟬𝟮𝟲
+Monoespaçada Letras + números 
+𝙽𝚘𝚖𝚋𝚛𝚎 𝟸𝟶𝟸𝟼
+Contorno Letras + números 
+ℕ𝕠𝕞𝕓𝕣𝕖 𝟚𝟘𝟚𝟞
+Versalete Só letras 
+ɴᴏᴍʙʀᴇ 2026
+Quadrada Só letras 
+⚠ Costuma aparecer como emoji colorido.
+ 🄽🄾🄼🄱🅁🄴 2026
+Larga Letras + números 
+Ｎｏｍｂｒｅ　２０２６
+Espaçada Qualquer caractere 
+N o m b r e 2 0 2 6
+Riscado Qualquer caractere 
+N̶o̶m̶b̶r̶e̶ ̶2̶0̶2̶6̶
+Combinações decorativas
+ Usando “Nombre 2026” como exemplo: o estilo principal envolto em cada par decorativo. Copie e troque pelo seu texto.
+ Brilhos
+ ⚡ 𝐍𝐨𝐦𝐛𝐫𝐞 𝟐𝟎𝟐𝟔 ⚡
+ Estrutura : ⚡ + … + ⚡
+Espadas
+ ★彡 𝐍𝐨𝐦𝐛𝐫𝐞 𝟐𝟎𝟐𝟔 彡★
+ Estrutura : ★彡 + … + 彡★
+Parênteses macios
+ 『𝐍𝐨𝐦𝐛𝐫𝐞 𝟐𝟎𝟐𝟔』
+ Estrutura : 『 + … + 』
+Como usar
+ 1 Digite seu nome ou tag — uma palavra só pesa mais que um nome comprido.
+2 Compare o negrito puro com as linhas do raio, da estrela e dos colchetes; os versaletes são a opção mais quieta.
+3 Copie a que ganhar e cole no apelido do Discord, na bio ou na tag de jogo.
+4 Confira na prévia do app: campos só ASCII eliminam o negrito Unicode, e os símbolos são os primeiros a sumir em celulares antigos.
+O que faz um nome parecer cool
+ O negrito converte letras e dígitos; os versaletes cobrem a maioria das letras e deixam algumas iguais quando o Unicode não tem a forma versalete. Raios, estrelas e colchetes são caracteres extras em volta da linha pesada, e contam no limite de caracteres do campo de destino.
+ Esta página monta um nome decorado — o visual mais barulhento do gerador. Se um símbolo sumir na prévia do app, a linha de negrito puro sempre copia limpa, e é por isso que todo nome cool merece uma versão simples de reserva.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ O que são fontes Unicode?
+ Fontes fancy não são arquivos de fonte: são caracteres Unicode estilizados. O princípio, onde funcionam, onde falham e o que as torna diferentes.
+Perguntas frequentes
+ Letras cool e cool fonts são a mesma coisa? ＋ Sim: letras cool, cool fonts e texto cool descrevem a mesma coisa — letras Unicode em negrito ou versaletes com estrelas, asas ou colchetes. Digite acima, escolha um visual e copie.
+ O que é texto stylish aqui? ＋ Os mesmos nomes grossos decorados. Stylish, nesta página, são as linhas do raio, da estrela e das asas de clã — não outro alfabeto.
+ Uma tag de clã cabe num usuário de jogo? ＋ Muitas vezes o símbolo é a parte rejeitada. Se as asas ou o raio sumirem na prévia do jogo, use a linha de negrito sem enfeite — ela passa em qualquer campo que aceite letras normais.
+ Qual é o limite de um nome cool? ＋ Fique de olho no campo: apelidos do Discord ficam em cerca de 32 caracteres e nomes de exibição do Instagram em cerca de 30, e cada enfeite conta como um. Uma palavra curta mais um par de símbolos cabe com folga.
+ Negrito Unicode é seguro para leitores de tela? ＋ Alguns leitores soletram as letras matemáticas uma por uma. Para um nome ou uma palavra, não há problema; guarde frases inteiras para o texto simples.
+ Texto cool funciona no Instagram e no TikTok? ＋ Sim — bios, legendas e nomes de exibição aceitam as letras em negrito em celulares modernos. O @usuário fica simples: o Instagram só aceita letras, números, pontos e sublinhados no nome de usuário.
+Teste outro estilo
+ Negrito
+ 𝐁𝐨𝐥𝐝 — texto grosso que sobrevive em qualquer app. 180+ estilos, copie num toque. Grátis.
+ Estético
+ Letras estéticas bonitas: fullwidth ＡＥＳＴＨＥＴＩＣ com molduras vaporwave ✧ ｡ﾟ. Aparecem ao digitar e copiam com um toque, o visual retrô para bios e legendas.
+ Números
+ Números bonitos e estilosos: negrito, vazado, monoespaçado, circulado ① e bolha ➊. Renderizam ao digitar e copiam com um toque, para anos e listas.
+ Sombria
+ Gerador de letras sombrias para copiar e colar: gótica com uma caveira ☠ ou adagas cruzadas ⚔. Para bios dark e nomes emo — não é uma fonte para baixar.

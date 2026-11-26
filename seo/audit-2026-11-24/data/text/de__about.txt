@@ -1,0 +1,17 @@
+URL: /de/about
+TITLE: Über uns — FancyFont
+H1: Über FancyFont
+---
+Start 
+ → Über uns 
+ Über FancyFont
+ FancyFont ist eine Werkzeugkiste für ausgefallenen Text: Sie verwandelt Buchstaben und Zahlen in gestylte Unicode-Zeichen und dekorier Nicknames mit Symbol-Rahmen. Jede Umwandlung läuft in deinem Browser — nichts, was du tippst, erreicht einen Server.
+ Wie wir Inhalte erstellen
+ Jede Stileseite, Plattformseite und jeder Ratgeber wird von Hand aus einer gemeinsamen Faktenbasis geschrieben: Die Ausgabe ist normaler Text; gestylte Glyphen decken nur lateinische Buchstaben und Ziffern ab; Plattformregeln ändern sich ohne Ankündigung.
+ Wo Plattform-Limits auftauchen, kennzeichnen wir sie als „circa“ und verweisen auf den Live-Zähler der Plattform selbst — wir behaupten nichts, was wir nicht prüfen können, und sprechen für keine Plattform.
+Ehrliche Kennzeichnung
+ Stile, die auf alten Geräten oder seltenen Fonts schlecht dargestellt werden, tragen eine sichtbare ⚠-Risikonotiz direkt auf der Karte — nicht versteckt in einer Hilfeseite. Symbolquellen, Abdeckungsgrenzen und Zähl-Sonderheiten werden auf der Seite erklärt, auf der du sie benutzt.
+ Diese Seite ist unabhängig und mit keiner der genannten Plattformen, Spiele oder Apps verbunden; alle Marken gehören ihren Eigentümern.
+Technische Hinweise
+ Die Seite ist vollständig statisch: keine Konten, keine Tracking-Cookies. Favoriten und letzte Kopien leben im localStorage deines Browsers und gehören allein zu deinem Gerät.
+ Einen Fehler gefunden oder einen neuen Stil im Kopf? Die Kontaktseite nennt unser Postfach.

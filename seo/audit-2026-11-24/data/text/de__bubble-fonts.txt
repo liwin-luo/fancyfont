@@ -1,0 +1,61 @@
+URL: /de/bubble-fonts
+TITLE: Blubberschrift Generator — Kreise, Quadrate & Klammern
+H1: Blubberschrift Generator
+---
+Start 
+ → Schriftstile 
+ → Blubber 
+Blubberschrift Generator
+Buchstaben in Kreisen und Kästchen: 🅑🅤🅑🅑🅛🅔 gefüllte Bubbles, ⓑⓤⓑⓑⓛⓔ dünne Kreise, dazu Klammer- und Quadrat-Varianten. Tippen, Vorschau, antippen zum Kopieren.
+ Die vier Hüllen unterscheiden sich im Gewicht: Bubbles am schwersten, dünne Kreise am leichtesten, Klammern am luftigsten, Quadrate am badge-artigsten (Emoji-Darstellung im Blick behalten).
+ Dein Text Blase 5 /120 Zeichen 
+Stile suchen… 🔍 
+Mit Emoji 
+ Blase Buchstaben + Zahlen 
+🅑🅛🅐🅢🅔
+Im Kreis Buchstaben + Zahlen 
+Ⓑⓛⓐⓢⓔ
+In Klammern Einige Zeichen 
+🄑⒧⒜⒮⒠
+Im Quadrat Nur Buchstaben 
+⚠ Wird auf manchen Geräten als farbiges Emoji dargestellt.
+ 🄱🄻🄰🅂🄴
+Dunkler Kreis Buchstaben + Zahlen 
+⚠ Wird auf manchen Geräten als farbiges Emoji dargestellt.
+ 🅑🅛🅐🅢🅔
+Dunkles Quadrat Nur Buchstaben 
+⚠ Wird auf manchen Geräten als farbiges Emoji dargestellt.
+ 🅱🅻🅰🆂🅴
+Fett Buchstaben + Zahlen 
+𝐁𝐥𝐚𝐬𝐞
+Schreibschrift Nur Buchstaben 
+ℬ𝓁𝒶𝓈ℯ
+Fullwidth Buchstaben + Zahlen 
+Ｂｌａｓｅ
+Monospace Buchstaben + Zahlen 
+𝙱𝚕𝚊𝚜𝚎
+So funktioniert’s
+ 1 Tippe ein Wort ein — 2 bis 6 Buchstaben funktionieren am besten.
+2 Vergleiche die vier Hüllen und wähle die Dichte, die zum Kontext passt.
+3 Kopiere und füge in einen Namen, eine Gruppenkarte oder eine nummerierte Liste ein.
+4 Wenn Quadrate zu farbigen Emoji werden, wechsle zu Bubbles oder Kreisen.
+Zwei Familien eingekapselter Buchstaben
+ Dünne Kreis-Buchstaben stammen aus Unicodes klassischem „Enclosed Alphanumerics“ (Nachbarn der ①②③), das auch eingekreiste Ziffern 1–20 abdeckt; gefüllte Bubbles und Quadrate kommen aus dem neueren Enclosed-Block, wo manche Zeichen eine Emoji-Darstellung tragen.
+ Diese Emoji-Identität ist der Grund, warum 🅱 gelegentlich farbig rendert — eine Doppelidentität, kein Bug. Wechsle den Stil, wenn eine Plattform die farbige Form erzwingt.
+Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
+FAQ
+ Werden auch Ziffern eingewickelt? ＋ Ja — Bubbles und Kreise decken 0–9 ab, Klammern 1–20. Nummerierte Listen wie ⓶⓪⓶ funktionieren direkt out of the box.
+ Warum ist mein Quadrat-Buchstabe bunt geworden? ＋ Zeichen wie 🅱🅰 haben eine Emoji-Identität, und manche Plattformen bevorzugen diese Darstellung. Benutze dünne Kreise, wenn du die schlichte Schwarz-Weiß-Form willst.
+ Sind Blubber-Buchstaben gut für lange Sätze? ＋ Nein — eingekapselte Zeichen sind visuell dicht und werden schnell laut. Einzelne Wörter, Nummern und Keywords sind die richtige Dosis.
+ Zählen Kreis-Buchstaben als zwei Zeichen? ＋ Je eins in den meisten Zählern, aber eingekapselte Buchstaben sind breit — manche Plattformen zählen die Anzeigebreite als 2. Füge erst ein und beobachte den eigenen Zähler der Plattform.
+ Sind Blubber-Buchstaben für Screenreader lesbar? ＋ Nicht flüssig — viele kündigen ⓑ als „circled latin small letter b“ an. Fein für einen Anzeigenamen; halte Sätze und alles Vorgelesene in normalen Buchstaben.
+ Muss ich einen Bubble-Font installieren? ＋ Nein — das sind Unicode-Zeichen, keine Fontdateien. Nichts zu installieren, kein Konto nötig; die Bubbles reisen im kopierten Text selbst mit.
+Weitere Tools
+ Süß
+ 🅒🅤🅣🅔 — weiche, runde Buchstaben für Bios und Nicknames. 180+ Stile, ein Tipp zum Kopieren. Gratis.
+ Zahlen
+ Ziffern in ① 𝟙 ➊ — sechs stilisierte Familien für Daten, Türnummern und IDs. Ehrliche Abdeckungshinweise; Kopieren mit einem Tipp.
+ Umgedreht
+ Spiegle jeden Buchstaben und drehe die Zeile um — a wird ɐ, ! wird ¡. Tippen, Umkippen zusehen, ein Tipp zum Kopieren. Gut unterstützt in Bios und Nachrichten.
+ Herz
+ Herz-Schriftgenerator für Copy-Paste-Namen: Script-Buchstaben mit einem Herz ♡ je Seite oder einer Blume ✿-Reihe. Kostenlos im Browser, nichts zu installieren.

@@ -1,0 +1,18 @@
+URL: /pt-br/privacy
+TITLE: Privacidade — FancyFont
+H1: Política de Privacidade
+---
+Início 
+ → Privacidade 
+ Política de Privacidade
+ Última atualização: 2026-11-18. A versão curta: seu texto fica no seu aparelho.
+ O que processamos
+ O texto que você converte é processado apenas na memória do seu navegador. Nunca é enviado, registrado ou armazenado em nenhum servidor — as páginas não têm backend para recebê-lo.
+ Favoritos e cópias recentes são salvos no localStorage do seu navegador, existem só no seu aparelho e desaparecem quando você limpa os dados do navegador. Não temos como acessá-los nem recuperá-los.
+O que não fazemos
+ Nenhum cookie de rastreamento, nenhuma análise de terceiros ou script de anúncios, nenhum sistema de contas, nenhuma coleta de impressão digital.
+ Nosso provedor de hospedagem pode registrar logs de acesso anônimos padrão (IP, horários) como parte da entrega do site; esse fluxo é separado da conversão de texto, que nunca sai da página.
+Links de terceiros
+ Os guias citam plataformas pelo nome apenas como contexto de compatibilidade; não incorporam recursos de terceiros. Se isso mudar um dia, esta seção dirá.
+Mudanças
+ Mudanças relevantes atualizam esta página e a data dela. Mudanças significativas serão sinalizadas na página inicial por pelo menos 14 dias.

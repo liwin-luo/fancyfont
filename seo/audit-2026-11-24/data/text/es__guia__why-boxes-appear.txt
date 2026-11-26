@@ -1,0 +1,38 @@
+URL: /es/guia/why-boxes-appear
+TITLE: ¿Por qué salen cuadros (□) y cómo arreglarlo?
+H1: Por qué el texto con estilo se ve con cuadros (□) en algunos dispositivos
+---
+Inicio 
+ → Guías 
+ → Por qué salen cuadros 
+Por qué el texto con estilo se ve con cuadros (□) en algunos dispositivos
+📦 
+Publicado 2026.11.07 · Actualizado 2026.11.07
+En esta página
+ Glifo faltante, no datos faltantes 
+ Estilos de alto riesgo contra estilos seguros 
+ El orden de recuperación 
+ En tu pantalla se ve bien y llega como una fila de cuadros □ en un celular viejo: el fallo clásico del texto con estilo. Los cuadros no son corrupción y no se perdió nada al copiar: al otro dispositivo simplemente le falta el dibujo de ese carácter.
+ Esta guía cubre el mecanismo, qué estilos son riesgosos, cuáles son casi a prueba de todo y el orden de recuperación.
+ Glifo faltante, no datos faltantes
+ Para mostrar un carácter, la biblioteca de fuentes del dispositivo necesita un dibujo para él. Unicode cataloga decenas de miles de caracteres y ningún dispositivo trae dibujos de todos. El carácter llegó intacto: el dispositivo no puede pintarlo, así que dibuja un cuadro de relleno que dice «aquí hay un carácter que no sé dibujar».
+ Por eso los cuadros son siempre un problema del lado de quien recibe: tú lo ves bien y ellos ven cuadros — tus fuentes lo cubren, las de ellos no.
+Estilos de alto riesgo contra estilos seguros
+ ■ Adornos de alfabetos exóticos: ꧁ ꧇ ᨳ vienen del javanés y el lontara — gran energía gamer, alta tasa de cuadros en dispositivos viejos. 
+ ■ Caracteres con presentación emoji: 🅱 ⚜ se fuerzan a emoji de colores en algunas plataformas, no lo que diseñaste. 
+ ■ Marcas combinantes densas: el zalgo apila docenas de marcas; los renderizadores viejos se atragantan. 
+ ■ Elecciones de bajo riesgo: letras fullwidth (un básico CJK), dígitos circulares ① y símbolos básicos ♡ ★ ✿ — cobertura casi universal. 
+El orden de recuperación
+ Primero cambia el estilo: cada intención tiene un gemelo más seguro (꧁꧂ → 『』, 🅱 → la 𝗕 del generador de negrita ). Después cambia el símbolo: adornos exóticos → básicos ♡ ★. Al final, acepta el límite: en un dispositivo de diez años cualquier cosa con estilo puede fallar, así que deja los mensajes importantes planos. 
+ El seguro más barato: mira tu propio post en un segundo dispositivo antes de decidirte.
+Preguntas frecuentes
+ ¿La otra persona puede copiar bien el texto con cuadros? ＋ Sí: el cuadro es solo un marcador visual; los datos están intactos. Reenviado a un dispositivo con mejores fuentes, se ve perfecto.
+ ¿Existe un estilo que se vea en todas partes? ＋ Las letras fullwidth, los dígitos circulares y los símbolos básicos se acercan, pero nada es 100%. Elige con expectativas de «funciona en casi todo».
+Pruébalo
+ Limpiador zalgo
+ Quita las marcas apiladas del texto roto.
+ Letras tiernas
+ Adornos con nota de compatibilidad en cada tarjeta.
+ Oscura
+ Ábrelo y pruébalo mientras lees.
+← Guías

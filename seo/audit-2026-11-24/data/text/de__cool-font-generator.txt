@@ -1,0 +1,70 @@
+URL: /de/cool-font-generator
+TITLE: Cooler Schriftgenerator — Blitze, Sterne & fette Namen
+H1: Cooler Schriftgenerator
+---
+Start 
+ → Schriftstile 
+ → Cool 
+Cooler Schriftgenerator
+Tippe einen Namen ein und die coolen Versionen entstehen beim Tippen: schwere fette Buchstaben, eine leisere Kapitälchen-Zeile und dekorierte Zeilen mit Blitz ⚡, Sternflügel ★彡 oder 『』-Klammern. Karte antippen zum Kopieren — keine Fontdateien, keine Anmeldung, alles läuft im Browser.
+ Die schwere Zeile ist Unicode Mathematical Bold, die Fette steckt also in den Zeichen selbst und überlebt jedes Einfügen. Leute suchen hier nach stylishem Text oder Clan-Tags — es ist derselbe Look: fette Buchstaben mit einem Symbolpaar, kein eigenes Alphabet.
+ Dein Text Cooler Name 2026 16 /120 Zeichen 
+Stile suchen… 🔍 
+Mit Emoji 
+ Fett Buchstaben + Zahlen 
+𝐂𝐨𝐨𝐥𝐞𝐫 𝐍𝐚𝐦𝐞 𝟐𝟎𝟐𝟔
+Sans fett Buchstaben + Zahlen 
+𝗖𝗼𝗼𝗹𝗲𝗿 𝗡𝗮𝗺𝗲 𝟮𝟬𝟮𝟲
+Sans fett kursiv Buchstaben + Zahlen 
+𝘾𝙤𝙤𝙡𝙚𝙧 𝙉𝙖𝙢𝙚 𝟮𝟬𝟮𝟲
+Monospace Buchstaben + Zahlen 
+𝙲𝚘𝚘𝚕𝚎𝚛 𝙽𝚊𝚖𝚎 𝟸𝟶𝟸𝟼
+Kontur Buchstaben + Zahlen 
+ℂ𝕠𝕠𝕝𝕖𝕣 ℕ𝕒𝕞𝕖 𝟚𝟘𝟚𝟞
+Kapitälchen Nur Buchstaben 
+ᴄᴏᴏʟᴇʀ ɴᴀᴍᴇ 2026
+Im Quadrat Nur Buchstaben 
+⚠ Wird auf manchen Geräten als farbiges Emoji dargestellt.
+ 🄲🄾🄾🄻🄴🅁 🄽🄰🄼🄴 2026
+Fullwidth Buchstaben + Zahlen 
+Ｃｏｏｌｅｒ　Ｎａｍｅ　２０２６
+Mit Abständen Beliebige Zeichen 
+C o o l e r N a m e 2 0 2 6
+Durchgestrichen Beliebige Zeichen 
+C̶o̶o̶l̶e̶r̶ ̶N̶a̶m̶e̶ ̶2̶0̶2̶6̶
+Deko-Kombinationen
+ Mit „Cooler Name 2026“ als Beispiel: der Hauptstil, umhüllt von jedem Deko-Paar. Kopiere und ersetze ihn durch deinen eigenen Text.
+ Funkeln
+ ⚡ 𝐂𝐨𝐨𝐥𝐞𝐫 𝐍𝐚𝐦𝐞 𝟐𝟎𝟐𝟔 ⚡
+ Aufbau : ⚡ + … + ⚡
+Klingen
+ ★彡 𝐂𝐨𝐨𝐥𝐞𝐫 𝐍𝐚𝐦𝐞 𝟐𝟎𝟐𝟔 彡★
+ Aufbau : ★彡 + … + 彡★
+Weiche Klammern
+ 『𝐂𝐨𝐨𝐥𝐞𝐫 𝐍𝐚𝐦𝐞 𝟐𝟎𝟐𝟔』
+ Aufbau : 『 + … + 』
+So funktioniert’s
+ 1 Tippe deinen Namen oder Tag ein — ein einzelnes Wort wirkt schwerer als ein langes.
+2 Vergleiche die nackte fette Zeile mit den Blitz-, Sternflügel- und Klammer-Reihen; Kapitälchen ist der leise Rückfall.
+3 Kopiere den Gewinner und füge ihn in einen Discord-Anzeigenamen, ein Bio oder einen Spiel-Tag ein.
+4 Prüfe die eigene Vorschau der App: ASCII-only-Spielfelder strippen fettes Unicode, und die Symbole sind das Erste, was ältere Handys verlieren.
+Was einen Namen cool lesen lässt
+ Fett wandelt Buchstaben und Ziffern; Kapitälchen deckt die meisten Buchstaben ab und lässt ein paar unverändert, wo Unicode keine Kapitälchen-Form hat. Blitz, Sterne und Klammern sind Extra-Zeichen um die fette Reihe und zählen gegen das Längenlimit des Zielfelds.
+ Diese Seite baut einen dekorierten Namen — den lautesten Look des Generators. Verschwindet ein Symbol in der Vorschau einer App, kopiert die nackte fette Zeile immer sauber; deshalb sollte jeder coole Name eine plain-Version parat haben.
+Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
+FAQ
+ Sind coole Buchstaben dasselbe wie coole Fonts? ＋ Ja — coole Buchstaben, coole Fonts und cooler Text beschreiben alle dasselbe: fette oder Kapitälchen-Unicode-Buchstaben mit Sternen, Flügeln oder Klammern. Oben tippen, Look wählen, kopieren.
+ Was bedeutet stylisher Text hier? ＋ Dieselben dekorierten fetten Namen. Stylish heißt auf dieser Seite die Blitz-, Sternflügel- und Klammer-Reihen — kein separates Alphabet.
+ Passt ein Clan-Tag in einen Spiel-Benutzernamen? ＋ Oft ist das Symbol der Teil, der abgelehnt wird. Verschwinden Flügel oder Blitz in der Spielvorschau, nimm die nackte fette Reihe — sie kommt überall durch, wo das Spiel normale Buchstaben nimmt.
+ Wie lang darf ein cooler Name sein? ＋ Achte aufs Feld: Discord-Nicknames laufen bei etwa 32 Zeichen, Instagram-Anzeigenamen bei etwa 30, und jede Deko zählt als eins. Ein kurzes Wort plus ein Symbolpaar passt mit Luft.
+ Ist fettes Unicode sicher für Screenreader? ＋ Manche Screenreader geben die mathematischen Buchstaben einzeln oder seltsam buchstabiert aus. Fein für einen Namen oder ein Wort; halte Sätze im Klartext.
+ Funktioniert cooler Text auf Instagram und TikTok? ＋ Ja — Bios, Captions und Anzeigenamen nehmen die fetten Buchstaben auf modernen Handys. Handles bleiben plain: Instagram-Benutzernamen erlauben nur Buchstaben, Ziffern, Punkte und Unterstriche.
+Weitere Tools
+ Fett
+ 𝐁𝐨𝐥𝐝 — dick und lesbar, überlebt jede App. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.
+ Aesthetic
+ ＡＥＳＴＨＥＴＩＣ-Fullwidth-Buchstaben — der Vaporwave-Look — mit ✧ ｡ﾟ-Herz-Kombis. Live-Vorschau, ein Tipp zum Kopieren für Bios und Captions.
+ Zahlen
+ Ziffern in ① 𝟙 ➊ — sechs stilisierte Familien für Daten, Türnummern und IDs. Ehrliche Abdeckungshinweise; Kopieren mit einem Tipp.
+ Dunkel
+ Dunkler Schriftgenerator für Copy-Paste-Namen: Fraktur mit Totenkopf ☠ oder gekreuzten Klingen ⚔. Für dunkle Bios und Emo-Namen — kein Font-Download.

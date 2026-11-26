@@ -1,0 +1,47 @@
+URL: /pt-br/small-fonts
+TITLE: Gerador de Texto Pequeno — versalete, ˢᵘᵖ e ˢᵘᵇ
+H1: Gerador de Texto Pequeno
+---
+Início 
+ → Estilos de letra 
+ → Versalete 
+Gerador de Texto Pequeno
+Precisa de uma segunda linha discreta na bio? O versalete transforma letras em maiúsculas em miniatura, o sobrescrito eleva o texto e o subscrito desce. Prévia ao vivo, toque para copiar.
+ Os três estilos têm uma qualidade em comum: eles não gritam. Uma linha em versalete no meio de estilos chamativos cria hierarquia na hora.
+ Seu texto Letras 6 /120 caracteres 
+Buscar estilos… 🔍 
+Versalete Só letras 
+ʟᴇᴛʀᴀꜱ
+Espaçada Qualquer caractere 
+L e t r a s
+Monoespaçada Letras + números 
+𝙻𝚎𝚝𝚛𝚊𝚜
+Circulada Letras + números 
+Ⓛⓔⓣⓡⓐⓢ
+Entre parênteses Alguns caracteres 
+🄛⒠⒯⒭⒜⒮
+Larga Letras + números 
+Ｌｅｔｒａｓ
+Como usar
+ 1 Digite a frase que você quer encolher.
+2 Versalete combina com linhas inteiras; sobrescrito e subscrito servem para uma ou duas palavras.
+3 Copie e cole na bio, na assinatura ou na anotação.
+4 Algumas maiúsculas não têm glifo em versalete e ficam como estão — é normal.
+Os limites de encolher
+ O conjunto de versalete do Unicode não tem X (e o Q usa um sósia), e a tabela de sobrescritos está sem várias maiúsculas. O motor é honesto: caracteres sem versão estilizada permanecem como digitados, em vez de serem falsificados.
+ “Pequeno” aqui significa caracteres diferentes, não mudança de tamanho de fonte — altura de linha e espaçamento continuam sob controle da plataforma, e o texto segue legível em telas pequenas.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Perguntas frequentes
+ Por que algumas letras não mudaram? ＋ O Unicode não tem glifos em versalete para todas as letras — o X não tem nenhum. Todos os geradores têm as mesmas lacunas.
+ Para que servem os números sobrescritos? ＋ Selos de ano como ²⁰²⁶, notas de rodapé e piadas de fórmula — também combinam com texto normal como anotações.
+ Texto pequeno é mais difícil de ler? ＋ As formas das letras são comuns; só o tamanho visual muda. Mas leitores de tela podem anunciar “sobrescrito” a cada caractere, então evite em tudo que precisa ser lido em voz alta.
+ Versalete conta igual na bio? ＋ Sim — um caractere estilizado por letra comum, então a contagem não muda. O versalete muda o visual, não o comprimento.
+ Por que letras sobrescritas viram quadradinhos em aparelhos antigos? ＋ A tabela de sobrescritos é um dos conjuntos mais incompletos do Unicode, e fontes antigas cobrem pouco dela. Se aparecerem quadradinhos, volte para o versalete — o estilo com a melhor cobertura dos três.
+ Dá para escrever a bio inteira em versalete? ＋ Dá — o versalete funciona melhor em linhas inteiras do que sobrescrito ou subscrito. Mas uma bio em um único estilo perde a hierarquia; deixe a linha principal normal e estilize a segunda.
+Ferramentas relacionadas
+ Negrito
+ 𝐁𝐨𝐥𝐝 — texto grosso que sobrevive em qualquer app. 180+ estilos, copie num toque. Grátis.
+ Números
+ Números bonitos e estilosos: negrito, vazado, monoespaçado, circulado ① e bolha ➊. Renderizam ao digitar e copiam com um toque, para anos e listas.
+ Pequenas
+ Gerador de letras pequenas com sobrescrito e subscrito Unicode. Palavras do tamanho de um sussurro para bios e notas — dois estilos, cópia em um toque.

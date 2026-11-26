@@ -1,0 +1,43 @@
+URL: /es/guia/name-length-limits
+TITLE: Límites de caracteres por plataforma: TikTok, IG y más
+H1: Límites de caracteres para nombres, plataforma por plataforma
+---
+Inicio 
+ → Guías 
+ → Límites de longitud 
+Límites de caracteres para nombres, plataforma por plataforma
+📏 
+Publicado 2026.11.07 · Actualizado 2026.11.07
+En esta página
+ La referencia rápida 
+ Dos trampas del conteo 
+ Cuando te pasas del límite 
+ Los caracteres con estilo no agregan largo visible (una letra se cambia por un carácter), pero los marcos decorativos sí: de 1 a 2 símbolos por lado. Las plataformas justas necesitan planes de decoración que quepan en la cuota.
+ La tabla de abajo reúne los valores comunes. Las reglas cambian con el tiempo, los números son «aproximados» y el contador en vivo del campo de texto es siempre el juez final.
+ La referencia rápida
+ Plataforma Límite del nombre (aprox.) Consejo de decoración 
+ Instagram Nombre 30 / Bio 150 Nombre para el estilo, Bio para una línea plana que te encuentren 
+ TikTok Unos 24 (Bio ~80) Los marcos de un solo símbolo ✧ ⋆ dejan espacio para el texto 
+ Discord Unos 32 (nombre visible) Espacio para marcos dobles ꧁༺༻꧂ 
+ WhatsApp Unos 25 (Info ~139) Los marcos finos ━ ✧ caben en el campo corto 
+ Roblox 3–20 nombre visible Validación estricta — los glifos planos pasan más seguido 
+ Free Fire Aprox. 6–12 Nombres cortos + ꧁꧂ calzan justo; cuenta antes de pegar 
+ Shooters en general Unos 5–16 IDs de dos letras + ꧁꧂ quedan perfectos; cuenta primero 
+ Telegram Unos 64 El más generoso: todo cabe 
+Dos trampas del conteo
+ ■ Las marcas combinantes cuentan: tachado y zalgo agregan de 1 a 4 símbolos invisibles por carácter visible — los contadores se duplican y los campos estrictos se desbordan. 
+ ■ El conteo fullwidth varía: la mayoría de las plataformas cuenta uno por letra, algunas cuentan el ancho visible como dos — mira el contador después de pegar. 
+Cuando te pasas del límite
+ Acorta el texto, no la decoración: el marco es el corazón del estilo. Un ꧁estrella de luz꧂ que no cabe se convierte en ꧁estrella꧂, que le gana por mucho a bajar a texto plano.
+ ¿Quieres el mismo nombre en todas las plataformas? Diseña para el juego más estricto que juegues (piensa en Free Fire , con unos 6–12 caracteres) y los demás se adaptan solos. 
+Preguntas frecuentes
+ ¿Dónde están los números oficiales? ＋ El centro de ayuda de cada plataforma los documenta. Esta tabla son valores «aproximados» mantenidos por la comunidad: el contador del campo de texto nunca miente.
+ ¿Por qué mi conteo difiere del de un amigo? ＋ El conteo de marcas combinantes difiere: algunas plataformas cuentan cada marca, otras las fusionan en clústeres de grafemas. Confía en el contador donde pegues.
+Pruébalo
+ Números especiales
+ Decoraciones numeradas que ocupan poco.
+ Fuentes de WhatsApp
+ El campo más corto: prueba el espacio real.
+ Fortnite
+ Ábrelo y pruébalo mientras lees.
+← Guías

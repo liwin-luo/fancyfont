@@ -4,6 +4,8 @@
 
 import type { Locale } from "../i18n";
 import type { PlatformPageCopy } from "../platform-pages";
+// 符号库数量单一事实来源(与 /symbols TDK 同步,扩容不过期)。
+import { symbols } from "../symbols-data";
 
 export const platformPagesEn: Record<string, { [L in Locale]?: PlatformPageCopy }> = {
   "instagram-fonts": {
@@ -12,7 +14,7 @@ export const platformPagesEn: Record<string, { [L in Locale]?: PlatformPageCopy 
       h1: "Instagram Font Generator",
       title: "Instagram Font Generator — Name 30 & Bio 150",
       description:
-        "Fancy fonts for Instagram: display Name (about 30 characters) and Bio (150). Styles update as you type, one tap to copy — the @username stays plain.",
+        "Ⓘⓝⓢⓣⓐ — fancy fonts for your Instagram bio and captions. 180+ Unicode styles, live preview, one-tap copy. Free, no sign-up.",
       platform: "Instagram",
       intro: [
         "Instagram's display name and bio both accept fancy Unicode characters — 𝓈𝓊𝓃𝓈ℯ𝓉 and ｖａｐｏｒｗａｖｅ are IG classics. Type below, preview live, tap to copy.",
@@ -128,7 +130,7 @@ export const platformPagesEn: Record<string, { [L in Locale]?: PlatformPageCopy 
       h1: "Discord Font Generator",
       title: "Discord Font Generator — Names, Status & Messages",
       description:
-        "Styled Unicode for Discord display names, server nicknames (about 32), status and messages — no Nitro needed. Updates as you type; mentions stay plain.",
+        "𝗗𝗶𝘀𝗰𝗼𝗿𝗱 fonts for server nicknames and messages like this. Markdown tips included, 180+ styles, live preview, one-tap copy. Free.",
       platform: "Discord",
       intro: [
         "Discord display names, server nicknames and messages all accept fancy Unicode — no Nitro needed, because these are characters, not fonts. Type below and tap to copy.",
@@ -154,6 +156,42 @@ export const platformPagesEn: Record<string, { [L in Locale]?: PlatformPageCopy 
         "Generate candidates here and copy your favorite.",
         "Paste into the name field and save.",
         "Test a message and a ping — mentions must still hit your plain handle.",
+      ],
+
+      extraSections: [
+        {
+          heading: "Bold fonts on Discord",
+          paragraphs: [
+            "Two ways to get bold on Discord. Unicode bold — 𝗹𝗶𝗸𝗲 𝘁𝗵𝗶𝘀 — is real characters, so it works in display names, server nicknames and statuses, not just messages. Markdown bold (**like this**) only renders inside messages and disappears everywhere else.",
+            "If you want your nickname itself bold, type it below, pick a bold style and copy it into your profile. Serif and sans bold include digits; bold italic covers letters only.",
+          ],
+          links: [
+            { slug: "bold-fonts", label: "Bold Font Generator" },
+            { slug: "italic-text-generator", label: "Italic Text Generator" },
+          ],
+        },
+        {
+          heading: "Tiny and small text for Discord",
+          paragraphs: [
+            "Small caps and superscript letters read as a quieter, cleaner nickname in member lists — useful when a server has many styled names. Small caps only cover A–Z, so numbers pass through unchanged.",
+            "Superscript covers less than every letter; check the preview card before copying, and keep a plain-text backup of your nickname in case a glyph shows as a box on someone else's device.",
+          ],
+          links: [
+            { slug: "small-fonts", label: "Small Text Generator" },
+            { slug: "tiny-text-generator", label: "Tiny Text Generator" },
+          ],
+        },
+        {
+          heading: "Gothic and dark fonts for Discord",
+          paragraphs: [
+            "Fraktur blackletter — 𝔤𝔬𝔱𝔥𝔦𝔠 — is the most common „dark“ style in Discord names, and it is plain Unicode like everything else on this page. Use it in the display name; server owners can also set it once as your per-server nickname.",
+            "The bare blackletter letters live on the gothic page; the dark page adds skull, cross and moon decorations around the same alphabet. Both copy the same way.",
+          ],
+          links: [
+            { slug: "gothic-fonts", label: "Gothic Font Generator" },
+            { slug: "dark-font-generator", label: "Dark Font Generator" },
+          ],
+        },
       ],
       faq: [
         {
@@ -224,6 +262,40 @@ export const platformPagesEn: Record<string, { [L in Locale]?: PlatformPageCopy 
         "Generate candidates here and copy one.",
         "Paste into the field and save.",
         "Ask a contact how it renders — old Androids are the usual box offenders.",
+      ],
+
+      extraSections: [
+        {
+          heading: "Bold text on WhatsApp",
+          paragraphs: [
+            "WhatsApp has native formatting: wrapping text in asterisks (*like this*) renders bold in messages. But native markup only works in chats — your profile name and About are plain text, so a bold name needs Unicode bold characters instead.",
+            "The trade-off is honest: Unicode bold travels as part of your name, but it depends on the receiver's fonts. If a contact sees boxes, switch to the serif bold style, which uses the most widely supported glyph range.",
+          ],
+          links: [
+            { slug: "bold-fonts", label: "Bold Font Generator" },
+          ],
+        },
+        {
+          heading: "Cursive and script names",
+          paragraphs: [
+            "Flowing script letters — 𝓁𝒾𝓀𝑒 𝓉𝒽𝒾𝓈 — come from the Mathematical Alphanumeric Symbols block, so they are characters your profile name can carry. They only cover A–Z and a–z; numbers stay plain because Unicode has no script digits.",
+            "Script glyphs are among the rarer ones: on older Android devices some letters can show as boxes. Type your name below, compare the light and bold script rows, and test in WhatsApp before you commit.",
+          ],
+          links: [
+            { slug: "cursive-fonts", label: "Cursive Font Generator" },
+            { slug: "elegant-font-generator", label: "Elegant Font Generator" },
+          ],
+        },
+        {
+          heading: "Symbols for your name and About",
+          paragraphs: [
+            `A single symbol — ♡, ✧, ⚡ — is the lightest way to decorate a WhatsApp name, and symbols are ordinary text so they count toward the field limits normally. The symbol library has ${symbols.length} of them with search by name.`,
+            "For longer About lines, the ready-made divider and frame combos work as separators between sentences. Copy one piece at a time so you can see exactly what it adds.",
+          ],
+          links: [
+            { slug: "symbols", label: "Symbols to Copy and Paste" },
+          ],
+        },
       ],
       faq: [
         {
@@ -395,7 +467,7 @@ export const platformPagesEn: Record<string, { [L in Locale]?: PlatformPageCopy 
       h1: "Game Name Generator",
       title: "Game Name Generator — Underline, Strike & Frames",
       description:
-        "Gamer frames and styled IDs for any game — nicknames run about 6–16 characters and whitelists refuse exotics. Star candidates, paste-test, commit.",
+        "𝓖𝓪𝓶𝓮𝓻 — build game names like this, decorations included. 180+ styles, live preview, one-tap copy for any game ID. Free.",
       platform: "Games",
       intro: [
         "꧁ACE꧂, ♛heir♚, 𝗦𝗧𝗢𝗥𝗠 — the universal gamer-frame grammar, working across shooters, MOBAs and gacha games. Type your name, pick a style, copy into the rename dialog.",

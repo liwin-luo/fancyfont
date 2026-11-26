@@ -113,3 +113,14 @@
    - **TDK 调整表** — 每个现有页面的主词是否要换（用数据说话）
    - **缺口清单** — Related Queries 里有量但没页面的词（新页候选）
    - **Blog 选题清单** — 信息型长尾词按优先级排序，排进内容日历
+
+---
+
+## 附：发现技巧（2026-11-22 补，验证已有词簇之外的新机会入口）
+
+1. **Related queries / topics 是唯一的"发现"面板**：搜索框只能验证已知的词；每查一词翻 Related queries 的 Top + Rising 两个 tab，Rising 里的 **Breakout（+5,000%）** 是新机会信号（`blurred text generator +900%` 这类当初在这里可见）。Related topics 给主题级关联，能带出没想过的邻域。二跳法：Rising 词作为新查询再查 → 再翻它的 related queries，两跳覆盖大部分词族。
+2. **对比曲线裁决，不读单词曲线**：0-100 是组内相对值。候选词永远和锚点词（fancy fonts）同组对比——量级（趴地=太小）、方向（5 年图涨/跌）、季节（12 个月图看爬坡起点=部署/上线时机）、语言区（同词换 Region: Mexico/Brazil=es/pt 语区裁决）。
+3. **时间窗纪律**：7/30 天只追实时热点；12 个月看季节性（默认）；5 年看方向。
+4. **采样线**：词太小显示 "Insufficient data" ≠ 词不存在，是低于 Trends 采样线。50-500 级长尾词查不出来——回 autocomplete + KP 验证，别硬读 Trends。
+5. **三层分工**：KP=量级、autocomplete=词族表达、Trends=方向/季节/地区、SERP=胜负裁决。Trends 是中间验证层，唯一能"发现"的就是 related queries。流程固定：KP/autocomplete 找词 → Trends 验方向和时机 → SERP 裁胜负。
+6. **当前待验**（2026-11-22）：`christmas font generator` 12 个月曲线的爬坡起点（决定部署窗口）；`birthday font generator` 是否 evergreen（决定排期）；`greek letters` 5 年方向（决定观察池是否提级）。

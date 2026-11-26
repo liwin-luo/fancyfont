@@ -1,0 +1,44 @@
+URL: /de/anleitung/name-length-limits
+TITLE: Zeichenlimits für Namen & Bios — IG, TikTok, Discord
+H1: Zeichenlimits für Namen & Bios — Plattform für Plattform
+---
+Start 
+ → Guides 
+ → Zeichenlimits 
+Zeichenlimits für Namen & Bios — Plattform für Plattform
+📏 
+Veröffentlicht 2026.11.08 · Aktualisiert 2026.11.08
+Auf dieser Seite
+ Die Schnellübersicht 
+ Zwei Zähl-Fallen 
+ Wenn du über dem Limit bist 
+ Zierzeichen verlängern den Text nicht sichtbar (ein Buchstabe wird gegen ein Zeichen getauscht), aber Deko-Rahmen tun es — 1–2 Symbole pro Seite. Strikte Plattformen brauchen Deko-Pläne, die ins Limit passen.
+ Die folgende Tabelle sammelt gängige Werte. Regeln verschieben sich mit der Zeit, die Zahlen sind „ca.“-Werte, und der Live-Zähler im Eingabefeld ist immer die letzte Instanz.
+ Die Schnellübersicht
+ Plattform Namens-Limit (ca.) Deko-Tipp 
+ Instagram Name 30 / Bio 150 Name für den Stil, Bio für eine Suchzeile in normalem Text 
+ TikTok Ca. 24 (Bio ~80) Einzelrahmen ✧ ⋆ lassen Platz für den Text 
+ Discord Ca. 32 (Anzeigename) Raum für Doppelrahmen ꧁༺༻꧂ 
+ WhatsApp Ca. 25 (Info ~139) Schlanke Rahmen ━ ✧ passen ins knappe Feld 
+ Roblox 3–20 Anzeigename Validierung streng — schlichte Zeichen kommen am häufigsten durch 
+ Shooter (PUBG & Co.) Ca. 5–16 Kurze IDs + ꧁꧂ passen exakt; erst zählen 
+ Steam Ca. 32 Großzügig; lange Rahmen passen 
+ Telegram Ca. 64 Am großzügigsten — alles passt 
+Zwei Zähl-Fallen
+ ■ Kombinierende Zeichen zählen mit: Durchgestrichen und Zalgo fügen 1–4 unsichtbare Symbole pro sichtbarem Zeichen hinzu — Zähler verdoppeln sich und strenge Felder laufen über. 
+ ■ Vollbreite Zeichen zählen unterschiedlich: die meisten Plattformen zählen eins pro Buchstabe, manche rechnen die Anzeigebreite als zwei — nach dem Einfügen den Zähler beobachten. 
+Wenn du über dem Limit bist
+ Kürze den Text, nicht die Dekoration — der Rahmen ist der Kern des Stils. ꧁starlight꧂, das nicht passt, wird zu ꧁star꧂; das schlägt den Rückfall auf reinen Text.
+ Du willst einen Namen plattformübergreifend behalten? Plane für das strengste Spiel, das du spielst — der Rest folgt. Für Bios hilft die Bio-Struktur aus dem Instagram-Übersetzer , wo Suchtext und Deko getrennt bleiben. 
+FAQ
+ Wo finde ich die offiziellen Zahlen? ＋ In den Hilfecentern der jeweiligen Plattform. Diese Tabelle sind gepflegte „ca.“-Werte aus der Community — der Zähler im Eingabefeld lügt nie.
+ Warum zählt mein Freund ein anderes Ergebnis? ＋ Das Zählen kombinierender Zeichen unterscheidet sich: manche Plattformen zählen jedes Zeichen einzeln, manche fassen es zu Graphem-Clustern zusammen. Verlass den Zähler dort, wo du einfügst.
+ Warum wurde mein Name abgelehnt, obwohl er ins Limit passt? ＋ Dann liegt es meist nicht an der Länge, sondern an der Zeichenprüfung — manche Spiele erlauben nur bekannte Zeichensätze. Reduziere auf schlichte Zeichen oder wechsle die Deko.
+Probiere es selbst
+ Nickname-Dekorateur
+ Rahmen wählen, die ins Budget passen.
+ Spielnamen-Generator
+ Limits je Spiel direkt einplanen.
+ Instagram-Fonts
+ Öffnen und direkt beim Lesen ausprobieren.
+← Guides

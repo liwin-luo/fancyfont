@@ -2,6 +2,8 @@
 // Platform limits use "about" wording; the platform's own counter rules.
 
 import type { GuideDef } from "../guides";
+// 符号库数量单一事实来源,与 /symbols 页 TDK 同步。
+import { symbols } from "../symbols-data";
 
 export const guidesEn: GuideDef[] = [
   {
@@ -52,13 +54,25 @@ export const guidesEn: GuideDef[] = [
         q: "Will other scripts ever get styled forms?",
         a: "Unicode could add them, but for huge scripts the work never materialized. Frames and decorations are the practical route — which is exactly what the nickname decorator does.",
       },
+      {
+        q: 'Is fancy text the same as a font?',
+        a: 'No — a font is a file your device uses to draw letters; fancy text is a set of different characters. You copy characters, not files, so nothing needs installing and the style travels with the text.',
+      },
+      {
+        q: 'Why does Unicode even have styled letters?',
+        a: 'They were added for mathematical typesetting around 2001, so formulas could tell variables apart. People noticed they look like decorative fonts and borrowed them for nicknames and bios.',
+      },
+      {
+        q: 'Can every letter be styled?',
+        a: 'Only Latin letters and digits have styled forms. Accented letters, Chinese, Japanese and Arabic have no styled Unicode, so they pass through a generator unchanged.',
+      },
     ],
     relatedTools: [
       { href: "/cursive-fonts/", title: "Cursive generator", description: "Try character substitution yourself." },
       { href: "/fancy-numbers/", title: "Nickname decorator", description: "Frames that work on any text." },
       { href: "/italic-text-generator/", title: "Italic", description: "Open it and try it as you read." },
     ],
-    appearOn: ["cursive-fonts", "bold-fonts", "fancy-numbers", "upside-down-text", "italic-text-generator", "cool-font-generator", "chicano-font-generator", "medieval-fonts", "japanese-font-generator", "korean-font-generator"],
+    appearOn: ["cursive-fonts", "bold-fonts", "fancy-numbers", "upside-down-text", "italic-text-generator", "cool-font-generator", "chicano-font-generator", "medieval-fonts", "japanese-font-generator", "korean-font-generator", "stranger-things-font-generator"],
   },
   {
     locale: "en",
@@ -108,13 +122,25 @@ export const guidesEn: GuideDef[] = [
         q: "Is there a style that displays everywhere?",
         a: "Fullwidth letters, circled digits and basic symbols come close — but nothing is 100%. Choose with “works on almost everything” expectations.",
       },
+      {
+        q: 'Why do I see boxes while my friend sees the style?',
+        a: "You are looking at the same characters, but your device's fonts lack the glyph and your friend's has it. The characters are identical — only the drawing differs.",
+      },
+      {
+        q: 'Which styles are safest against boxes?',
+        a: 'Bold, italic, fullwidth, small caps and common symbols render almost everywhere. Exotic decorations from rare Unicode blocks are where boxes concentrate; every style card here carries a risk note.',
+      },
+      {
+        q: 'Does updating my phone fix boxes?',
+        a: 'Sometimes — newer system fonts cover more Unicode. But the person receiving your text needs the newer fonts too, so for public names prefer the safest styles rather than hoping for updates.',
+      },
     ],
     relatedTools: [
       { href: "/zalgo-text/", title: "Zalgo cleaner", description: "Strip stacked marks from broken text." },
       { href: "/zalgo-text/", title: "Nickname decorator", description: "Risk labels on every decoration." },
       { href: "/crazy-font-generator/", title: "Crazy", description: "Open it and try it as you read." },
     ],
-    appearOn: ["zalgo-text", "cute-fonts", "decorated-nicknames", "crazy-font-generator"],
+    appearOn: ["zalgo-text", "cute-fonts", "decorated-nicknames", "crazy-font-generator", "horror-font-generator", "stranger-things-font-generator"],
   },
   {
     locale: "en",
@@ -171,13 +197,25 @@ export const guidesEn: GuideDef[] = [
         q: "Why does my count differ from a friend's?",
         a: "Combining-mark counting differs: some platforms count each mark, some merge to grapheme clusters. Trust the counter where you paste.",
       },
+      {
+        q: 'Do fancy characters count as more than one character?',
+        a: 'In most profile fields no — each styled letter occupies one code point. The exceptions are mark-adding styles (strikethrough, zalgo), and X posts use weighted counting, so some styled letters count as two there.',
+      },
+      {
+        q: 'Why do different sites list different limits?',
+        a: 'Platforms set their own numbers and sometimes change them; several are undocumented and only community-measured. Pages here say "about" for exactly that reason, and the app\'s own field is always the final judge.',
+      },
+      {
+        q: 'How do I test a limit myself?',
+        a: "Type a long styled string in the app's field until the counter stops you, or paste and watch for truncation on save. Do it once per platform — it takes a minute and beats guessing.",
+      },
     ],
     relatedTools: [
       { href: "/fancy-numbers/", title: "Nickname decorator", description: "Pick frames to fit the budget." },
       { href: "/fancy-numbers/", title: "Fancy numbers", description: "Short numbered decorations." },
       { href: "/blank-space/", title: "blank-space", description: "Open it and try it as you read." },
     ],
-    appearOn: ["instagram-fonts", "tiktok-fonts", "game-name-generator", "discord-fonts", "fortnite-name-generator", "facebook-fonts", "blank-space", "fancy-numbers", "fancy-numbers", "twitter-fonts", "minecraft-fonts", "free-fire-name-generator"],
+    appearOn: ["instagram-fonts", "tiktok-fonts", "game-name-generator", "discord-fonts", "fortnite-name-generator", "facebook-fonts", "blank-space", "fancy-numbers", "fancy-numbers", "twitter-fonts", "minecraft-fonts", "free-fire-name-generator", "pokemon-fonts"],
   },
   {
     locale: "en",
@@ -233,7 +271,7 @@ export const guidesEn: GuideDef[] = [
       { href: "/zalgo-text/", title: "Zalgo cleaner", description: "Undo over-stacked marks." },
       { href: "/tiny-text-generator/", title: "Tiny", description: "Open it and try it as you read." },
     ],
-    appearOn: ["strikethrough-text", "zalgo-text", "bold-fonts", "tiny-text-generator", "superscript-subscript-generator"],
+    appearOn: ["strikethrough-text", "zalgo-text", "bold-fonts", "tiny-text-generator", "superscript-subscript-generator", "horror-font-generator"],
   },
   {
     locale: "en",
@@ -285,13 +323,25 @@ export const guidesEn: GuideDef[] = [
         q: "Do styled characters interfere with account security checks?",
         a: "No — security binds to phone/email/ID verification. Display names are display-only and never enter security flows.",
       },
+      {
+        q: 'Can fancy text get my account banned?',
+        a: 'Styled characters are ordinary text, so they do not break platform rules by themselves. Bans come from other behavior — impersonation, spam, or evading filters — not from the characters in a nickname.',
+      },
+      {
+        q: 'Why did my styled name get reverted then?',
+        a: 'Some fields run character filters: a form rejects or strips what it cannot store. That is validation, not punishment — re-save with plainer styling and it usually sticks.',
+      },
+      {
+        q: 'Is using a font generator against the terms of service?',
+        a: 'No clause anywhere forbids typing Unicode characters — they are just characters. What platforms do forbid is pretending to be someone else or hiding text to slip past moderation, and no styling tool should be used for that.',
+      },
     ],
     relatedTools: [
       { href: "/game-name-generator/", title: "Nickname decorator", description: "Safe decoration ideas." },
       { href: "/game-name-generator/", title: "Game name generator", description: "Whitelist-friendly styles." },
       { href: "/cod-name-generator/", title: "COD", description: "Open it and try it as you read." },
     ],
-    appearOn: ["game-name-generator", "pubg-name-generator", "roblox-name-generator", "tiktok-fonts", "cod-name-generator", "adopt-me-fonts"],
+    appearOn: ["game-name-generator", "pubg-name-generator", "roblox-name-generator", "tiktok-fonts", "cod-name-generator", "adopt-me-fonts", "pokemon-fonts"],
   },
   {
     locale: "en",
@@ -528,6 +578,18 @@ export const guidesEn: GuideDef[] = [
         q: "Can I @mention someone by their styled name?",
         a: "No — mentions resolve against the plain handle. Type @ and pick the user from the list; the styled display name is display-only.",
       },
+      {
+        q: 'Do Discord fonts need Nitro?',
+        a: 'No. Nitro buys animated avatars and bigger uploads — styling your name with Unicode characters has always been free, because the characters are just text.',
+      },
+      {
+        q: 'Why do my fonts break in one specific server?',
+        a: "Some servers run bots that normalize nicknames, or the server owner has set a nickname for you that overrides yours. The characters are fine — check the server's rules before restyling.",
+      },
+      {
+        q: 'Can I use fancy text in slash commands?',
+        a: 'No — slash commands match your actual handle and their arguments are matched as typed. Keep the handle plain; style only display names, statuses and messages.',
+      },
     ],
     relatedTools: [
       { href: "/discord-fonts/", title: "Discord font generator", description: "Styles with Discord limits baked in." },
@@ -609,6 +671,18 @@ export const guidesEn: GuideDef[] = [
         q: "Why did my bio font look different on my friend's phone?",
         a: "IG renders text with its own font stack; a few glyphs draw slightly thinner or offset. Whole-glyph styles are the stable picks — that's why the bio layout above avoids combining marks.",
       },
+      {
+        q: 'Do Instagram fonts work in comments and captions?',
+        a: 'Yes — captions and comments are plain text, so styled characters survive there too. Only the @username field is restricted to letters, digits, underscores and periods.',
+      },
+      {
+        q: "Why doesn't my styled bio match search?",
+        a: "Instagram's search indexes ordinary letters. A bio written fully in styled characters can still be found via your @handle or name — keep at least one plain-text field findable.",
+      },
+      {
+        q: 'How many lines fit in an Instagram bio?',
+        a: 'Instagram allows about 150 characters total; line count comes from how you break them. Styled letters are one character each, so a styled bio fits the same as a plain one — line breaks included.',
+      },
     ],
     relatedTools: [
       { href: "/instagram-fonts/", title: "Instagram font generator", description: "IG-ready styles with limits in view." },
@@ -616,7 +690,7 @@ export const guidesEn: GuideDef[] = [
       { href: "/small-fonts/", title: "Small text generator", description: "Quiet small-caps signature lines." },
       { href: "/coquette-font-generator/", title: "Coquette", description: "Open it and try it as you read." },
     ],
-    appearOn: ["instagram-fonts", "aesthetic-fonts", "small-fonts", "coquette-font-generator", "preppy-font-generator", "heart-font-generator", "berry-avenue-fonts"],
+    appearOn: ["instagram-fonts", "aesthetic-fonts", "small-fonts", "coquette-font-generator", "preppy-font-generator", "heart-font-generator", "berry-avenue-fonts", "christmas-fonts"],
   },
   {
     locale: "en",
@@ -872,7 +946,7 @@ export const guidesEn: GuideDef[] = [
         bullets: [
           "LingoJam still works and is free: a two-box translator — paste left, get a styled list right. No sign-up, familiar, fine for a one-off copy.",
           "Want to see your text rendered in many styles at once, with one-tap copy per card? That is what [our homepage generator](/) does — 180 letter & number styles plus 27 nickname frames, live as you type.",
-          "Need single symbols rather than styled words — hearts, stars, arrows, kaomoji? A symbol library beats a text generator: ours is [388 symbols](/symbols/) with click-to-copy.",
+          `Need single symbols rather than styled words — hearts, stars, arrows, kaomoji? A symbol library beats a text generator: ours is [${symbols.length} symbols](/symbols/) with click-to-copy.`,
           "Want an invisible name or empty bio line? That is a blank-character job, not a font job — see [blank space copy and paste](/blank-space/).",
         ],
       },
@@ -918,7 +992,7 @@ export const guidesEn: GuideDef[] = [
     ],
     relatedTools: [
       { href: "/cursive-fonts/", title: "Cursive font generator", description: "Live-preview script styles, tap to copy." },
-      { href: "/symbols/", title: "Symbols copy and paste", description: "388 symbols — hearts, stars, wings, kaomoji." },
+      { href: "/symbols/", title: "Symbols copy and paste", description: `${symbols.length} symbols — hearts, stars, wings, kaomoji.` },
       { href: "/blank-space/", title: "Blank space copy and paste", description: "Invisible characters for empty names and bios." },
     ],
     appearOn: ["cursive-fonts", "symbols", "blank-space"],
@@ -990,10 +1064,22 @@ export const guidesEn: GuideDef[] = [
         q: "Can I use a styled name on WhatsApp Business?",
         a: "Yes \u2014 the name and About fields work the same. For a business profile keep the styled part subtle and leave the actual business name readable: customers search for the plain spelling.",
       },
+      {
+        q: 'What font does WhatsApp use?',
+        a: "WhatsApp's app UI uses its own system fonts — you cannot change them. What you can change is your text: native codes for messages and Unicode characters for name, About and message content.",
+      },
+      {
+        q: "Do WhatsApp fonts show on the receiver's phone?",
+        a: "Native *bold* and friends always render on any receiver. Unicode styles depend on the receiver's fonts: common styles render nearly everywhere, exotic symbols can draw boxes on older devices.",
+      },
+      {
+        q: 'Can I style my WhatsApp status?',
+        a: 'Text statuses accept the same native formatting codes as messages. Unicode characters also work in a text status, though photo and video statuses are images — no text styling applies there.',
+      },
     ],
     relatedTools: [
       { href: "/whatsapp-fonts/", title: "WhatsApp font generator", description: "Name & About sized styles, limits in view." },
-      { href: "/symbols/", title: "Symbols copy and paste", description: "388 symbols that render in chats." },
+      { href: "/symbols/", title: "Symbols copy and paste", description: `${symbols.length} symbols that render in chats.` },
       { href: "/blank-space/", title: "Blank space copy and paste", description: "Invisible characters for empty names." },
     ],
     appearOn: ["whatsapp-fonts", "symbols", "blank-space"],
@@ -1275,7 +1361,7 @@ export const guidesEn: GuideDef[] = [
     ],
     relatedTools: [
       { href: "/", title: "Fancy font generator", description: "180 styles + 27 frames, live preview, free." },
-      { href: "/symbols/", title: "Symbols copy and paste", description: "388 symbols with click-to-copy." },
+      { href: "/symbols/", title: "Symbols copy and paste", description: `${symbols.length} symbols with click-to-copy.` },
       { href: "/blank-space/", title: "Blank space copy and paste", description: "Invisible characters for empty names." },
     ],
     appearOn: ["cursive-fonts", "symbols", "blank-space", "cool-font-generator"],
@@ -1350,8 +1436,586 @@ export const guidesEn: GuideDef[] = [
     relatedTools: [
       { href: "/", title: "Fancy text generator", description: "Type, tap copy, paste anywhere — 180 styles." },
       { href: "/small-fonts/", title: "Small text", description: "Subscript/superscript sized letters, tap to copy." },
-      { href: "/symbols/", title: "Symbols copy and paste", description: "388 single symbols with click-to-copy." },
+      { href: "/symbols/", title: "Symbols copy and paste", description: `${symbols.length} single symbols with click-to-copy.` },
     ],
     appearOn: ["cursive-fonts", "small-fonts", "symbols", "bold-fonts"],
+  },
+
+  // 2026-11-20 新增:空白字符指南(blog-topics B10,blank space 500k 头词)。
+  // 字符行为与 src/lib/blank-space.ts 的 BLANK_KINDS(U+3164/U+2800/U+3000)一致;零宽 U+200B 只作机理对照,不在工具页提供。
+  {
+    locale: "en",
+    slug: "blank-space-copy-paste",
+    navName: "Blank space copy & paste",
+    h1: "Blank Space Copy and Paste: Which Invisible Character Works Where",
+    title: "Blank Space Copy & Paste: Which Character Works Where",
+    description:
+      "Why one blank pastes fine and another vanishes: the five invisible characters compared, with per-platform recipes and a troubleshooting matrix.",
+    published: "2026-11-20",
+    updated: "2026-11-20",
+    intro: [
+      "A “blank space you can copy and paste” is not one character — it is at least five, and they fail in completely different ways. The ordinary space bar character gets stripped by almost every form and chat. The Hangul filler takes a full character position, draws nothing, and is the one that actually holds a blank name. The zero-width space takes no position at all, so it defeats the trick it is usually copied for.",
+      "This guide explains the mechanism — why apps trim one blank and keep another — then walks each scenario (blank Instagram bio, empty WhatsApp message, invisible Discord or game name), and finishes with a troubleshooting matrix for the four ways a blank “doesn't work.” Every platform treats these characters by its own rules; nothing here replaces a 10-second test paste into the field you actually care about.",
+    ],
+    heroImage: {
+      src: "/guides/blank-chars.png",
+      alt: "Comparison of five blank Unicode characters — space, Hangul filler U+3164, Braille blank U+2800, ideographic space U+3000 and zero-width space U+200B — by width, character class and best use",
+      width: 1200,
+      height: 675,
+      caption: "Five characters that all “look blank.” Only the two full-width invisible ones hold a blank name or an empty message.",
+    },
+    sections: [
+      {
+        heading: "Why one blank works and another gets deleted",
+        paragraphs: [
+          "Apps don't see “a blank” — they see a Unicode code point, and they sort code points into buckets with different rules. The regular space (U+0020) is whitespace, and trimming leading and trailing whitespace is what forms are supposed to do; that is why a space pasted into a name field vanishes on save. The zero-width space (U+200B) is a format control, not content: it occupies no position, so an “empty name” built from it is genuinely empty — many fields refuse it, and it adds nothing to a blank message.",
+          "The characters that work take a position but draw nothing. The [Hangul filler](/blank-space/) (U+3164) is classified as a letter, the [Braille blank](/blank-space/) (U+2800) as a symbol, so neither falls under whitespace trimming — the field counts a character, and the screen shows blank. That combination is the entire trick.",
+          "One more wrinkle explains the boxes: U+3164 is a letter from the Korean alphabet block. On devices whose font pack has no Korean glyphs it can render as a box □ — harmless in a name field, visible in chat. The Braille blank needs a Braille-capable font for the same reason. Pick by where the text is going, not by which character a random listicle put first.",
+        ],
+      },
+      {
+        heading: "Which character to pick, per scenario",
+        paragraphs: [
+          "The short decision table — the same three characters our [blank space tool](/blank-space/) offers, with the two ordinary-space cases for contrast:",
+        ],
+        table: {
+          head: ["You want…", "Use", "Why"],
+          rows: [
+            ["Invisible profile or game name", "U+3164, fallback U+2800", "Counts as a letter, draws nothing; Braille is the backup when filtered"],
+            ["An empty-looking chat message", "U+3164 or U+2800, try both", "Some clients strip one and keep the other — no universal winner"],
+            ["A blank Instagram bio", "U+3164 (bio must not be empty)", "The field validates non-empty; a position-taking blank satisfies it"],
+            ["Spacing between styled letters", "U+2800 or U+3000", "Position-taking blanks that survive where plain spaces get collapsed"],
+            ["Visible indent in a caption", "U+3000 ideographic space", "It's a real wide space — the point is that people see it"],
+          ],
+        },
+      },
+      {
+        heading: "The recipes, scenario by scenario",
+        paragraphs: [
+          "Blank Instagram bio: Instagram refuses an empty bio field, but a single position-taking blank passes validation and renders as nothing. Copy one ㅤ from the [blank space tool](/blank-space/), paste it into the bio, save. To push text down inside the bio (fake line spacing), use a line holding one blank instead of a fully empty line — empty lines can be collapsed, the blank line keeps its height.",
+          "Empty WhatsApp / Messenger message: the send button disables on whitespace-only input, but a Braille blank or Hangul filler is not whitespace, so the message sends and shows as an empty bubble. Client behavior differs — some builds strip one of the two characters — so send both variants to yourself first and keep the one that arrived.",
+          "Invisible Discord nickname or status: both the nickname field and the custom status accept a position-taking blank, and the display shows nothing where other members see a gap. Mind the field split: a server nickname is separate from your account-wide display name, and channel names are slugified to plain text no matter what you paste.",
+          "Invisible game name (Free Fire and similar): paste one Hangul filler — two or three if the field rejects one — and save. Two honesty notes: single-character names created this way are why “name already taken” sometimes persists even for a blank, so try 2–3 fillers; and community reports circulate about games penalizing fully invisible names, but these are unverified — check the game's current naming policy before committing an account you care about.",
+        ],
+      },
+      {
+        heading: "Troubleshooting: the four ways a blank “doesn't work”",
+        table: {
+          head: ["Symptom", "Cause", "Fix"],
+          rows: [
+            ["Blank vanished after saving", "Field treated it as whitespace and trimmed", "Switch to U+3164 or U+2800 — position-taking, not whitespace"],
+            ["Shows as a box □", "Device lacks the glyph (Korean/Braille font missing)", "Display-side only; in names it's harmless, in chat try U+2800 or U+3000"],
+            ["“Name already taken” won't clear", "One-blank names collide; some servers dedupe them", "Use 2–3 blanks, or add one styled letter"],
+            ["Paste did nothing at all", "Input rejected control characters or the copy missed", "Re-copy from the tool with one tap; check the field's counter incremented"],
+          ],
+        },
+        paragraphs: [
+          "A general diagnostic that beats every guess: paste the blank into the same app's message or search box first. If the counter increments or the cursor moves twice, the character survived the paste — the failure is then in the target field's rules, not your clipboard.",
+        ],
+      },
+      {
+        heading: "Counting, detecting and cleaning blanks",
+        paragraphs: [
+          "Every blank that takes a position counts toward character limits — a 20-character run of Hangul fillers is 20 characters toward an Instagram bio's 150. Zero-width characters count too on most platforms, even though they show nothing, which is why a “clean-looking” bio can still be near its limit. The [name-length limits guide](/learn/name-length-limits/) lists the per-field caps.",
+          "To see invisible characters in text you already have, paste it into a code-point counter or the [symbol library](/symbols/), where every character is listed with its code point — U+200B and U+3164 stop being mysterious. If a styled nickname came out with stray blanks between letters, regenerating it with the gap setting at zero is faster than hand-deleting invisible characters.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Is using invisible characters against the rules?",
+        a: "No major platform documents a ban on blank characters in names or bios. The realistic risks are practical: some games' anti-impersonation filters refuse characters they don't recognize, and community reports about penalties for fully invisible game names exist but are unverified. Use them for your own profile's presentation, not to impersonate or evade moderation.",
+      },
+      {
+        q: "What is the difference between U+3164 and U+200B?",
+        a: "U+3164 takes a full character position and draws nothing; U+200B takes no position at all. Anything that needs the field to be non-empty — a blank name, a sendable empty message — needs U+3164 (or U+2800). U+200B only makes text invisible without adding width, which is a different job.",
+      },
+      {
+        q: "Why did my blank message reach one friend but not another?",
+        a: "The sender's app builds and strips characters before sending; the receiver's client decides how to render what arrives. If one contact's app filters the character on their side, try the other blank — that is exactly why the tool offers two.",
+      },
+      {
+        q: "Do blank characters count toward the character limit?",
+        a: "Yes — every position-taking blank counts as one character, and even zero-width characters usually count on major platforms. Budget for them like visible letters.",
+      },
+      {
+        q: "Can I get an invisible @handle?",
+        a: "No. Handle fields apply the strictest validation everywhere: plain letters, digits, periods, underscores. Invisible characters work in display names and bios, not in handles or search fields.",
+      },
+      {
+        q: "How do I remove invisible characters from text?",
+        a: "Paste the text into a code-point viewer to see them, then delete like normal characters — or regenerate the styled text with spacing off so no blanks are inserted in the first place.",
+      },
+    ],
+    relatedTools: [
+      { href: "/blank-space/", title: "Blank space tool", description: "Copy U+3164 / U+2800 / U+3000 — 1, 20 or 100 at a time." },
+      { href: "/symbols/", title: "Symbol library", description: `${symbols.length} symbols plus invisible characters with code points.` },
+      { href: "/game-name-generator/", title: "Game name generator", description: "Whitelist-friendly styles for name fields." },
+    ],
+    appearOn: ["blank-space", "symbols", "game-name-generator"],
+  },
+  {
+    locale: "en",
+    slug: "what-is-a-serif-font",
+    navName: "What is a serif",
+    h1: "What Is a Serif Font? The Little Feet, Explained",
+    title: "What Is a Serif Font? Serif vs Sans, Simply",
+    description:
+      "Serif fonts explained: the small stroke-ends, the four classic families, when serif beats sans, and how to get serif-style text you can copy and paste.",
+    published: "2026-11-22",
+    updated: "2026-11-22",
+    intro: [
+      "A serif font is a font whose letters carry small strokes — feet, tails and caps — at the ends of their main lines. Times New Roman, Garamond and Georgia are serifs; Helvetica and Arial are sans-serifs: \"sans\" is French for without, and they go without the feet.",
+      "This page explains what the feet are for, the classic serif families you'll meet in font menus, and the honest answer about when serif actually reads better.",
+    ],
+    sections: [
+      {
+        heading: "Where the feet come from",
+        paragraphs: [
+          "Serifs trace back to Roman stone inscriptions — the capitals carved on monuments like Trajan's Column are the ancestor every serif classification still refers to. The exact origin is debated: the strokes may echo brush marks made before chiseling, or the flaring a chisel leaves at the end of a cut. Either way, the feet were never decoration for its own sake: they guide the eye along the line of text and give each letter a stable base.",
+          "That heritage is why serifs read as classic, editorial and trustworthy — newspapers, books, law firms and luxury brands reach for them when they want history on their side.",
+        ],
+      },
+      {
+        heading: "The four serif families in every font menu",
+        table: {
+          head: ["Family", "Look", "Famous examples"],
+          rows: [
+            ["Old-style", "Calligraphic, angled stress, modest contrast", "Garamond, Baskerville's ancestors, EB Garamond"],
+            ["Transitional", "More upright, sharper serifs", "Times New Roman, Georgia"],
+            ["Didone (modern)", "Extreme thick-thin contrast, hairline serifs", "Bodoni, Didot — fashion magazines"],
+            ["Slab serif", "Rectangular, brick-like serifs", "Roboto Slab, courier types"],
+          ],
+        },
+      },
+      {
+        heading: "Serif or sans: what actually matters",
+        paragraphs: [
+          "The old rule — serif for print, sans for screens — has faded: modern screens render both cleanly, and large bodies of research find no consistent readability winner at normal sizes. What survives is convention and context: longform editorial leans serif, app interfaces lean sans, and mixing them well is a design skill, not a law.",
+          "One concrete distinction you can see in plain text: Unicode's math letters ship in both flavors. 𝐁 is a serif bold, 𝗕 is a sans bold — the same letter with and without the typographic tradition, which is why style cards on this site label them separately.",
+        ],
+      },
+      {
+        heading: "Serif vibes in copy-paste text",
+        paragraphs: [
+          "Unicode can't reproduce a specific serif like Garamond, but it has moods: script for handwriting elegance, blackletter-style fraktur for old-world weight, small caps for engraved-plate formality. They're lookalikes, not the fonts — right for bios, names and captions, not for print work.",
+          "Try them as you read: the [bold pair](/bold-fonts/), the [script family](/cursive-fonts/) and the [gothic set](/gothic-fonts/) each carry the serif-vs-sans labeling on every card.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is the difference between serif and sans-serif?",
+        a: "The stroke-ends: serifs have small feet and caps at line endings; sans-serifs have plain, uniform stroke ends. It changes the letter's silhouette and the mood — serif reads classic, sans reads modern and neutral.",
+      },
+      {
+        q: "Is Times New Roman a serif font?",
+        a: "Yes — a transitional serif, designed in 1931 for The Times of London. Georgia and Garamond are serifs too; Arial, Helvetica and Calibri are the sans side.",
+      },
+      {
+        q: "Which serif style can I copy and paste?",
+        a: "The Unicode serif bold (𝐥𝐢𝐤𝐞 𝐭𝐡𝐢𝐬) and small caps are the closest pasteable looks — real serifs like Garamond are font files that only change text on machines where they're installed.",
+      },
+      {
+        q: "Are serif fonts easier to read?",
+        a: "Not reliably — studies find no consistent winner at normal screen sizes. Legibility comes more from size, spacing and line length than from the feet. Choose by context and taste, not by rule.",
+      },
+    ],
+    relatedTools: [
+      { href: "/bold-fonts/", title: "Bold generator", description: "Serif 𝐁 vs sans 𝗕, side by side." },
+      { href: "/cursive-fonts/", title: "Cursive generator", description: "The handwriting end of the family." },
+      { href: "/gothic-fonts/", title: "Gothic fonts", description: "Blackletter weight in characters." },
+    ],
+    appearOn: ["bold-fonts", "cursive-fonts", "gothic-fonts", "elegant-font-generator", "italic-text-generator"],
+  },
+  {
+    locale: "en",
+    slug: "how-to-change-font-on-iphone",
+    navName: "Fonts on iPhone",
+    h1: "How to Change Fonts on iPhone — What Actually Works",
+    title: "How to Change Fonts on iPhone — What Actually Works",
+    description:
+      "iOS has no system-wide font switch — what you can change (text size, bold, per-app fonts), what font apps really do, and where fancy text works.",
+    published: "2026-11-22",
+    updated: "2026-11-22",
+    intro: [
+      "The honest answer first: the iPhone has no setting that changes the system font. Every menu, message and app label draws in Apple's own typeface (SF Pro), and iOS offers no built-in way to swap it — the setting people find changes size and weight, not the typeface.",
+      "What you can do falls into three buckets: adjust how text renders system-wide, install fonts for apps that support them, and use Unicode text for the places that matter most day to day — bios, names and messages.",
+    ],
+    sections: [
+      {
+        heading: "What the Settings actually change",
+        bullets: [
+          "Display & Brightness → Text Size: drag for bigger or smaller text across most apps.",
+          "Accessibility → Display & Text Size → Larger Text: goes bigger than Text Size, with an even-larger option for accessibility sizes.",
+          "Accessibility → Display & Text Size → Bold Text: renders the system face heavier — a weight change, still not a new font.",
+          "Control Center → Text Size: add a quick size slider for per-app control.",
+        ],
+      },
+      {
+        heading: "Fonts inside apps — the real font installs",
+        paragraphs: [
+          "Apps that let you import fonts do exist: document and design apps (Apple's Pages and Keynote, Microsoft Word, Canva and friends) can install font files and use them inside the document. Those fonts live in the app's document world — they don't reface the operating system.",
+          "That's the boundary to remember: a font file changes text only where the app draws it. iMessage, Safari and the home screen will never show your installed font.",
+        ],
+      },
+      {
+        heading: "What \"font apps\" in the App Store really do",
+        paragraphs: [
+          "Most apps ranking for \"change font on iPhone\" are Unicode helpers: they convert your text into styled characters (𝐥𝐢𝐤𝐞 𝐭𝐡𝐢𝐬) that you paste into Instagram, TikTok or WhatsApp — the same thing this site's generator does in a browser, with no app and no install.",
+          "The keyboard variants deserve one caution: keyboards with \"Full Access\" can theoretically see everything you type, including passwords. If you only need styled bios and captions, a copy-paste generator avoids that trade entirely.",
+        ],
+      },
+      {
+        heading: "Where styled text actually works on iOS",
+        paragraphs: [
+          "Instagram bios, TikTok names, WhatsApp messages, YouTube channel descriptions — anywhere plain text goes, Unicode styles paste in and stay. The app renders them with its own fonts, so results can vary slightly per device; the live preview matters more than the style's name.",
+          "The platforms with the tightest fields have their own pages — start from [Instagram](/instagram-fonts/) or [TikTok](/tiktok-fonts/) if that's your destination.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can I change the system font on iPhone?",
+        a: "No — iOS ships one system typeface and offers no built-in switch. Settings change size and weight (Bold Text); jailbreak tweaks that swap fonts exist but break the security model and aren't worth it for most people.",
+      },
+      {
+        q: "How do I get fancy fonts in my Instagram bio on iPhone?",
+        a: "Generate the styled text in a browser (type once, tap a style, it copies), then paste it into Instagram → Edit profile → Bio. The characters are Unicode, so no app or font install is involved.",
+      },
+      {
+        q: "Are font keyboard apps safe?",
+        a: "The styled text itself is harmless — plain characters. The risk sits in permissions: a keyboard granted Full Access can read what you type. Copy-paste from a web generator gives the same result without that permission.",
+      },
+      {
+        q: "Why does styled text look different on my friend's Android?",
+        a: "Each device draws Unicode characters with its own fonts. Common styles (bold, small caps) render almost everywhere; rarer ones can arrive as boxes on devices that lack the glyph. Preview on the device you actually use.",
+      },
+    ],
+    relatedTools: [
+      { href: "/instagram-fonts/", title: "Instagram fonts", description: "Bio-safe styles, previewed live." },
+      { href: "/tiktok-fonts/", title: "TikTok fonts", description: "Name and bio looks that paste in." },
+      { href: "/whatsapp-fonts/", title: "WhatsApp fonts", description: "Message styles for iOS chats." },
+    ],
+    appearOn: ["instagram-fonts", "tiktok-fonts", "whatsapp-fonts", "cool-font-generator"],
+  },
+  {
+    locale: "en",
+    slug: "famous-font-lookalikes",
+    navName: "Famous font lookalikes",
+    h1: "Famous Fonts and Their Copy-Paste Lookalikes",
+    title: "Famous Fonts and Their Copy-Paste Lookalikes",
+    description:
+      "Cinzel, Canela, Anton, Permanent Marker, Calibri, Inter and more — what each famous font is, where you've seen it, and the closest Unicode you can paste.",
+    published: "2026-11-22",
+    updated: "2026-11-22",
+    intro: [
+      "Font-trend searches keep spiking — Canela, Cinzel, Anton, Permanent Marker, Calibri, Inter. Most searchers want one of two things: what the font is, or a way to get the look. This page answers both, and is honest about the ceiling: a named font is a licensed file, while what you can paste anywhere is Unicode — a lookalike mood, never the letterforms.",
+      "One line per famous font: what it is, where you've seen it, and the closest style on this site.",
+    ],
+    sections: [
+      {
+        heading: "The lookup table",
+        table: {
+          head: ["Font", "Where you've seen it", "Closest pasteable look"],
+          rows: [
+            ["ITC Benguiat", "The Stranger Things logo", "Upside-down / spaced — see the dedicated generator"],
+            ["Cinzel / Trajan", "Movie posters, epic titles", "Small caps ᴛᴇxᴛ — engraved-capitals energy"],
+            ["Canela", "Editorial covers, luxury brands", "Script 𝓈𝓉𝓎𝓁𝑒 for the soft-serif mood"],
+            ["Anton", "YouTube thumbnails, posters", "Sans bold 𝗧𝗘𝗫𝗧 — condensed impact"],
+            ["Permanent Marker", "Casual handwriting memes", "Script / bold script 𝒷𝓊𝓃𝒸𝒽"],
+            ["Calibri", "Office documents since 2007", "Sans bold — the neutral-office flavor"],
+            ["Inter", "App interfaces, Figma", "Monospace or small caps for the UI feel"],
+            ["Pokemon Solid", "Fan logos, thumbnails", "Bold framed names — see the Pokémon page"],
+          ],
+        },
+      },
+      {
+        heading: "Why a lookalike is the ceiling",
+        paragraphs: [
+          "A named font is a file with licensed letterforms; Unicode styles are standard characters that render with whatever font each device owns. That's why the same 𝗯𝗼𝗹𝗱 text looks slightly different on your phone and your laptop — you sent characters, not drawings. For bios, usernames and captions that's exactly what you want: it survives copy and paste everywhere.",
+          "For design work — a poster, a logo, a thumbnail you export as an image — license the real font instead. Most of the fonts above are free to license: Cinzel, Anton, Permanent Marker and Inter are on Google Fonts; Calibri ships with Office; Canela is commercial.",
+        ],
+      },
+      {
+        heading: "Fast routes by look",
+        paragraphs: [
+          "Poster-weight titles: the [sans and serif bold pair](/bold-fonts/). Elegant editorial: [script](/cursive-fonts/) and the [elegant set](/elegant-font-generator/). Engraved classics: [gothic](/gothic-fonts/) and [medieval](/medieval-fonts/). Screen-icon homages like Stranger Things: the [dedicated generator](/stranger-things-font-generator/).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What font is used in movie posters like Gladiator?",
+        a: "That classical capitals look is Trajan (designed by Carol Twombly, 1989) and its free relative Cinzel — both all-capitals serifs descended from Roman inscriptions. The closest pasteable mood is small caps.",
+      },
+      {
+        q: "Is Calibri still the default Office font?",
+        a: "It was from 2007 until Microsoft began rolling a new default set (Aptos) in 2023. Either way, both are sans-serifs — Calibri remains on billions of documents.",
+      },
+      {
+        q: "Why do designers say Inter everywhere?",
+        a: "Inter is a free, screen-first sans designed for UI legibility, so it became the default in design tools and startups. Its pasteable cousin is plain small caps or monospace.",
+      },
+      {
+        q: "Can I download these fonts for free?",
+        a: "Several: Cinzel, Anton, Permanent Marker and Inter are open fonts on Google Fonts. Canela and ITC Benguiat are commercial licenses. Downloaded fonts change text only where you install and use them — they never travel with pasted text.",
+      },
+    ],
+    relatedTools: [
+      { href: "/stranger-things-font-generator/", title: "Stranger Things", description: "The Benguiat mood, pasteable." },
+      { href: "/bold-fonts/", title: "Bold generator", description: "Poster weight in characters." },
+      { href: "/cursive-fonts/", title: "Cursive generator", description: "Editorial script looks." },
+      { href: "/gothic-fonts/", title: "Gothic fonts", description: "Engraved and blackletter moods." },
+    ],
+    appearOn: ["stranger-things-font-generator", "bold-fonts", "cursive-fonts", "gothic-fonts", "elegant-font-generator", "medieval-fonts", "cool-font-generator"],
+  },
+  {
+    locale: "en",
+    slug: "yellow-font-tiktok",
+    navName: "Yellow font on TikTok",
+    h1: "What Does Yellow Font Mean on TikTok?",
+    title: "What Does Yellow Font Mean on TikTok? — Explained",
+    description:
+      "The yellow font meme on TikTok explained: what it signals, where it started, how creators color captions — and why you can't paste colored text anywhere.",
+    published: "2026-11-22",
+    updated: "2026-11-22",
+    intro: [
+      "On TikTok, yellow font means the caption is meant to read as sincere: creators color their on-screen text yellow to signal emotional honesty — real, introspective, unguarded thoughts. Half the time it's used straight; the other half it's used ironically, tagged \"yellow font btw\" under a joke.",
+      "This page covers what the signal is, where the trend came from, how creators actually make text yellow (it's a built-in tool, not an app), and why you can't paste yellow-colored text the way you paste fancy fonts.",
+    ],
+    sections: [
+      {
+        heading: "The meaning: yellow = sincere (and often ironic)",
+        paragraphs: [
+          "The convention is known as the yellow font theory: text rendered in yellow frames the caption as vulnerable and genuine — a confession, an unpopular opinion, something you'd only say honestly. It's a self-appointed label, not a platform feature: TikTok doesn't mark sincere posts, creators just pick the color.",
+          "Because the label is self-appointed, irony was inevitable. Parody creators attach yellow text to obviously unserious captions — \"yellow font btw\" became a punchline for fake sincerity. If you see yellow on a joke, that's the joke.",
+        ],
+      },
+      {
+        heading: "Where the trend started",
+        paragraphs: [
+          "Per Know Your Meme's entry on the trend, it grew out of late-2025 US TikTok: candid, confessional captions set in yellow went viral, parody accounts followed within weeks, and by December 2025 posts explicitly naming the \"yellow font theory\" were pulling multi-million view counts. The surge is why searches for \"what does yellow font mean on tiktok\" spiked through 2026.",
+          "Myths worth retiring: the trend has nothing to do with live-gift badges, TikTok Shop labels or personality-quiz color meanings — those explanations circulate but trace to no source.",
+        ],
+      },
+      {
+        heading: "How creators actually make text yellow",
+        paragraphs: [
+          "It's built in: when you add a text sticker on TikTok, the editor's color palette includes yellow — type the caption, tap the yellow swatch, post. That's the entire mechanism. Nothing is installed and no username setting is involved; the color lives in the sticker, not in your account.",
+          "For video captions burned into the edit, creators pick yellow in their editing app the same way — CapCut, the native editor and most alternatives all have the swatch.",
+        ],
+      },
+      {
+        heading: "Why you can't paste yellow text",
+        paragraphs: [
+          "Styled fonts work by swapping letters for styled characters — but no such thing exists for color: Unicode characters carry no color property at all. A caption in 𝐲𝐞𝐥𝐥𝐨𝐰 fancy letters is still white on your screen, because the app, not the character, decides the paint.",
+          "The pasteable workaround is emoji accents: 🟡💛✨ read as yellow anywhere and copy like any symbol — pair one with your bio or caption from the [symbol library](/symbols/) and the vibe carries, even where the color can't. For the words themselves, the [TikTok fonts page](/tiktok-fonts/) covers every style that does paste.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What does yellow font mean on TikTok?",
+        a: "By the yellow font theory convention, yellow captions signal sincerity — emotional, honest, introspective thoughts. It's frequently used ironically on jokes, usually tagged \"yellow font btw.\"",
+      },
+      {
+        q: "Who started the yellow font trend?",
+        a: "It emerged from late-2025 US TikTok, per Know Your Meme: candid yellow-caption posts went viral, parody accounts mocked the format within weeks, and December 2025 posts naming the \"theory\" hit millions of views.",
+      },
+      {
+        q: "How do I make my caption yellow?",
+        a: "Use TikTok's own text tool: add a text sticker, tap the yellow swatch in the color palette, and post. No app, no username setting — the color belongs to the text sticker.",
+      },
+      {
+        q: "Can I paste yellow text into my TikTok bio?",
+        a: "No — bios take characters, and characters carry no color. The workaround is yellow emoji accents (🟡💛) plus a styled font if you want extra personality; the text itself will render in the app's default color.",
+      },
+    ],
+    relatedTools: [
+      { href: "/tiktok-fonts/", title: "TikTok fonts", description: "Every style that pastes into names and bios." },
+      { href: "/symbols/", title: "Symbols to copy", description: "🟡💛✨ yellow accents that copy anywhere." },
+    ],
+    appearOn: ["tiktok-fonts", "symbols", "instagram-fonts", "blank-space"],
+  },
+  {
+    locale: "en",
+    slug: "dyslexia-font",
+    navName: "Dyslexia fonts",
+    h1: "Dyslexia Fonts: What the Evidence Actually Says",
+    title: "Dyslexia Fonts: What the Evidence Actually Says",
+    description:
+      "Do OpenDyslexic and Dyslexie help reading? What studies found, what guidance recommends instead, and why fancy text works against readability.",
+    published: "2026-11-22",
+    updated: "2026-11-22",
+    intro: [
+      "Fonts designed for dyslexic readers — OpenDyslexic, Dyslexie — keep trending in search, promising easier reading through heavier bottoms and wider letterforms. The honest summary of the research: the promises haven't held up in trials, and the tweaks that do help are simpler than a special font.",
+      "This page walks through what these fonts are, what studies actually found, what accessibility guidance recommends instead, and where decorative text fits in — mostly, it doesn't.",
+    ],
+    sections: [
+      {
+        heading: "The fonts people are searching for",
+        paragraphs: [
+          "OpenDyslexic is a free, open-licensed typeface released in 2011 by Abbie Gonzalez; Dyslexie is a commercial font from 2008 by Dutch designer Christian Boer, who has dyslexia. Both reshape letters — weighted bottoms, extra spacing, distinct forms — aiming to stop letters from rotating or blurring together.",
+          "They're well-made fonts with a huge user base, and trying them costs nothing (OpenDyslexic is free). The catch is what the trials found, not how they look.",
+        ],
+      },
+      {
+        heading: "What the studies found",
+        paragraphs: [
+          "Short version: no reliable reading benefit. An eye-tracking study by Rello and Baeza-Yates found OpenDyslexic did not significantly improve reading time or reduce fixations. A 2018 trial in Annals of Dyslexia titled its result plainly — \"Dyslexie font does not benefit reading in children with or without dyslexia\" — and found children actually preferred Arial; across studies, a reader's own preferred font tends to perform best.",
+          "Wikipedia's summary of the field is blunt: no research to date has found a statistically significant beneficial effect on reading for dyslexic readers from any font specifically designed for dyslexia. That doesn't make the fonts harmful — just not the lever people hope for.",
+        ],
+      },
+      {
+        heading: "What actually helps",
+        paragraphs: [
+          "The levers with evidence are typographic, not cosmetic: a 2020 Annals of Dyslexia study found letter and word spacing drives readability — spacing and size beat typeface choice. British Dyslexia Association style guidance, as widely cited, points to familiar sans-serif fonts like Arial, Verdana and Comic Sans.",
+          "So the practical recipe is plain: go bigger (larger text sizes), add breathing room (spacing, shorter lines), keep strong contrast, left-align text — and let each reader use whichever familiar font they prefer, since preference itself predicted the best results.",
+        ],
+      },
+      {
+        heading: "Where decorative text fits — mostly, it doesn't",
+        paragraphs: [
+          "Styled Unicode is the opposite of dyslexia-friendly text: unusual letterforms slow decoding for every reader, and screen readers spell styled characters out or skip them. Keep fancy text where it belongs — short names, bios, one-line captions — and never for anything a person needs to actually read.",
+          "The same honesty applies to size: shrunken styles like the tiny and small-caps looks are decoration for accents, not for messages. If you style anything, style a label — and leave the reading plain.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Do dyslexia fonts work?",
+        a: "Trials haven't found a reliable benefit: OpenDyslexic showed no significant improvement in eye-tracking studies, and a 2018 Annals of Dyslexia trial found Dyslexie did not benefit reading — participants preferred Arial. Spacing and size have better evidence than any typeface swap.",
+      },
+      {
+        q: "What font is best for dyslexic readers?",
+        a: "Familiar sans-serif fonts — Arial, Verdana, Comic Sans are the commonly cited picks in accessibility guidance — and, per the trials, whichever font the reader personally prefers performed best. There's no magic typeface.",
+      },
+      {
+        q: "What helps more than the font?",
+        a: "Bigger text, extra letter and word spacing, shorter lines, strong contrast and left alignment — the factors studies actually found driving readability, rather than the typeface itself.",
+      },
+      {
+        q: "Is fancy text bad for dyslexic readers?",
+        a: "It works against readability for everyone — unusual letterforms slow decoding, and screen readers handle styled characters poorly. Use styled text only for short decorative labels, and keep anything meant to be read in plain text.",
+      },
+    ],
+    relatedTools: [
+      { href: "/bold-fonts/", title: "Bold generator", description: "Weight, not typeface — the lever with evidence." },
+    ],
+    appearOn: ["bold-fonts", "small-fonts", "tiny-text-generator", "instagram-fonts"],
+  },
+
+  // 2026-11-24 新增:coquette/preppy 美学文字指南(blog-topics B9,coquette/preppy 各 50k)。
+  // 外部事实引 Wikipedia "Coquette aesthetic" 与 marksimonson.com 官方字体页;风格区分与 style-pages-migration-en.ts 两工具页一致。
+  {
+    locale: "en",
+    slug: "coquette-preppy-aesthetic-text",
+    navName: "Coquette & preppy text",
+    h1: "Coquette Fonts: What the Aesthetic Is, and What You're Actually Copying",
+    title: "Coquette & Preppy Fonts: What They Are, What to Copy",
+    description:
+      "What the coquette aesthetic is, why there is no official coquette font, the ribbon-and-heart character kit behind it, and how coquette differs from preppy.",
+    published: "2026-11-24",
+    updated: "2026-11-24",
+    intro: [
+      "Coquette is the bow-and-lace aesthetic that took over TikTok around 2021 — ribbons, pearls, soft pink, everything gently feminine. Search for a “coquette font” and you find two different products sold under one name: real font files to install, and copy-paste text where script letters get wrapped in ribbon bows like ୨୧ 𝓵𝓲𝓵𝓪 ୨୧. They are unrelated, and almost no page explains the difference.",
+      "This guide covers what the aesthetic is (with sources), the font question answered honestly, the character kit that makes the look, and how coquette differs from its neighbors preppy and cute — so you can pick the right one and paste it where it will actually survive.",
+    ],
+    heroImage: {
+      src: "/guides/coquette-vs.png",
+      alt: "The name Lila styled three ways: coquette script with ribbon bows, preppy small caps with a heart, and cute bubble capitals",
+      width: 1200,
+      height: 675,
+      caption: "One name, three aesthetics. Every character shown is plain Unicode — no font file involved.",
+    },
+    sections: [
+      {
+        heading: "What the coquette aesthetic actually is",
+        paragraphs: [
+          "Coquette (French for “flirtatious”) is a Gen-Z fashion and decor aesthetic built from sweet, romantic, deliberately girlish elements — lace, ruffles, pastel pink, and above all bows and ribbons. Per Wikipedia's overview, it grew out of early-2010s Tumblr and broke out on TikTok around 2021, drawing on Japanese Lolita fashion and mixing Victorian, Rococo and 1950s touches; Lana Del Rey, Bridgerton and the Barbie wave are its usual pop-culture anchors. Sister aesthetics include balletcore, cottagecore, soft girl and princesscore.",
+          "For text, that translates to one recipe: flowing script for the letters, exactly one ribbon-and-bow ornament for the frame. A name like Lila becomes ୨୧ 𝓵𝓲𝓵𝓪 ୨୧. One pair — not a stack: the bow is the tell, and the name should stay the point.",
+        ],
+      },
+      {
+        heading: "So what font does coquette use?",
+        paragraphs: [
+          "Honest answer, in two layers. There IS a typeface named Coquette — designed by Mark Simonson, released in 2001 and expanded in 2017, an upright script (its letterforms stand rather than fully connect, mixing French script proportion with geometric sans structure). It is a commercial font for design work, and it is what Canva templates and font-download sites usually mean.",
+          "What social media calls a “coquette font” is not that, and not any font: it is ordinary letters swapped for styled Unicode characters — bold script, with ribbon bows, hearts and flowers pasted around them. Unicode has no coquette style; generators just combine a script alphabet with bow symbols. That is why the text copies and pastes into Instagram and TikTok at all — a real installed font could never travel as text.",
+          "So the split is simple: making a graphic, invitation or Canva template → you want the actual Coquette (or a free script font) installed. Naming yourself or dressing up a bio → you want the copy-paste characters, and the [coquette font generator](/coquette-font-generator/) does exactly that in your browser.",
+        ],
+      },
+      {
+        heading: "The character kit behind the look",
+        paragraphs: [
+          "The coquette look is assembled from a small set of characters, all plain Unicode:",
+          "Two mechanics matter before you paste. First, every decoration is an extra character: Instagram display names run about 30 characters and Roblox display names about 20, and a name plus a bow pair fits — a name plus three ornament sets usually doesn't. Second, rare glyphs are where boxes come from: the bow digits and 𐙚 have patchy font coverage on older phones, so if a bow shows as □ on your reader's device, the heart and sparkle rows are the safe fallback — the [boxes guide](/learn/why-boxes-appear/) explains why this happens and how to test.",
+        ],
+        table: {
+          head: ["Character", "Name", "Role"],
+          rows: [
+            ["୨୧", "Ribbon-bow pair (Oriya digits)", "The coquette signature — one pair frames the name"],
+            ["౨ৎ", "Ribbon pair variant (Telugu digits)", "Softer single-bow look, popular on Pinterest"],
+            ["♡ / ✧", "Plain heart / four-pointed sparkle", "The preppy marks — one, never a row"],
+            ["𐙚", "Spy formula sign", "A newer heart-like flourish on TikTok"],
+            ["𝜗𝜚", "Mathematical script pair", "A delicate curly bracket frame"],
+            ["꒰꒱", "Vertical kana brackets", "Soft brackets, common in Japanese-influenced bios"],
+          ],
+        },
+      },
+      {
+        heading: "Coquette vs preppy vs cute: pick by the tell",
+        paragraphs: [
+          "They get searched interchangeably, but the three styles have distinct signatures, and each of our pages commits to one:",
+          "Composition advice is the same for all three, and it is where most bios go wrong: keep the base name to one short word, use exactly one ornament pair, and leave the @handle plain. If you want the small-caps preppy look, the [preppy font generator](/preppy-font-generator/) keeps decorations deliberately plain for exactly the Adopt Me name-length reason; for the bow look, the [coquette page](/coquette-font-generator/) wraps only the bold-script row, because the heavier script keeps letters like e, g and o in their proper shapes.",
+        ],
+        table: {
+          head: ["Style", "The look", "The signature ornament", "Where it lives"],
+          rows: [
+            ["Coquette", "Flowing script, romantic", "Ribbon-bow pair ୨୧", "Instagram names, TikTok, Pinterest-adjacent bios"],
+            ["Preppy", "Small caps, tidy, sporty-clean", "One plain heart ♡ or sparkle ✧", "Adopt Me display names, TikTok bios"],
+            ["Cute", "Round bubble letters", "None, or a small heart", "Friendly nicknames, chat displays"],
+          ],
+        },
+      },
+      {
+        heading: "Where the look survives",
+        paragraphs: [
+          "The platform rules are the usual ones: display names and bios take styled text; usernames and handles don't — Instagram, TikTok and Roblox all keep the handle to plain letters, digits and a few marks. Roblox deserves its own note since “preppy fonts for Adopt Me” is a real search: Adopt Me shows your Roblox display name (about 20 characters, changeable every 7 days per Roblox's support pages), and the username itself can't be styled at all. Paste the styled name into Roblox's own preview and confirm before saving — and keep a plain-text backup, both for accessibility and because game filters can reject emoji hearts first.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is dark coquette?",
+        a: "A moodier offshoot of the same aesthetic — black replaces pink, lace and bows stay. The character recipe is identical: script letters, one ornament pair, darker or sharper symbols if you want the edge.",
+      },
+      {
+        q: "Is there an official coquette font?",
+        a: "There is a commercial typeface named Coquette (Mark Simonson, 2001/2017), used in design tools. For Instagram, TikTok and game names there is no official font at all — the “coquette font” you copy is styled Unicode text, not an installed font.",
+      },
+      {
+        q: "Why does my bow show as a box?",
+        a: "The bow characters ୨୧ are digits borrowed from the Oriya script, and 𐙚 is rare — some phones lack the glyphs. Switch to ♡ or ✧, which ship almost everywhere; nothing was lost in the copy.",
+      },
+      {
+        q: "Can I put a coquette name in my username?",
+        a: "No. Handles on Instagram, TikTok and Roblox accept plain letters, digits, periods and underscores only. The styled name goes in the display name or bio, and you keep the handle plain so people can find you.",
+      },
+      {
+        q: "How do I get coquette fonts on Canva?",
+        a: "In Canva you want real fonts, not Unicode: search Coquette (the Mark Simonson face, if your plan includes it) or free delicate scripts and dainty serifs. That path makes graphics; only the Unicode route makes text that pastes into a bio.",
+      },
+      {
+        q: "Is coquette still popular, or should I use preppy?",
+        a: "Search interest in both has cooled from their 2023–2024 peaks, but both remain common on TikTok and in game names — and they read differently, so the choice is stylistic, not trend-chasing: bows for romantic, small caps with one heart for tidy.",
+      },
+    ],
+    relatedTools: [
+      { href: "/coquette-font-generator/", title: "Coquette generator", description: "Bold script with the ୨୧ ribbon-bow pair." },
+      { href: "/preppy-font-generator/", title: "Preppy generator", description: "Small caps with one tidy heart ♡." },
+      { href: "/symbols/", title: "Symbol library", description: "388 symbols — bows, hearts and sparkles included." },
+    ],
+    appearOn: ["coquette-font-generator", "preppy-font-generator", "cute-fonts", "heart-font-generator"],
   },
 ];

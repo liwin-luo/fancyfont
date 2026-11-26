@@ -1,0 +1,72 @@
+URL: /heart-font-generator
+TITLE: Heart Font Generator — Copy Paste Names with Hearts
+H1: Heart Font Generator
+---
+Home 
+ → Font styles 
+ → Heart 
+Heart Font Generator
+Script letters, then a heart ♡ on each side — the softest way to dress up a name. Type Love, Mia or Honey and every row rebuilds as you type; tap to copy the one that fits.
+ The heart rows wrap Unicode Bold Script, the heavier alphabet with real forms of e, g and o, so short names keep their lettershapes. A flower ✿ row is there when a heart feels too sweet, and the bubble and small-caps rows stay bare so the name itself stays readable.
+ Your text Love Lane 9 /120 characters 
+Search styles… 🔍 
+Emoji 
+ Cursive Letters only 
+ℓℴ𝓋ℯ ℓ𝒶𝓃ℯ
+Bold cursive Letters only 
+𝓛𝓸𝓿𝓮 𝓛𝓪𝓷𝓮
+Bubble Letters + digits 
+🅛🅞🅥🅔 🅛🅐🅝🅔
+Circled Letters + digits 
+Ⓛⓞⓥⓔ Ⓛⓐⓝⓔ
+Negative circled Letters + digits 
+⚠ Often renders as a colorful emoji.
+ 🅛🅞🅥🅔 🅛🅐🅝🅔
+Small caps Letters only 
+ʟᴏᴠᴇ ʟᴀɴᴇ
+Italic Letters only 
+𝐿𝑜𝑣𝑒 𝐿𝑎𝑛𝑒
+Sans italic Letters only 
+𝘓𝘰𝘷𝘦 𝘓𝘢𝘯𝘦
+Parenthesized Some characters 
+🄛⒪⒱⒠ 🄛⒜⒩⒠
+Spaced Any character 
+L o v e L a n e
+Decoration combos
+ Using “Love Lane” as the sample: the main style wrapped in each decoration pair. Copy, then swap in your own text.
+ Hearts
+ ♡ℓℴ𝓋ℯ ℓ𝒶𝓃ℯ♡
+ Structure : ♡ + … + ♡
+Flowers
+ ✿ℓℴ𝓋ℯ ℓ𝒶𝓃ℯ✿
+ Structure : ✿ + … + ✿
+How to use
+ 1 Type the name or short caption — a single word keeps the heart pair the focus.
+2 Compare the heart ♡ and flower ✿ rows with the bare script and bubble rows underneath.
+3 Copy a row and paste it into an Instagram display name, TikTok bio or Discord nickname.
+4 If a decoration shows as an empty box on your phone, copy the bare script row — same letters, nothing to break.
+One heart per side, then stop
+ Script and bold script convert A–Z and a–z; bubble converts letters and digits too, while small caps leaves a few letters unchanged. Digits, accented letters and emoji pass through untouched. Hearts and flowers are extra characters and count toward name-length limits.
+ One heart on bubble letters stays on the cute page, and one clean heart on small caps stays on the preppy page — this page keeps the flowing-script version. Best fit: Instagram and TikTok display names, bios, and Discord nicknames where one heart on each side is enough.
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ Instagram bio fonts
+ Three text zones with three personalities: the 30-character Name, the 150-character Bio, and captions. Where fancy fonts belong — and a bio layout that works.
+ Coquette & preppy text
+ What the coquette aesthetic is, why there is no official coquette font, the ribbon-and-heart character kit behind it, and how coquette differs from preppy.
+FAQ
+ Is a heart font a file I download? ＋ No. The result is Unicode characters, which is why it pastes into apps that only accept plain text. This site does not offer font files, and it does not draw the letters into a picture.
+ How is this different from the cute and preppy pages? ＋ Cute leads with bubble letters and one decoration; preppy is small caps with a clean heart. This page is flowing script with a heart ♡ or flower ✿ on each side.
+ Can I use a heart name as my Instagram username? ＋ No. Instagram usernames only allow letters, digits, periods and underscores. Paste the heart name into your display name or bio.
+ How many characters does a heart name use? ＋ Each heart adds one per side, on top of the letters. Instagram display names run about 30 characters and Discord nicknames about 32, so a short word plus one pair fits comfortably.
+ Do heart names work on TikTok? ＋ Yes — TikTok bios and display-style names accept the script letters and the hearts. Handles stay plain, and what the app finally accepts is up to the app, so paste a test before saving.
+ Can screen readers read heart text? ＋ Often not as the word you typed — styled Unicode may be spelled letter-by-letter or skipped. Keep a plain-text backup of the name and never put essential information in styled characters.
+Try another style
+ Cute
+ 🅒🅤🅣🅔 — soft, rounded letters like this for bios and nicknames. 180+ styles, live preview, one-tap copy. Free.
+ Coquette
+ Free coquette fancy-text letters with a ୨୧ ribbon bow. Copy and paste script text for Instagram names and Discord nicknames — not a font file to install.
+ Cursive
+ ℋℯ𝓁𝓁ℴ — turn plain letters into flowing cursive like this. 180+ styles, live preview, one-tap copy for IG, TikTok and game names. Free.
+ Aesthetic
+ ＡＥＳＴＨＥＴＩＣ fullwidth letters — the vaporwave fancy-text look — with ✧ ｡ﾟ heart combos. Live preview, one tap to copy for bios and captions.

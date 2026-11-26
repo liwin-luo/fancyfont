@@ -1,0 +1,56 @@
+URL: /pt-br/italic-text-generator
+TITLE: Gerador de texto itálico — serif e sans para copiar
+H1: Gerador de letras itálicas
+---
+Início 
+ → Estilos de letra 
+ → Itálico 
+Gerador de letras itálicas
+Texto elegante e inclinado para colar em bios, legendas e chats — onde os apps esqueceram de te dar um botão de itálico. Digite uma frase e os dois itálicos renderizam ao vivo; toque para copiar.
+ O estilo clássico vem da faixa Mathematical Italic do Unicode — incluindo o histórico ℎ para a letra h — e o sans vem da faixa Sans-Serif Italic, com uma inclinação mais limpa e moderna. Os dois convertem só letras: o Unicode não define dígitos itálicos, então os números mantêm a forma normal.
+ Seu texto Itálico 2026 12 /120 caracteres 
+Buscar estilos… 🔍 
+Itálico Só letras 
+𝐼𝑡á𝑙𝑖𝑐𝑜 2026
+Sans itálico Só letras 
+𝘐𝘵á𝘭𝘪𝘤𝘰 2026
+Negrito itálico Só letras 
+𝑰𝒕á𝒍𝒊𝒄𝒐 2026
+Sans negrito itálico Letras + números 
+𝙄𝙩á𝙡𝙞𝙘𝙤 𝟮𝟬𝟮𝟲
+Sublinhado Qualquer caractere 
+I̲t̲á̲l̲i̲c̲o̲ ̲2̲0̲2̲6̲
+Itálico sublinhado Só letras 
+𝐼̲𝑡̲á̲𝑙̲𝑖̲𝑐̲𝑜̲ ̲2̲0̲2̲6̲
+Versalete Só letras 
+ɪᴛáʟɪᴄᴏ 2026
+Espaçada Qualquer caractere 
+I t á l i c o 2 0 2 6
+Como usar
+ 1 Digite a palavra ou a linha que você quer inclinar — um título, uma frase de mood, uma expressão em outro idioma.
+2 Compare o itálico serif, que tem cara clássica e literária, com o sans itálico, mais limpo em tamanhos pequenos.
+3 Copie a que ganhar e cole numa bio, numa legenda ou num chat.
+4 Italice uma palavra ou uma linha, não a bio inteira — blocos longos de texto inclinado cansam na leitura e na escuta.
+Inclinação sem botão de formatação
+ Os dois estilos itálicos convertem só letras — dígitos, pontuação, emoji e outros alfabetos ficam exatamente como digitados. O negrito itálico soma peso à inclinação, e as combinações de itálico com sublinhado traçam a linha embaixo. Melhor encaixe: legendas literárias e bios de leitores, títulos destacados e frases em outros idiomas, e um acento suave dentro de bios simples.
+ O itálico Unicode é seguro em bios, nomes de exibição e mensagens nas grandes plataformas. Em apps que têm formatação própria — as mensagens do Discord, por exemplo — prefira o itálico nativo: renderiza com mais consistência e continua gentil com leitores de tela.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ O que são fontes Unicode?
+ Fontes fancy não são arquivos de fonte: são caracteres Unicode estilizados. O princípio, onde funcionam, onde falham e o que as torna diferentes.
+Perguntas frequentes
+ Por que meus números não mudaram? ＋ O Unicode não tem dígitos itálicos — só letras. Seus números ficam no estilo normal, o que geralmente combina bem com letras itálicas.
+ Qual itálico eu escolho? ＋ O serif tem cara clássica e literária; o sans fica mais limpo em tamanhos pequenos. Os dois copiam do mesmo jeito — teste os dois no seu texto.
+ Posso deixar a bio inteira do Instagram em itálico? ＋ Pode, mas não recomendamos: blocos longos de caracteres matemáticos ficam estranhos para tecnologias assistivas e cansam a leitura. Melhor itálico em uma palavra ou linha.
+ Texto itálico funciona no Instagram e no TikTok? ＋ Sim — bios, legendas e nomes de exibição nos dois aceitam as letras itálicas. @ e hashtags ficam simples: uma hashtag estilizada não é indexada nem clicável.
+ Texto itálico é seguro para leitores de tela? ＋ Alguns leitores soletram as letras matemáticas uma por uma ou as anunciam de forma estranha. Uma ou duas palavras, sem problema; um parágrafo inteiro de itálico Unicode é difícil de ouvir.
+ Por que a letra h parece diferente? ＋ O estilo clássico usa o histórico ℎ — o símbolo da constante de Planck — no lugar do h, e ele fica um pouco à parte do resto do alfabeto. É autêntico da faixa do Unicode, não uma falha.
+Teste outro estilo
+ Negrito
+ 𝐁𝐨𝐥𝐝 — texto grosso que sobrevive em qualquer app. 180+ estilos, copie num toque. Grátis.
+ Cursiva
+ ℋℯ𝓁𝓁ℴ — transforme texto em cursiva fluida como esta. 180+ estilos, prévia ao vivo, copie num toque. Grátis.
+ Versalete
+ Texto pequeno bonito: versalete, sobrescrito e subscrito renderizam ao digitar e copiam com um toque, discretos para bios e assinaturas.
+ Elegante
+ Cursiva elegante para copiar e colar, com uma coroa, uma flor-de-lis ⚜ ou um coração floral ❦. Para nomes, legendas e bios formais — grátis no navegador.

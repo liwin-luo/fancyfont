@@ -1,0 +1,41 @@
+URL: /learn/why-boxes-appear
+TITLE: Why Fancy Text Shows Boxes (□) — and How to Fix It
+H1: Why Fancy Text Shows Boxes (□) on Some Devices
+---
+Home 
+ → Guides 
+ → Why boxes appear 
+Why Fancy Text Shows Boxes (□) on Some Devices
+📦 
+Published 2026.11.07 · Updated 2026.11.07
+On this page
+ Missing glyph, not missing data 
+ High-risk vs low-risk styles 
+ The recovery order 
+ It looks fine on your screen, then arrives as a row of boxes □ on an older phone — the classic fancy-text failure. Boxes aren&#x27;t corruption and nothing was lost in copying: the other device simply has no drawing for that character.
+ This guide covers the mechanism, which styles are risky, which are near-bulletproof, and the recovery order.
+ Missing glyph, not missing data
+ To display a character, the device&#x27;s font library needs a drawing for it. Unicode catalogs tens of thousands of characters and no device ships drawings for all of them. The character arrived intact — the device just can&#x27;t paint it, so it draws a placeholder box saying “there&#x27;s a character here I can&#x27;t draw”.
+ That&#x27;s why boxes are always a receiver-side issue: you see it fine, they see boxes — your fonts cover it, theirs don&#x27;t.
+High-risk vs low-risk styles
+ ■ Exotic-script decorations: ꧁ ꧇ ᨳ from Javanese and Lontara — great gamer energy, high box rate on old devices. 
+ ■ Emoji-presentation characters: 🅱 ⚜ get forced into color emoji on some platforms, not what you designed. 
+ ■ Dense combining marks: zalgo stacks dozens of marks; old renderers choke. 
+ ■ Low-risk picks: fullwidth letters (a CJK staple), circled digits ①, and basic symbols ♡ ★ ✿ — near-universal coverage. 
+The recovery order
+ First swap the style — every intent has a safer twin (꧁꧂ → 『』, 🅱 → 𝗕). Then swap the symbol — exotic decorations → basic ♡ ★. Finally accept the limit — on a ten-year-old device anything fancy can fail, so keep important messages plain. 
+ The cheapest insurance: view your own post on a second device before you commit.
+FAQ
+ Can the other person copy the boxed text correctly? ＋ Yes — the box is only a display placeholder; the data is intact. Forwarded to a device with better fonts, it shows perfectly.
+ Is there a style that displays everywhere? ＋ Fullwidth letters, circled digits and basic symbols come close — but nothing is 100%. Choose with “works on almost everything” expectations.
+ Why do I see boxes while my friend sees the style? ＋ You are looking at the same characters, but your device&#x27;s fonts lack the glyph and your friend&#x27;s has it. The characters are identical — only the drawing differs.
+ Which styles are safest against boxes? ＋ Bold, italic, fullwidth, small caps and common symbols render almost everywhere. Exotic decorations from rare Unicode blocks are where boxes concentrate; every style card here carries a risk note.
+ Does updating my phone fix boxes? ＋ Sometimes — newer system fonts cover more Unicode. But the person receiving your text needs the newer fonts too, so for public names prefer the safest styles rather than hoping for updates.
+Try it yourself
+ Zalgo cleaner
+ Strip stacked marks from broken text.
+ Nickname decorator
+ Risk labels on every decoration.
+ Crazy
+ Open it and try it as you read.
+← Guides

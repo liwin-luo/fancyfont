@@ -1,0 +1,448 @@
+URL: /instagram-fonts
+TITLE: Instagram Font Generator — Name 30 & Bio 150
+H1: Instagram Font Generator
+---
+Home 
+ → By platform 
+ → Instagram fonts 
+Instagram Font Generator
+Instagram&#x27;s display name and bio both accept fancy Unicode characters — 𝓈𝓊𝓃𝓈ℯ𝓉 and ｖａｐｏｒｗａｖｅ are IG classics. Type below, preview live, tap to copy.
+ The boundary is your @username: letters, digits, dots and underscores only, fancy characters get rejected. Keep styles in the name and bio; handles and hashtags stay plain.
+ Instagram: limits & rules
+ Display name 30 characters, fancy symbols count in 
+ Bio 150 characters, supports line breaks & fancy characters 
+ @username Letters/digits/dots/underscores only — no fancy characters 
+😎
+ 𝓈𝓊𝓃𝓈ℯ𝓉
+ bios accept fancy text too ✨
+ Instagram
+✏️ Copy 
+Where it works — and where it doesn&#x27;t
+ ■ Display name: script, fullwidth and framed styles all work 
+ ■ Bio: fancy characters supported; combine with line breaks for layout 
+ ■ Stories/Reels text: uses the in-app font system — unrelated to character styles 
+ ■ Hashtags: fancy characters break tag matching — keep tags plain 
+Ready-made nickname examples
+ Copy as-is, or use them as templates for your own name.
+ 𝓈𝓊𝓃𝓈ℯ𝓉
+ ｖａｐｏｒｗａｖｅ
+ ୨୧melody୨୧
+ ⋆t_r_a_v_e_l⋆
+ ᴍɪʟᴋ ᴛᴇᴀ
+Your text sunset 6 /120 characters 
+Search styles… 🔍 
+Emoji 
+ Cursive Letters only 
+𝓈𝓊𝓃𝓈ℯ𝓉
+Bold Letters + digits 
+𝐬𝐮𝐧𝐬𝐞𝐭
+Fullwidth Letters + digits 
+ｓｕｎｓｅｔ
+Small caps Letters only 
+ꜱᴜɴꜱᴇᴛ
+Bubble Letters + digits 
+🅢🅤🅝🅢🅔🅣
+Circled Letters + digits 
+ⓢⓤⓝⓢⓔⓣ
+Monospace Letters + digits 
+𝚜𝚞𝚗𝚜𝚎𝚝
+Outline Letters + digits 
+𝕤𝕦𝕟𝕤𝕖𝕥
+Spaced Any character 
+s u n s e t
+Sans bold Letters + digits 
+𝘀𝘂𝗻𝘀𝗲𝘁
+Bold cursive Letters only 
+𝓼𝓾𝓷𝓼𝓮𝓽
+Gothic Letters only 
+𝔰𝔲𝔫𝔰𝔢𝔱
+Bold gothic Letters only 
+𝖘𝖚𝖓𝖘𝖊𝖙
+Italic Letters only 
+𝑠𝑢𝑛𝑠𝑒𝑡
+Bold italic Letters only 
+𝒔𝒖𝒏𝒔𝒆𝒕
+Sans italic Letters only 
+𝘴𝘶𝘯𝘴𝘦𝘵
+Sans bold italic Letters + digits 
+𝙨𝙪𝙣𝙨𝙚𝙩
+Superscript Some characters 
+ˢᵘⁿˢᵉᵗ
+Subscript Some characters 
+ₛᵤₙₛₑₜ
+Parenthesized Some characters 
+⒮⒰⒩⒮⒠⒯
+Squared Letters only 
+⚠ Often renders as a colorful emoji.
+ 🅂🅄🄽🅂🄴🅃
+Negative circled Letters + digits 
+⚠ Often renders as a colorful emoji.
+ 🅢🅤🅝🅢🅔🅣
+Negative squared Letters only 
+⚠ Often renders as a colorful emoji.
+ 🆂🆄🅽🆂🅴🆃
+Katakana (Romaji) Some characters 
+スンセト
+Korean jamo (looks-like) Some characters 
+ㅅㅜㄴㅅㅔㅌ
+Upside down Letters + digits 
+ʇǝsuns
+Strikethrough Any character 
+s̶u̶n̶s̶e̶t̶
+Underline Any character 
+s̲u̲n̲s̲e̲t̲
+Double underline Any character 
+s̳u̳n̳s̳e̳t̳
+Slashed Any character 
+s̸u̸n̸s̸e̸t̸
+Bold strikethrough Letters + digits 
+𝐬̶𝐮̶𝐧̶𝐬̶𝐞̶𝐭̶
+Bold underline Letters + digits 
+𝐬̲𝐮̲𝐧̲𝐬̲𝐞̲𝐭̲
+Italic underline Letters only 
+𝑠̲𝑢̲𝑛̲𝑠̲𝑒̲𝑡̲
+Glitch light Any character 
+⚠ Dense marks can confuse some apps and screen readers.
+ s̹ùn̹s̢͌e̽t̘
+Glitch medium Any character 
+⚠ Dense marks can confuse some apps and screen readers.
+ š̬ů͎ñ̢̃s̪̙͊̈́e̬̤͂̋t̠͊
+Glitch heavy Any character 
+⚠ Very heavy marks may break layout or copying in some apps.
+ s̫̼̤̦̆̆̀u̼̹̩̽̈́̓n͎͉̋̾̂s̺̖̺̈̓e̪̘̽͋ẗ͎̰̦́̃
+Cursive Strikethrough Letters only 
+𝓈̶𝓊̶𝓃̶𝓈̶ℯ̶𝓉̶
+Cursive Underline Letters only 
+𝓈̲𝓊̲𝓃̲𝓈̲ℯ̲𝓉̲
+Cursive Double underline Letters only 
+𝓈̳𝓊̳𝓃̳𝓈̳ℯ̳𝓉̳
+Cursive Slashed Letters only 
+𝓈̷𝓊̷𝓃̷𝓈̷ℯ̷𝓉̷
+Cursive Spaced Letters only 
+𝓈 𝓊 𝓃 𝓈 ℯ 𝓉
+Cursive Glitch Letters only 
+⚠ Dense marks can confuse some apps and screen readers.
+ 𝓈̓𝓊̈𝓃𝓈̭ℯ𝓉̦̈́
+Bold cursive Strikethrough Letters only 
+𝓼̶𝓾̶𝓷̶𝓼̶𝓮̶𝓽̶
+Bold cursive Underline Letters only 
+𝓼̲𝓾̲𝓷̲𝓼̲𝓮̲𝓽̲
+Gothic Strikethrough Letters only 
+𝔰̶𝔲̶𝔫̶𝔰̶𝔢̶𝔱̶
+Gothic Underline Letters only 
+𝔰̲𝔲̲𝔫̲𝔰̲𝔢̲𝔱̲
+Gothic Slashed Letters only 
+𝔰̷𝔲̷𝔫̷𝔰̷𝔢̷𝔱̷
+Gothic Spaced Letters only 
+𝔰 𝔲 𝔫 𝔰 𝔢 𝔱
+Gothic Glitch Letters only 
+⚠ Dense marks can confuse some apps and screen readers.
+ 𝔰̓𝔲̈𝔫𝔰̭𝔢𝔱̦̈́
+Gothic Double underline Letters only 
+𝔰̳𝔲̳𝔫̳𝔰̳𝔢̳𝔱̳
+Bold gothic Strikethrough Letters only 
+𝖘̶𝖚̶𝖓̶𝖘̶𝖊̶𝖙̶
+Bold gothic Underline Letters only 
+𝖘̲𝖚̲𝖓̲𝖘̲𝖊̲𝖙̲
+Bold Spaced Letters + digits 
+𝐬 𝐮 𝐧 𝐬 𝐞 𝐭
+Italic Strikethrough Letters only 
+𝑠̶𝑢̶𝑛̶𝑠̶𝑒̶𝑡̶
+Italic Spaced Letters only 
+𝑠 𝑢 𝑛 𝑠 𝑒 𝑡
+Bold Overline Letters + digits 
+𝐬̅𝐮̅𝐧̅𝐬̅𝐞̅𝐭̅
+Italic Glitch Letters only 
+⚠ Dense marks can confuse some apps and screen readers.
+ 𝑠̓𝑢̈𝑛𝑠̭𝑒𝑡̦̈́
+Bold Double underline Letters + digits 
+𝐬̳𝐮̳𝐧̳𝐬̳𝐞̳𝐭̳
+Bold Glitch Letters + digits 
+⚠ Dense marks can confuse some apps and screen readers.
+ 𝐬̓𝐮̈𝐧𝐬̭𝐞𝐭̦̈́
+Sans bold Strikethrough Letters + digits 
+𝘀̶𝘂̶𝗻̶𝘀̶𝗲̶𝘁̶
+Sans bold Underline Letters + digits 
+𝘀̲𝘂̲𝗻̲𝘀̲𝗲̲𝘁̲
+Sans bold Spaced Letters + digits 
+𝘀 𝘂 𝗻 𝘀 𝗲 𝘁
+Sans bold Glitch Letters + digits 
+⚠ Dense marks can confuse some apps and screen readers.
+ 𝘀̓𝘂̈𝗻𝘀̭𝗲𝘁̦̈́
+Outline Strikethrough Letters + digits 
+𝕤̶𝕦̶𝕟̶𝕤̶𝕖̶𝕥̶
+Small caps Strikethrough Letters only 
+ꜱ̶ᴜ̶ɴ̶ꜱ̶ᴇ̶ᴛ̶
+Small caps Underline Letters only 
+ꜱ̲ᴜ̲ɴ̲ꜱ̲ᴇ̲ᴛ̲
+Small caps Spaced Letters only 
+ꜱ ᴜ ɴ ꜱ ᴇ ᴛ
+Small caps Glitch Letters only 
+⚠ Dense marks can confuse some apps and screen readers.
+ ꜱ̼ᴜ̫ɴ̢͌ꜱ̂ᴇ̼ᴛ͎̄
+Superscript Spaced Some characters 
+ˢ ᵘ ⁿ ˢ ᵉ ᵗ
+Subscript Spaced Some characters 
+ₛ ᵤ ₙ ₛ ₑ ₜ
+Superscript Underline Some characters 
+ˢ̲ᵘ̲ⁿ̲ˢ̲ᵉ̲ᵗ̲
+Circled Strikethrough Letters + digits 
+ⓢ̶ⓤ̶ⓝ̶ⓢ̶ⓔ̶ⓣ̶
+Circled Spaced Letters + digits 
+ⓢ ⓤ ⓝ ⓢ ⓔ ⓣ
+Squared Spaced Letters only 
+🅂 🅄 🄽 🅂 🄴 🅃
+Negative circled Strikethrough Letters + digits 
+🅢̶🅤̶🅝̶🅢̶🅔̶🅣̶
+Fullwidth Strikethrough Letters + digits 
+ｓ̶ｕ̶ｎ̶ｓ̶ｅ̶ｔ̶
+Fullwidth Underline Letters + digits 
+ｓ̲ｕ̲ｎ̲ｓ̲ｅ̲ｔ̲
+Fullwidth Double underline Letters + digits 
+ｓ̳ｕ̳ｎ̳ｓ̳ｅ̳ｔ̳
+Fullwidth Slashed Letters + digits 
+ｓ̷ｕ̷ｎ̷ｓ̷ｅ̷ｔ̷
+Fullwidth Glitch Letters + digits 
+⚠ Dense marks can confuse some apps and screen readers.
+ ｓ̹̾ｕ̰̄ｎ̂ｓ̘ｅ̌ｔ͌
+Spaced Strikethrough Any character 
+s̶ ̶u̶ ̶n̶ ̶s̶ ̶e̶ ̶t̶
+Spaced Underline Any character 
+s̲ ̲u̲ ̲n̲ ̲s̲ ̲e̲ ̲t̲
+Spaced Glitch Any character 
+⚠ Dense marks can confuse some apps and screen readers.
+ s̹ ̙́ũ ̡ň ͅs̥ ̹͋e ̼t̩
+Upside down Strikethrough Letters + digits 
+ʇ̶ǝ̶s̶u̶n̶s̶
+Upside down Underline Letters + digits 
+ʇ̲ǝ̲s̲u̲n̲s̲
+Upside down Double underline Letters + digits 
+ʇ̳ǝ̳s̳u̳n̳s̳
+Upside down Slashed Letters + digits 
+ʇ̷ǝ̷s̷u̷n̷s̷
+Upside down Spaced Letters + digits 
+ʇ ǝ s u n s
+Upside down Glitch Letters + digits 
+⚠ Dense marks can confuse some apps and screen readers.
+ ʇ̊ǝs̩̃u͍ňs̺
+Upside down Overline Letters + digits 
+ʇ̅ǝ̅s̅u̅n̅s̅
+Reversed Any character 
+tesnus
+Reversed Spaced Any character 
+t e s n u s
+Bold cursive Slashed Letters only 
+𝓼̷𝓾̷𝓷̷𝓼̷𝓮̷𝓽̷
+Bold cursive Spaced Letters only 
+𝓼 𝓾 𝓷 𝓼 𝓮 𝓽
+Bold cursive Glitch Letters only 
+⚠ 密集符号可能让部分应用和屏幕阅读器困惑。
+ 𝓼̓𝓾̈𝓷𝓼̭𝓮𝓽̦̈́
+Bold cursive Double underline Letters only 
+𝓼̳𝓾̳𝓷̳𝓼̳𝓮̳𝓽̳
+Bold cursive Overline Letters only 
+𝓼̅𝓾̅𝓷̅𝓼̅𝓮̅𝓽̅
+Cursive Overline Letters only 
+𝓈̅𝓊̅𝓃̅𝓈̅ℯ̅𝓉̅
+Cursive Halo Letters only 
+𝓈̊𝓊̊𝓃̊𝓈̊ℯ̊𝓉̊
+Cursive Wavy Letters only 
+𝓈̴𝓊̴𝓃̴𝓈̴ℯ̴𝓉̴
+Cursive Dotted Letters only 
+𝓈̇𝓊̇𝓃̇𝓈̇ℯ̇𝓉̇
+Cursive Arrow Letters only 
+𝓈⃗𝓊⃗𝓃⃗𝓈⃗ℯ⃗𝓉⃗
+Gothic Overline Letters only 
+𝔰̅𝔲̅𝔫̅𝔰̅𝔢̅𝔱̅
+Gothic Halo Letters only 
+𝔰̊𝔲̊𝔫̊𝔰̊𝔢̊𝔱̊
+Gothic Wavy Letters only 
+𝔰̴𝔲̴𝔫̴𝔰̴𝔢̴𝔱̴
+Gothic Dotted Letters only 
+𝔰̇𝔲̇𝔫̇𝔰̇𝔢̇𝔱̇
+Gothic Arrow Letters only 
+𝔰⃗𝔲⃗𝔫⃗𝔰⃗𝔢⃗𝔱⃗
+Bold gothic Slashed Letters only 
+𝖘̷𝖚̷𝖓̷𝖘̷𝖊̷𝖙̷
+Bold gothic Spaced Letters only 
+𝖘 𝖚 𝖓 𝖘 𝖊 𝖙
+Bold gothic Glitch Letters only 
+⚠ 密集符号可能让部分应用和屏幕阅读器困惑。
+ 𝖘̓𝖚̈𝖓𝖘̭𝖊𝖙̦̈́
+Bold gothic Double underline Letters only 
+𝖘̳𝖚̳𝖓̳𝖘̳𝖊̳𝖙̳
+Bold gothic Overline Letters only 
+𝖘̅𝖚̅𝖓̅𝖘̅𝖊̅𝖙̅
+Bold Halo Letters + digits 
+𝐬̊𝐮̊𝐧̊𝐬̊𝐞̊𝐭̊
+Bold Wavy Letters + digits 
+𝐬̴𝐮̴𝐧̴𝐬̴𝐞̴𝐭̴
+Bold Dotted Letters + digits 
+𝐬̇𝐮̇𝐧̇𝐬̇𝐞̇𝐭̇
+Bold Slashed Letters + digits 
+𝐬̷𝐮̷𝐧̷𝐬̷𝐞̷𝐭̷
+Italic Double underline Letters only 
+𝑠̳𝑢̳𝑛̳𝑠̳𝑒̳𝑡̳
+Italic Overline Letters only 
+𝑠̅𝑢̅𝑛̅𝑠̅𝑒̅𝑡̅
+Italic Halo Letters only 
+𝑠̊𝑢̊𝑛̊𝑠̊𝑒̊𝑡̊
+Italic Slashed Letters only 
+𝑠̷𝑢̷𝑛̷𝑠̷𝑒̷𝑡̷
+Bold italic Strikethrough Letters only 
+𝒔̶𝒖̶𝒏̶𝒔̶𝒆̶𝒕̶
+Bold italic Underline Letters only 
+𝒔̲𝒖̲𝒏̲𝒔̲𝒆̲𝒕̲
+Sans bold Slashed Letters + digits 
+𝘀̷𝘂̷𝗻̷𝘀̷𝗲̷𝘁̷
+Sans bold Overline Letters + digits 
+𝘀̅𝘂̅𝗻̅𝘀̅𝗲̅𝘁̅
+Sans bold Halo Letters + digits 
+𝘀̊𝘂̊𝗻̊𝘀̊𝗲̊𝘁̊
+Sans bold Wavy Letters + digits 
+𝘀̴𝘂̴𝗻̴𝘀̴𝗲̴𝘁̴
+Sans bold Dotted Letters + digits 
+𝘀̇𝘂̇𝗻̇𝘀̇𝗲̇𝘁̇
+Sans bold Double underline Letters + digits 
+𝘀̳𝘂̳𝗻̳𝘀̳𝗲̳𝘁̳
+Outline Underline Letters + digits 
+𝕤̲𝕦̲𝕟̲𝕤̲𝕖̲𝕥̲
+Outline Slashed Letters + digits 
+𝕤̷𝕦̷𝕟̷𝕤̷𝕖̷𝕥̷
+Outline Spaced Letters + digits 
+𝕤 𝕦 𝕟 𝕤 𝕖 𝕥
+Monospace Strikethrough Letters + digits 
+𝚜̶𝚞̶𝚗̶𝚜̶𝚎̶𝚝̶
+Small caps Slashed Letters only 
+ꜱ̷ᴜ̷ɴ̷ꜱ̷ᴇ̷ᴛ̷
+Small caps Overline Letters only 
+ꜱ̅ᴜ̅ɴ̅ꜱ̅ᴇ̅ᴛ̅
+Small caps Halo Letters only 
+ꜱ̊ᴜ̊ɴ̊ꜱ̊ᴇ̊ᴛ̊
+Small caps Wavy Letters only 
+ꜱ̴ᴜ̴ɴ̴ꜱ̴ᴇ̴ᴛ̴
+Small caps Dotted Letters only 
+ꜱ̇ᴜ̇ɴ̇ꜱ̇ᴇ̇ᴛ̇
+Small caps Double underline Letters only 
+ꜱ̳ᴜ̳ɴ̳ꜱ̳ᴇ̳ᴛ̳
+Superscript Strikethrough Some characters 
+ˢ̶ᵘ̶ⁿ̶ˢ̶ᵉ̶ᵗ̶
+Subscript Strikethrough Some characters 
+ₛ̶ᵤ̶ₙ̶ₛ̶ₑ̶ₜ̶
+Superscript Slashed Some characters 
+ˢ̷ᵘ̷ⁿ̷ˢ̷ᵉ̷ᵗ̷
+Small caps Arrow Letters only 
+ꜱ⃗ᴜ⃗ɴ⃗ꜱ⃗ᴇ⃗ᴛ⃗
+Negative squared Strikethrough Letters only 
+🆂̶🆄̶🅽̶🆂̶🅴̶🆃̶
+Negative squared Spaced Letters only 
+🆂 🆄 🅽 🆂 🅴 🆃
+Parenthesized Spaced Some characters 
+⒮ ⒰ ⒩ ⒮ ⒠ ⒯
+Bubble Spaced Letters + digits 
+🅢 🅤 🅝 🅢 🅔 🅣
+Bubble Strikethrough Letters + digits 
+🅢̶🅤̶🅝̶🅢̶🅔̶🅣̶
+Squared Strikethrough Letters only 
+🅂̶🅄̶🄽̶🅂̶🄴̶🅃̶
+Circled Underline Letters + digits 
+ⓢ̲ⓤ̲ⓝ̲ⓢ̲ⓔ̲ⓣ̲
+Circled Overline Letters + digits 
+ⓢ̅ⓤ̅ⓝ̅ⓢ̅ⓔ̅ⓣ̅
+Circled Wavy Letters + digits 
+ⓢ̴ⓤ̴ⓝ̴ⓢ̴ⓔ̴ⓣ̴
+Negative circled Underline Letters + digits 
+🅢̲🅤̲🅝̲🅢̲🅔̲🅣̲
+Fullwidth Overline Letters + digits 
+ｓ̅ｕ̅ｎ̅ｓ̅ｅ̅ｔ̅
+Fullwidth Halo Letters + digits 
+ｓ̊ｕ̊ｎ̊ｓ̊ｅ̊ｔ̊
+Fullwidth Wavy Letters + digits 
+ｓ̴ｕ̴ｎ̴ｓ̴ｅ̴ｔ̴
+Fullwidth Dotted Letters + digits 
+ｓ̇ｕ̇ｎ̇ｓ̇ｅ̇ｔ̇
+Fullwidth Arrow Letters + digits 
+ｓ⃗ｕ⃗ｎ⃗ｓ⃗ｅ⃗ｔ⃗
+Spaced Slashed Any character 
+s̷ ̷u̷ ̷n̷ ̷s̷ ̷e̷ ̷t̷
+Spaced Double underline Any character 
+s̳ ̳u̳ ̳n̳ ̳s̳ ̳e̳ ̳t̳
+Spaced Overline Any character 
+s̅ ̅u̅ ̅n̅ ̅s̅ ̅e̅ ̅t̅
+Spaced Halo Any character 
+s̊ ̊ů ̊n̊ ̊s̊ ̊e̊ ̊t̊
+Spaced Wavy Any character 
+s̴ ̴u̴ ̴n̴ ̴s̴ ̴e̴ ̴t̴
+Reversed Strikethrough Any character 
+t̶e̶s̶n̶u̶s̶
+Reversed Underline Any character 
+t̲e̲s̲n̲u̲s̲
+Reversed Double underline Any character 
+t̳e̳s̳n̳u̳s̳
+Reversed Slashed Any character 
+t̷e̷s̷n̷u̷s̷
+Reversed Glitch Any character 
+⚠ 密集符号可能让部分应用和屏幕阅读器困惑。
+ ṯe̫s̩̃n̹u͌s̺
+Reversed Halo Any character 
+t̊e̊s̊n̊ůs̊
+Upside down Halo Letters + digits 
+ʇ̊ǝ̊s̊ůn̊s̊
+Upside down Wavy Letters + digits 
+ʇ̴ǝ̴s̴u̴n̴s̴
+Upside down Dotted Letters + digits 
+ʇ̇ǝ̇ṡu̇ṅṡ
+Upside down Arrow Letters + digits 
+ʇ⃗ǝ⃗s⃗u⃗n⃗s⃗
+Overline Any character 
+s̅u̅n̅s̅e̅t̅
+Double overline Any character 
+s̿u̿n̿s̿e̿t̿
+Dotted Any character 
+ṡu̇ṅṡėṫ
+Halo Any character 
+s̊ůn̊s̊e̊t̊
+Wavy Any character 
+s̴u̴n̴s̴e̴t̴
+Arrow Any character 
+s⃗u⃗n⃗s⃗e⃗t⃗
+Crossed underline Any character 
+s̶̲u̶̲n̶̲s̶̲e̶̲t̶̲
+Wavy underline Any character 
+s̰ṵn̰s̰ḛt̰
+Dotted under Any character 
+ṣụṇṣẹṭ
+X-marked Any character 
+s̽u̽n̽s̽e̽t̽
+How to use
+ 1 Open Instagram → Edit profile → Name or Bio.
+2 Generate candidates here — script and fullwidth are the IG classics.
+3 Paste and check the 30/150 character counters.
+4 After saving, search for yourself once — keep a plain version in the bio for lookup.
+Related guides
+ Name length limits
+ Nickname and bio character limits for Instagram, TikTok, Discord, WhatsApp, Roblox and shooters — how fancy characters count, and what to do at the limit.
+ Fancy text in usernames
+ Usernames, display names and bios follow three different rulebooks. Per-field and per-platform verdicts for IG, TikTok, Discord, WhatsApp, Roblox and shooters.
+ Instagram bio fonts
+ Three text zones with three personalities: the 30-character Name, the 150-character Bio, and captions. Where fancy fonts belong — and a bio layout that works.
+ Fonts on iPhone
+ iOS has no system-wide font switch — what you can change (text size, bold, per-app fonts), what font apps really do, and where fancy text works.
+ Yellow font on TikTok
+ The yellow font meme on TikTok explained: what it signals, where it started, how creators color captions — and why you can&#x27;t paste colored text anywhere.
+ Dyslexia fonts
+ Do OpenDyslexic and Dyslexie help reading? What studies found, what guidance recommends instead, and why fancy text works against readability.
+Related tools
+ X (Twitter)
+ Fonts for Twitter and X: style your display name (50 characters) and bio (160) with real Unicode, preview live, copy in one tap. The @handle stays plain.
+ Coquette
+ Free coquette fancy-text letters with a ୨୧ ribbon bow. Copy and paste script text for Instagram names and Discord nicknames — not a font file to install.
+ Christmas
+ Merry Christmas fonts you can copy and paste — festive scripts, gothic lettering, snowflake decorations and ready-made greetings for bios and captions.
+Instagram FAQ
+ Name vs username — what&#x27;s the difference? ＋ The @username is your login and lookup ID, plain characters only. The Name is the display line, 30 characters with fancy styles allowed. Fancy fonts apply to Name and Bio only.
+ Does strikethrough work in the bio? ＋ The characters paste fine, but IG&#x27;s rendering can misalign combining marks. For bio layout prefer whole-glyph styles like script and fullwidth.
+ Does a fancy name affect tagging? ＋ No — @mentions match the @username, which is unaffected by a styled display name.
+ Do fancy characters use up my 30/150 character limits faster? ＋ Mostly no — script, bold and fullwidth letters count one each, same as ordinary letters. A few heavy symbols can count as display width 2, so check IG&#x27;s own counter after pasting.
+ Do fancy fonts work in Stories or Reels? ＋ Not as character styles — Stories and Reels text uses Instagram&#x27;s in-app font menu, which is separate from what you paste. Fancy Unicode belongs in your Name and Bio; in Stories, pick from the built-in styles.
+ Is this Instagram font tool free? ＋ Yes — free, no sign-up, and nothing installed or connected to your account. You copy the characters here and paste them into Instagram yourself.

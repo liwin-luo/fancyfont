@@ -17,16 +17,34 @@ const NEIGHBORS: Record<string, readonly string[]> = {
   "elegant-font-generator": ["signature-font-generator"],
   "small-fonts": ["superscript-subscript-generator"],
   "tiny-text-generator": ["superscript-subscript-generator"],
-  "instagram-fonts": ["twitter-fonts"],
-  "game-name-generator": ["minecraft-fonts", "berry-avenue-fonts"],
+  "instagram-fonts": ["twitter-fonts", "coquette-font-generator", "christmas-fonts"],
+  "game-name-generator": ["minecraft-fonts", "berry-avenue-fonts", "pokemon-fonts"],
   "roblox-name-generator": ["berry-avenue-fonts", "adopt-me-fonts"],
   "adopt-me-fonts": ["berry-avenue-fonts", "coquette-font-generator"],
   "coquette-font-generator": ["berry-avenue-fonts"],
   "berry-avenue-fonts": ["roblox-name-generator", "adopt-me-fonts", "coquette-font-generator"],
   "twitter-fonts": ["instagram-fonts"],
-  "minecraft-fonts": ["game-name-generator"],
+  "minecraft-fonts": ["game-name-generator", "pokemon-fonts"],
   "signature-font-generator": ["cursive-fonts"],
   "superscript-subscript-generator": ["tiny-text-generator", "small-fonts"],
+  // 涨势词新页(2026-11):新页 ↔ 伞页双向入口。
+  "upside-down-text": ["stranger-things-font-generator"],
+  "zalgo-text": ["horror-font-generator"],
+  "stranger-things-font-generator": ["upside-down-text", "zalgo-text", "gothic-fonts"],
+  "horror-font-generator": ["zalgo-text", "gothic-fonts"],
+  "pokemon-fonts": ["game-name-generator", "minecraft-fonts"],
+  // 核心页 → 增长新页反向入口(2026-11-26 破孤岛):此前 13 个新页只在未收录页之间互链,
+  // 从大概率已入库的核心页拿不到权重。入口保持主题相关,每页 ≤3 条。
+  // christmas-fonts 是季节性入口,1 月中可评估撤下。
+  "tiktok-fonts": ["stranger-things-font-generator", "upside-down-text"],
+  "gothic-fonts": ["horror-font-generator", "zalgo-text"],
+  "cute-fonts": ["coquette-font-generator", "berry-avenue-fonts"],
+  "aesthetic-fonts": ["coquette-font-generator"],
+  "whatsapp-fonts": ["upside-down-text"],
+  // 游戏名家族补口:cod/pubg/fortnite 此前零入口。
+  "cod-name-generator": ["game-name-generator", "fortnite-name-generator"],
+  "pubg-name-generator": ["game-name-generator", "fortnite-name-generator"],
+  "fortnite-name-generator": ["game-name-generator", "cod-name-generator"],
 };
 
 function linkFor(locale: Locale, slug: string): ContextLink | undefined {

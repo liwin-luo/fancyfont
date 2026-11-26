@@ -45,13 +45,17 @@ async function copyToClipboard(text: string): Promise<boolean> {
 export function FancyTextTool({
   locale,
   styleIds,
+  featuredIds,
   placeholder,
   showCjk = false,
   showCategories = true,
   showLatin = true,
+  emojiDecorations,
 }: {
   locale: Locale;
   styleIds: TextStyleId[];
+  /** 页面精选样式:默认(折叠态)网格只渲染这些,全目录靠"展开"按钮/分类/搜索。 */
+  featuredIds?: TextStyleId[];
   placeholder: string;
   /** 同时渲染中文装饰网格(花式昵称页/部分平台页)。 */
   showCjk?: boolean;
@@ -59,6 +63,8 @@ export function FancyTextTool({
   showCategories?: boolean;
   /** 渲染英文样式卡片(纯中文装饰页可关)。 */
   showLatin?: boolean;
+  /** 可选 emoji 装饰档位:选中后所有样式预览与复制产物首尾包同一 emoji(场景页用)。 */
+  emojiDecorations?: string[];
 }) {
   const ui = getUi(locale);
   const meta = getStyleMeta(locale);
@@ -68,6 +74,7 @@ export function FancyTextTool({
   const [query, setQuery] = useState("");
   const [infoId, setInfoId] = useState<TextStyleId | null>(null);
   const [copied, setCopied] = useState<string | null>(null);
+  const [emoji, setEmoji] = useState<string | null>(null);
   const favorites = useLocalList("fontdrafts:favorites", 50);
   const recents = useLocalList("fontdrafts:recent", 10);
 
@@ -103,10 +110,31 @@ export function FancyTextTool({
     });
   }, [input, styleIds, showLatin, queryLower, meta.names]);
 
-  const latinResults = useMemo(
-    () => (category === "all" ? wantedAll : wantedAll.filter((r) => r.category === category)),
-    [wantedAll, category],
+  /** emoji 装饰档:统一在这里包首尾,展示/复制/收藏/详情弹窗共享同一产物。 */
+  const decorate = useMemo(
+    () => (rows: ConvertedText[]) =>
+      emoji ? rows.map((r) => ({ ...r, text: `${emoji}${r.text}${emoji}` })) : rows,
+    [emoji],
   );
+
+  const latinResults = useMemo(
+    () => decorate(category === "all" ? wantedAll : wantedAll.filter((r) => r.category === category)),
+    [wantedAll, category, decorate],
+  );
+
+  /** 折叠态首屏:仅页面精选样式。搜索/选分类/点展开都进入全目录。 */
+  const [expanded, setExpanded] = useState(false);
+  const featuredRows = useMemo(() => {
+    if (!showLatin || !featuredIds?.length) return [];
+    const all = convertAll(input);
+    return decorate(
+      featuredIds
+        .map((id) => all.find((r) => r.id === id))
+        .filter((r): r is (typeof all)[number] => Boolean(r)),
+    );
+  }, [featuredIds, input, showLatin, decorate]);
+  const collapsed = !expanded && !queryLower && category === "all" && featuredRows.length > 0;
+  const gridRows = collapsed ? featuredRows : latinResults;
 
   const cjkResults = useMemo(() => {
     if (!showCjk) return [];
@@ -252,10 +280,31 @@ export function FancyTextTool({
         </div>
       ) : null}
 
+      {/* emoji 装饰档:选中后每个样式预览与复制产物首尾包同一 emoji */}
+      {emojiDecorations?.length ? (
+        <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
+          <span className="text-xs font-bold text-ink-soft">{ui.tool.emojiDecor}</span>
+          {emojiDecorations.map((e) => (
+            <button
+              key={e}
+              type="button"
+              onClick={() => setEmoji((current) => (current === e ? null : e))}
+              aria-pressed={emoji === e}
+              aria-label={`${ui.tool.emojiDecor}: ${e}`}
+              className={`rounded-lg border-2 border-ink px-2.5 py-1 text-sm leading-none ${
+                emoji === e ? "bg-pop-yellow" : "bg-surface"
+              }`}
+            >
+              {e}
+            </button>
+          ))}
+        </div>
+      ) : null}
+
       {/* 样式网格 */}
       {tab === "styles" ? (
         <div className="pop-scroll mt-4 grid gap-3 md:grid-cols-2">
-          {latinResults.map((result) => (
+          {gridRows.map((result) => (
             <StyleCard
               key={result.id}
               result={result}
@@ -268,6 +317,17 @@ export function FancyTextTool({
               onInfo={() => setInfoId(result.id)}
             />
           ))}
+          {collapsed ? (
+            <div className="md:col-span-2">
+              <button
+                type="button"
+                onClick={() => setExpanded(true)}
+                className="card-pop w-full px-4 py-3 text-sm font-black transition-all duration-100 hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-pop-sm"
+              >
+                {ui.tool.showAll.replace("{n}", String(wantedAll.length))}
+              </button>
+            </div>
+          ) : null}
           {cjkResults.length > 0 ? (
             <div className="md:col-span-2">
               <h3 className="mt-6 flex items-center gap-2 text-lg font-black">
@@ -305,6 +365,7 @@ export function FancyTextTool({
           removeAria={ui.tool.removeAria}
           onCopy={(text) => handleCopy(text, text)}
           removeItem={favorites.remove}
+          editLabel={ui.tool.edit}
         />
       ) : null}
 
@@ -321,6 +382,7 @@ export function FancyTextTool({
           removeItem={recents.remove}
           clear={recents.clear}
           clearLabel={ui.tool.clear}
+          editLabel={ui.tool.edit}
         />
       ) : null}
 
@@ -328,7 +390,7 @@ export function FancyTextTool({
       {infoId ? (
         <InfoDialog
           locale={locale}
-          result={wantedAll.find((r) => r.id === infoId) ?? null}
+          result={latinResults.find((r) => r.id === infoId) ?? wantedAll.find((r) => r.id === infoId) ?? null}
           onClose={() => setInfoId(null)}
         />
       ) : null}
@@ -516,6 +578,7 @@ function SavedList({
   removeItem,
   clear,
   clearLabel,
+  editLabel,
 }: {
   items: string[];
   copied: string | null;
@@ -527,6 +590,8 @@ function SavedList({
   removeItem: (text: string) => void;
   clear?: () => void;
   clearLabel?: string;
+  /** 提供时每项显示"编辑"入口:带文本跳到混排编辑器。 */
+  editLabel?: string;
 }) {
   if (items.length === 0) {
     return <p className="mt-6 text-sm text-ink-soft">{emptyText}</p>;
@@ -551,6 +616,14 @@ function SavedList({
             >
               {copied === text ? copiedLabel : copyLabel}
             </button>
+            {editLabel ? (
+              <a
+                href={`/fancy-text-editor/?text=${encodeURIComponent(text)}`}
+                className="shrink-0 rounded-lg border-2 border-ink bg-surface px-3 py-1.5 text-xs font-black hover:bg-pop-yellow"
+              >
+                {editLabel}
+              </a>
+            ) : null}
             <button
               type="button"
               onClick={() => removeItem(text)}

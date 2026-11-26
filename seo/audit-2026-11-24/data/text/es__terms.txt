@@ -1,0 +1,17 @@
+URL: /es/terms
+TITLE: Términos — FancyFont
+H1: Términos de uso
+---
+Inicio 
+ → Términos 
+ Términos de uso
+ Última actualización: 2026-11-18. Al usar FancyFont aceptas los términos siguientes.
+ Qué es este servicio
+ Una herramienta gratuita de conversión de texto Unicode, entregada «tal cual», sin garantía de comerciabilidad ni de aptitud para un fin en particular. La salida son caracteres de texto ordinarios: no reclamamos derechos sobre ella ni hacemos promesas sobre cómo la muestre cualquier plataforma o dispositivo.
+Independencia
+ Este sitio no está afiliado a, respaldado por ni conectado con ninguna plataforma, juego o app mencionada en él. Los nombres y las marcas pertenecen a sus respectivos dueños y aparecen solo como contexto de compatibilidad.
+Tus responsabilidades
+ El uso de la salida debe seguir los términos de la plataforma de destino y tu ley local. Usar caracteres con estilo para suplantar personas o autoridades, evadir filtros de contenido o tapar datos de pago o verificación está prohibido y corre por tu cuenta.
+ Las reglas de compatibilidad las fijan las plataformas y cambian sin previo aviso; los valores «aproximados» de este sitio son solo referencia.
+Limitación de responsabilidad
+ Hasta el máximo que permita la ley, no somos responsables de ninguna pérdida directa o indirecta derivada del uso o la imposibilidad de uso de este servicio. Los cambios a estos términos actualizan la fecha de esta página.

@@ -28,6 +28,14 @@ export interface StylePageCopy {
   copyGroups?: { heading: string; note?: string; groups: { label?: string; items: string[] }[] }[];
   steps: string[];
   about: { heading: string; paragraphs: string[] };
+  /** 风格限定扩展段(如 "Blurred text" / "Save as image"),可选;渲染在 about 之后。 */
+  extraSections?: {
+    heading: string;
+    paragraphs: string[];
+    links?: { slug: string; label: string }[];
+    /** 现成成品一键复制示例(引擎产出的真实样式文本),渲染在段落之后。 */
+    examples?: string[];
+  }[];
   faq: { q: string; a: string }[];
 }
 
@@ -41,10 +49,14 @@ export interface WrapperRow {
 export interface StylePageDef {
   slug: string;
   styleIds: TextStyleId[];
+  /** 精选样式(featured 置顶、未补全目录),网格折叠态首屏用。 */
+  featuredStyleIds?: TextStyleId[];
   /** 各语言生成器默认示例文本。 */
   placeholder: Record<Locale, string>;
   /** 在主样式输出上再套一层的装饰组合,渲染成"装饰组合"网格。 */
   wrapperRows?: WrapperRow[];
+  /** 生成器 emoji 装饰档位:选中后所有样式预览与复制产物首尾包同一 emoji。 */
+  emojiDecorations?: string[];
   /** 额外渲染 CJK 装饰网格(仅中文站的花式昵称页)。 */
   extraCjk?: boolean;
   /** 额外渲染乱码清洗器(乱码页用)。 */
@@ -59,7 +71,9 @@ export interface StylePageDef {
 const SHARED: Omit<StylePageDef, "copy">[] = [
   {
     slug: "cursive-fonts",
-    styleIds: ["script", "boldScript", "italic", "boldItalic", "sansItalic", "smallCaps", "spaced", "circled", "parenthesized", "fullwidth"],
+    emojiDecorations: ["✨", "🌸", "💌"],
+    // 手写体主题:italic/sansItalic 让位给 italic-text-generator,补 script 邻近样式。
+    styleIds: ["script", "boldScript", "boldItalic", "sansBoldItalic", "smallCaps", "spaced", "circled", "parenthesized", "fullwidth", "bubble"],
     placeholder: { de: "Hallo FancyFonts", en: "Hello FancyFonts", "zh-cn": "Hello FancyFonts", es: "Hola FancyFonts", "pt-br": "Olá FancyFonts" },
     wrapperRows: [
       { left: "♡", right: "♡", label: "hearts" },
@@ -76,6 +90,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "gothic-fonts",
+    emojiDecorations: ["🖤", "🕯️", "🥀"],
     styleIds: ["fraktur", "boldFraktur", "doubleStruck", "bold", "boldStrike", "slash", "zalgoLight", "monospace", "boldUnderline", "negativeCircled"],
     placeholder: { de: "Dunkler Ritter", en: "Dark Knight", "zh-cn": "Dark Knight", es: "Caballero", "pt-br": "Cavaleiro" },
     wrapperRows: [
@@ -86,12 +101,14 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "small-fonts",
-    styleIds: ["smallCaps", "superscript", "subscript", "spaced", "monospace", "circled", "parenthesized", "sansItalic", "fullwidth", "bubble"],
+    // 小字主题:superscript/subscript 让位给 tiny-text-generator,收窄避免三页族同构。
+    styleIds: ["smallCaps", "spaced", "monospace", "circled", "parenthesized", "fullwidth"],
     placeholder: { de: "Kapitälchen", en: "Small Caps", "zh-cn": "Small Caps", es: "Letras", "pt-br": "Letras" },
     related: ["bold-fonts", "fancy-numbers", "decorated-nicknames", "tiny-text-generator"],
   },
   {
     slug: "aesthetic-fonts",
+    emojiDecorations: ["✨", "🌙", "💫"],
     styleIds: ["fullwidth", "spaced", "circled", "squared", "parenthesized", "smallCaps", "bubble", "monospace", "upsideDown", "script"],
     placeholder: { de: "Ästhetisch", en: "Aesthetic", "zh-cn": "Aesthetic", es: "Estética", "pt-br": "Estético" },
     wrapperRows: [
@@ -103,6 +120,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "cute-fonts",
+    emojiDecorations: ["🎀", "✨", "🌸"],
     styleIds: ["bubble", "script", "boldScript", "circled", "parenthesized", "smallCaps", "squared", "italic", "spaced", "superscript"],
     placeholder: { de: "Süß", en: "Sweetie", "zh-cn": "Sweetie", es: "Dulce", "pt-br": "Doce" },
     wrapperRows: [
@@ -115,6 +133,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "bubble-fonts",
+    emojiDecorations: ["🫧", "💭", "✨"],
     styleIds: ["bubble", "circled", "parenthesized", "squared", "negativeCircled", "negativeSquared", "bold", "script", "fullwidth", "monospace"],
     placeholder: { de: "Blase", en: "Bubble", "zh-cn": "Bubble", es: "Burbuja", "pt-br": "Bolha" },
     related: ["cute-fonts", "fancy-numbers", "upside-down-text", "heart-font-generator"],
@@ -133,6 +152,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "zalgo-text",
+    emojiDecorations: ["👻", "👁️", "🖤"],
     styleIds: ["zalgoLight", "zalgoMedium", "zalgoHeavy", "upsideDown", "slash", "strike", "boldStrike", "fraktur", "bold", "spaced"],
     cleaner: true,
     placeholder: { de: "Verflucht", en: "Cursed", "zh-cn": "Cursed", es: "Maldito", "pt-br": "Amaldiçoado" },
@@ -140,6 +160,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "decorated-nicknames",
+    emojiDecorations: ["⭐", "💫", "✨"],
     styleIds: [],
     extraCjk: true,
     placeholder: { de: "Traum", en: "Breeze", "zh-cn": "清风徐来", es: "Brisa", "pt-br": "Brisa" },
@@ -154,6 +175,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   // ── 迁移落地页:slug 与旧站一致(保护已收录 URL),文案首版仅英文。──
   {
     slug: "cool-font-generator",
+    emojiDecorations: ["🔥", "⚡", "💥"],
     styleIds: ["bold", "sansBold", "sansBoldItalic", "monospace", "doubleStruck", "smallCaps", "squared", "fullwidth", "spaced", "strike"],
     placeholder: { de: "Cooler Name 2026", en: "Cool Name 2026", "zh-cn": "Cool Name 2026", es: "Nombre 2026", "pt-br": "Nombre 2026" },
     wrapperRows: [
@@ -165,6 +187,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "elegant-font-generator",
+    emojiDecorations: ["✨", "🥂", "🌙"],
     styleIds: ["script", "boldScript", "italic", "boldItalic", "sansItalic", "sansBoldItalic", "smallCaps", "circled", "parenthesized", "spaced"],
     placeholder: { de: "Elegant", en: "Elegant", "zh-cn": "Elegant", es: "Elegante", "pt-br": "Elegante" },
     wrapperRows: [
@@ -175,6 +198,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "dark-font-generator",
+    emojiDecorations: ["🖤", "🌑", "🦇"],
     styleIds: ["fraktur", "boldFraktur", "bold", "boldStrike", "slash", "doubleStruck", "monospace", "zalgoLight", "negativeCircled", "boldUnderline"],
     placeholder: { de: "Dunkel", en: "Dark Knight", "zh-cn": "Dark Knight", es: "Oscuridad", "pt-br": "Sombrio" },
     wrapperRows: [
@@ -185,6 +209,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "heart-font-generator",
+    emojiDecorations: ["❤️", "💖", "💕"],
     styleIds: ["script", "boldScript", "bubble", "circled", "negativeCircled", "smallCaps", "italic", "sansItalic", "parenthesized", "spaced"],
     placeholder: { de: "Liebe", en: "Love Lane", "zh-cn": "Love Lane", es: "Amor", "pt-br": "Amor" },
     wrapperRows: [
@@ -195,6 +220,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "coquette-font-generator",
+    emojiDecorations: ["🎀", "💌", "🌷"],
     styleIds: ["script", "boldScript", "italic", "smallCaps", "bubble", "circled", "parenthesized", "spaced", "sansItalic", "sansBoldItalic"],
     placeholder: { de: "Coquette", en: "Coquette", "zh-cn": "Coquette", es: "Coqueta", "pt-br": "Coquette" },
     wrapperRows: [
@@ -207,6 +233,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "chicano-font-generator",
+    emojiDecorations: ["🌹", "🕯️", "⛓️"],
     styleIds: ["fraktur", "boldFraktur", "boldScript", "script", "bold", "boldUnderline", "slash", "monospace", "negativeCircled", "smallCaps"],
     placeholder: { de: "Chicano Style", en: "Chicano Style", "zh-cn": "Chicano Style", es: "Estilo Chicano", "pt-br": "Estilo Chicano" },
     wrapperRows: [
@@ -217,6 +244,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "preppy-font-generator",
+    emojiDecorations: ["🐬", "💗", "✨"],
     styleIds: ["smallCaps", "script", "boldScript", "bubble", "circled", "spaced", "italic", "parenthesized", "sansItalic", "fullwidth"],
     placeholder: { de: "Preppy", en: "Preppy", "zh-cn": "Preppy", es: "Preppy", "pt-br": "Preppy" },
     wrapperRows: [
@@ -228,6 +256,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "crazy-font-generator",
+    emojiDecorations: ["🤪", "🌀", "⚡"],
     styleIds: ["zalgoLight", "zalgoMedium", "zalgoHeavy", "upsideDown", "fraktur", "slash", "strike", "spaced", "negativeSquared", "boldItalic"],
     placeholder: { de: "Cr@zy", en: "Cr@zy", "zh-cn": "Cr@zy", es: "Locura", "pt-br": "Loucura" },
     wrapperRows: [
@@ -238,7 +267,8 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "italic-text-generator",
-    styleIds: ["italic", "sansItalic", "boldItalic", "sansBoldItalic", "script", "boldScript", "underline", "italicUnderline", "smallCaps", "spaced"],
+    // 斜体主题:script/boldScript 归 cursive-fonts,此处专注 italic 族。
+    styleIds: ["italic", "sansItalic", "boldItalic", "sansBoldItalic", "underline", "italicUnderline", "smallCaps", "spaced"],
     placeholder: { de: "Kursiv 2026", en: "Italic 2026", "zh-cn": "Italic 2026", es: "Itálica 2026", "pt-br": "Itálico 2026" },
     related: ["bold-fonts", "cursive-fonts", "small-fonts", "elegant-font-generator"],
   },
@@ -251,7 +281,8 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   // ── 缺口新页(content-gaps.md P0,50k+ 需求族):首版仅英文。──
   {
     slug: "superscript-subscript-generator",
-    styleIds: ["superscript", "subscript", "smallCaps", "spaced", "monospace", "circled", "parenthesized", "bubble", "fullwidth", "italic"],
+    // 上下标窄意图:装饰性样式让位给 tiny-text-generator(伞页)。
+    styleIds: ["superscript", "subscript", "smallCaps", "spaced", "monospace"],
     placeholder: { de: "x2 hoch", en: "x2 notes", "zh-cn": "x2 notes", es: "x2 notas", "pt-br": "x2 notas" },
     related: ["small-fonts", "tiny-text-generator", "fancy-numbers", "bold-fonts"],
   },
@@ -263,6 +294,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "nickname-generator",
+    emojiDecorations: ["🔥", "⭐", "✨"],
     styleIds: ["script", "boldScript", "smallCaps", "bold", "sansBold", "spaced", "bubble", "circled", "fullwidth", "italic"],
     placeholder: { de: "Dein Nick", en: "YourNick", "zh-cn": "你的昵称", es: "TuNick", "pt-br": "SeuNick" },
     wrapperRows: [
@@ -274,6 +306,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "medieval-fonts",
+    emojiDecorations: ["🏰", "⚔️", "🛡️"],
     styleIds: ["fraktur", "boldFraktur", "boldFrakturSpaced", "frakturUnderline", "frakturDoubleUnderline", "boldFrakturStrike", "frakturHalo", "frakturWavy", "frakturArrow", "frakturOverline"],
     placeholder: { de: "Camelot", en: "Camelot", "zh-cn": "Camelot", es: "Camelot", "pt-br": "Camelot" },
     wrapperRows: [
@@ -284,6 +317,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "japanese-font-generator",
+    emojiDecorations: ["🌸", "🍡", "⛩️"],
     styleIds: ["katakanaRomaji", "fullwidth", "spaced", "smallCaps", "bubble", "circled", "monospace", "script", "sansBold", "italic"],
     placeholder: { de: "Sakura", en: "Sakura", "zh-cn": "Sakura", es: "Sakura", "pt-br": "Sakura" },
     wrapperRows: [
@@ -294,6 +328,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   },
   {
     slug: "korean-font-generator",
+    emojiDecorations: ["💜", "🐰", "✨"],
     styleIds: ["koreanJamo", "smallCaps", "bold", "circled", "fullwidth", "spaced", "monospace", "bubble", "sansItalic", "script"],
     placeholder: { de: "Sarang", en: "Sarang", "zh-cn": "Sarang", es: "Sarang", "pt-br": "Sarang" },
     wrapperRows: [
@@ -301,6 +336,45 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
       { left: "♡", right: "♡", label: "hearts" },
     ],
     related: ["japanese-font-generator", "nickname-generator", "aesthetic-fonts", "small-fonts"],
+  },
+  {
+    // 圣诞场景专页:节日祝福的样式子集 + 装饰组合;首版仅英文(季节窗口)。
+    slug: "christmas-fonts",
+    styleIds: ["script", "boldScript", "boldItalic", "sansBoldItalic", "fraktur", "boldFraktur", "doubleStruck", "circled", "fullwidth", "bubble", "smallCaps", "spaced"],
+    placeholder: { de: "Frohe Weihnachten", en: "Merry Christmas", "zh-cn": "圣诞快乐", es: "Feliz Navidad", "pt-br": "Feliz Natal" },
+    wrapperRows: [
+      { left: "❄", right: "❄", label: "snowflake" },
+      { left: "🎄", right: "🎄", label: "christmasTree" },
+      { left: "✧", right: "✧", label: "sparkleBorder" },
+    ],
+    emojiDecorations: ["🎄", "❄️", "✨"],
+    related: ["cursive-fonts", "gothic-fonts", "aesthetic-fonts", "elegant-font-generator"],
+  },
+  // ── 涨势词专页(rising-searches 2026-11):首版仅英文。──
+  {
+    slug: "stranger-things-font-generator",
+    emojiDecorations: ["📺", "🎃", "⚡"],
+    // 怪奇物语主题:倒置(upside down)为主视觉,配暗黑/复古邻近样式。
+    styleIds: ["upsideDown", "spaced", "fraktur", "boldFraktur", "smallCaps", "monospace", "strike", "slash", "circled", "fullwidth"],
+    placeholder: { de: "Upside Down", en: "Upside Down", "zh-cn": "Upside Down", es: "Upside Down", "pt-br": "Upside Down" },
+    wrapperRows: [
+      { left: "｡ﾟ", right: "ﾟ｡", label: "haze" },
+      { left: "『", right: "』", label: "softBrackets" },
+    ],
+    related: ["upside-down-text", "zalgo-text", "gothic-fonts", "horror-font-generator"],
+  },
+  {
+    slug: "horror-font-generator",
+    emojiDecorations: ["💀", "🕷️", "🖤"],
+    // 恐怖主题:zalgo 三档为主,配 fraktur/黑块;挂乱码清洗器(玩完可洗回正常)。
+    styleIds: ["zalgoLight", "zalgoMedium", "zalgoHeavy", "fraktur", "boldFraktur", "upsideDown", "slash", "boldStrike", "negativeCircled", "negativeSquared"],
+    cleaner: true,
+    placeholder: { de: "Grusel", en: "Don't Look", "zh-cn": "Don't Look", es: "Terror", "pt-br": "Terror" },
+    wrapperRows: [
+      { left: "☠ ", right: " ☠", label: "skull" },
+      { left: "⚔ ", right: " ⚔", label: "blades" },
+    ],
+    related: ["zalgo-text", "gothic-fonts", "dark-font-generator", "stranger-things-font-generator"],
   },
 ];
 
@@ -344,6 +418,7 @@ const STYLE_THEMES: Record<string, NonNullable<StylePageDef["theme"]>> = {
   "medieval-fonts": { band: "bg-pop-orange/15", motif: "gothic" },
   "japanese-font-generator": { band: "bg-pop-yellow/15", motif: "vapor" },
   "korean-font-generator": { band: "bg-pop-green/15", motif: "cute" },
+  "christmas-fonts": { band: "bg-pop-green/10", motif: "script" },
 };
 
 /** 页面生成器 = 精选样式置顶 + 其余全目录补齐:分类筛选下每类都有足量卡片。 */
@@ -354,6 +429,8 @@ export function fullCatalog(featured: TextStyleId[]): TextStyleId[] {
 
 export const stylePages: StylePageDef[] = SHARED.map((def) => ({
   ...def,
+  /** 页面精选样式(未做全目录补齐):供网格折叠态首屏渲染。 */
+  featuredStyleIds: def.styleIds,
   styleIds: def.extraCjk ? def.styleIds : fullCatalog(def.styleIds),
   theme: STYLE_THEMES[def.slug],
   copy: COPIES[def.slug] ?? {},

@@ -1,0 +1,79 @@
+URL: /cool-font-generator
+TITLE: Cool Font Generator — Lightning, Stars & Bold Names
+H1: Cool Font Generator
+---
+Home 
+ → Font styles 
+ → Cool 
+Cool Font Generator
+Type a name and the cool versions build as you type: heavy bold letters, a quieter small-caps line, and decorated rows that add lightning ⚡, the star-wing ★彡 or 『』 brackets. Tap a card to copy — no font files, no sign-up, and everything runs in your browser.
+ The heavy line is Unicode Mathematical Bold, so the weight is baked into the characters themselves and survives any paste. People arrive here searching for stylish text or a clan tag — it is the same look: bold letters dressed with a symbol pair, not a separate alphabet.
+ Your text Cool Name 2026 14 /120 characters 
+Search styles… 🔍 
+Emoji 
+ Bold Letters + digits 
+𝐂𝐨𝐨𝐥 𝐍𝐚𝐦𝐞 𝟐𝟎𝟐𝟔
+Sans bold Letters + digits 
+𝗖𝗼𝗼𝗹 𝗡𝗮𝗺𝗲 𝟮𝟬𝟮𝟲
+Sans bold italic Letters + digits 
+𝘾𝙤𝙤𝙡 𝙉𝙖𝙢𝙚 𝟮𝟬𝟮𝟲
+Monospace Letters + digits 
+𝙲𝚘𝚘𝚕 𝙽𝚊𝚖𝚎 𝟸𝟶𝟸𝟼
+Outline Letters + digits 
+ℂ𝕠𝕠𝕝 ℕ𝕒𝕞𝕖 𝟚𝟘𝟚𝟞
+Small caps Letters only 
+ᴄᴏᴏʟ ɴᴀᴍᴇ 2026
+Squared Letters only 
+⚠ Often renders as a colorful emoji.
+ 🄲🄾🄾🄻 🄽🄰🄼🄴 2026
+Fullwidth Letters + digits 
+Ｃｏｏｌ　Ｎａｍｅ　２０２６
+Spaced Any character 
+C o o l N a m e 2 0 2 6
+Strikethrough Any character 
+C̶o̶o̶l̶ ̶N̶a̶m̶e̶ ̶2̶0̶2̶6̶
+Decoration combos
+ Using “Cool Name 2026” as the sample: the main style wrapped in each decoration pair. Copy, then swap in your own text.
+ Sparkles
+ ⚡ 𝐂𝐨𝐨𝐥 𝐍𝐚𝐦𝐞 𝟐𝟎𝟐𝟔 ⚡
+ Structure : ⚡ + … + ⚡
+Blades
+ ★彡 𝐂𝐨𝐨𝐥 𝐍𝐚𝐦𝐞 𝟐𝟎𝟐𝟔 彡★
+ Structure : ★彡 + … + 彡★
+Soft brackets
+ 『𝐂𝐨𝐨𝐥 𝐍𝐚𝐦𝐞 𝟐𝟎𝟐𝟔』
+ Structure : 『 + … + 』
+How to use
+ 1 Type your name or tag — a single word reads heavier than a long one.
+2 Compare the bare bold line with the lightning, star-wing and bracket rows; small caps is the quiet fallback.
+3 Copy the winner and paste it into a Discord display name, a bio or a game tag.
+4 Check the app&#x27;s own preview: ASCII-only game fields strip bold Unicode, and the symbols are the first thing older phones drop.
+What makes a name read cool
+ Bold converts letters and digits; small caps covers most letters and leaves a few unchanged where Unicode has no small-cap form. The lightning, stars and brackets are extra characters wrapped around the bold row, and they count toward whatever length limit your target field enforces.
+ This page builds one decorated name — the loudest look in the generator. If a symbol disappears in an app&#x27;s preview, the bare bold row always copies cleanly, which is why every cool name should have a plain version on hand.
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ What are Unicode fonts?
+ Fancy fonts aren&#x27;t font files — they&#x27;re styled Unicode characters. The principle behind them, where they work, where they fail, and what makes them differ.
+ Best fancy font generator
+ What separates a good fancy font generator from a bad one: style depth, live preview, safety, extras and cost — a checklist you can apply to any tool.
+ Fonts on iPhone
+ iOS has no system-wide font switch — what you can change (text size, bold, per-app fonts), what font apps really do, and where fancy text works.
+ Famous font lookalikes
+ Cinzel, Canela, Anton, Permanent Marker, Calibri, Inter and more — what each famous font is, where you&#x27;ve seen it, and the closest Unicode you can paste.
+FAQ
+ Are cool letters the same as cool fonts? ＋ Yes — cool letters, cool fonts and cool text all describe the same thing: bold or small-caps Unicode letters dressed with stars, wings or brackets. Type above, pick a look and copy it.
+ What does stylish text mean here? ＋ The same decorated bold names. Stylish, on this page, is the lightning, star-wing and bracket rows — not a separate alphabet.
+ Will a clan tag fit a game username? ＋ Often the symbol is the part that gets rejected. If the wings or lightning disappear in the game&#x27;s preview, use the plain bold row — it passes wherever the game takes normal letters.
+ How long can a cool name be? ＋ Watch the field: Discord nicknames run about 32 characters and Instagram display names about 30, and every decoration counts as one. A short word plus a single symbol pair fits with room to spare.
+ Is bold Unicode safe for screen readers? ＋ Some screen readers announce the mathematical letters letter-by-letter or spell them oddly. Fine for a name or a single word; keep sentences in plain text.
+ Does cool text work on Instagram and TikTok? ＋ Yes — bios, captions and display names take the bold letters on modern phones. Handles stay plain: Instagram usernames only allow letters, digits, periods and underscores.
+Try another style
+ Bold
+ 𝐁𝐨𝐥𝐝 — thick, readable text that survives every app. 180+ styles, live preview, one-tap copy for names, bios and titles. Free.
+ Aesthetic
+ ＡＥＳＴＨＥＴＩＣ fullwidth letters — the vaporwave fancy-text look — with ✧ ｡ﾟ heart combos. Live preview, one tap to copy for bios and captions.
+ Numbers
+ Turn digits into ① 𝟙 ➊ — six fancy digit families for dates, door numbers and IDs. Honest coverage notes; copy in one tap.
+ Dark
+ Dark fancy-text generator for copy-and-paste names: blackletter with a skull ☠ or crossed blades ⚔. For dark bios and emo names — not a font download.

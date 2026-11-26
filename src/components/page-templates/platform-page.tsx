@@ -71,6 +71,7 @@ export function PlatformPageTemplate({ locale, page }: { locale: Locale; page: P
         bandClass={page.theme?.band}
         motif={page.theme?.motif}
         artSrc={page.theme?.art}
+        artAlt={`${c.h1} — platform preview`}
         glyphs={[c.examples[0] ?? ""]}
       >
         <h1 className="text-2xl leading-tight font-black sm:text-4xl">{c.h1}</h1>
@@ -144,6 +145,7 @@ export function PlatformPageTemplate({ locale, page }: { locale: Locale; page: P
           styleIds={page.styleIds[locale] ?? []}
           placeholder={placeholder}
           showCjk={page.cjkFirst?.[locale] ?? false}
+          emojiDecorations={page.emojiDecorations}
         />
       </section>
 
@@ -153,6 +155,35 @@ export function PlatformPageTemplate({ locale, page }: { locale: Locale; page: P
         </h2>
         <Steps items={c.steps} />
       </section>
+
+      {(c.extraSections ?? []).length > 0
+        ? c.extraSections!.map((section) => (
+            <section key={section.heading} aria-labelledby={`extra-${section.heading.slice(0, 12).replace(/\s+/g, "-").toLowerCase()}`} className="mt-10">
+              <h2
+                id={`extra-${section.heading.slice(0, 12).replace(/\s+/g, "-").toLowerCase()}`}
+                className="text-xl font-black"
+              >
+                {section.heading}
+              </h2>
+              <div className="mt-3 space-y-3 text-sm leading-relaxed text-ink-soft">
+                {section.paragraphs.map((paragraph) => (
+                  <p key={paragraph.slice(0, 24)}>{paragraph}</p>
+                ))}
+              </div>
+              {section.links?.length ? (
+                <ul className="mt-3 flex flex-wrap gap-2 text-sm font-bold">
+                  {section.links.map((link) => (
+                    <li key={link.slug}>
+                      <a href={lp(link.slug)} className="hover:underline">
+                        {link.label} →
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+            </section>
+          ))
+        : null}
 
       {guides.length > 0 ? (
         <RelatedTools

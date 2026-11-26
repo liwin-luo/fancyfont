@@ -1,0 +1,60 @@
+URL: /pt-br/tiny-text-generator
+TITLE: Gerador de letras pequenas — sobrescrito e subscrito
+H1: Gerador de letras pequenas
+---
+Início 
+ → Estilos de letra 
+ → Pequenas 
+Gerador de letras pequenas
+Encolha suas palavras até o tamanho de um sussurro. O sobrescrito flutua o texto acima da linha; o subscrito afunda abaixo. Os dois copiam como texto simples, direto para bios, notas de rodapé e comentários discretos.
+ O texto tiny usa letras modificadoras em sobrescrito e subscrito do Unicode — os mesmos caracteres de marcadores de rodapé e fórmulas químicas. É o estilo mais parcial do site: quase todas as minúsculas convertem, mas algumas não têm forma tiny nenhuma, e as honestas ficam no tamanho normal.
+ Seu texto Textinho 8 /120 caracteres 
+Buscar estilos… 🔍 
+Sobrescrito Alguns caracteres 
+ᵀᵉˣᵗⁱⁿʰᵒ
+Subscrito Alguns caracteres 
+ₜₑₓₜᵢₙₕₒ
+Versalete Só letras 
+ᴛᴇxᴛɪɴʜᴏ
+Espaçada Qualquer caractere 
+T e x t i n h o
+Monoespaçada Letras + números 
+𝚃𝚎𝚡𝚝𝚒𝚗𝚑𝚘
+Circulada Letras + números 
+Ⓣⓔⓧⓣⓘⓝⓗⓞ
+Entre parênteses Alguns caracteres 
+🄣⒠⒳⒯⒤⒩⒣⒪
+Bolha Letras + números 
+🅣🅔🅧🅣🅘🅝🅗🅞
+Larga Letras + números 
+Ｔｅｘｔｉｎｈｏ
+Sans itálico Só letras 
+𝘛𝘦𝘹𝘵𝘪𝘯𝘩𝘰
+Como usar
+ 1 Digite a palavra ou o aparte que você quer tiny — sussurro, H2O, nota:.
+2 Escolha sobrescrito para um visual erguido ou subscrito para um afundado; os dígitos tiny são completos.
+3 Copie e cole numa bio, num aparte estilo rodapé ou num comentário discreto ao lado.
+4 Se os buracos onde a letra fica normal te incomodarem, os versaletes dão uma sensação parecida com cobertura completa.
+Tamanho de sussurro, lacunas honestas
+ Tudo que não tem forma tiny — quase todas as maiúsculas, o q no sobrescrito e b, c, d, f, g, q, w, y e z no subscrito — fica no tamanho normal, e é por isso que resultados misturados são o esperado. O gerador não falsifica letras que faltam com substitutos que podem não renderizar. Os dígitos são a exceção: sobrescritos e subscritos vão do ⁰ ao ⁹ e do ₀ ao ₉.
+ Melhor encaixe: apartes estilo rodapé na bio — ela/dela, créditos mini — química e matemática invertidas em perfis de estudo, e comentários discretos ao lado de texto mais forte. É melhor para uma ou duas palavras, não frases, e nunca para informação que alguém precisa conseguir ler.
+Os caracteres estilizados aparecem bem na maioria dos aparelhos modernos; aparelhos antigos ou símbolos exóticos podem virar quadradinhos (□). Os cartões marcam riscos com ⚠ — faça um teste na plataforma antes de decidir.
+Guias relacionadas
+ O que são fontes Unicode?
+ Fontes fancy não são arquivos de fonte: são caracteres Unicode estilizados. O princípio, onde funcionam, onde falham e o que as torna diferentes.
+Perguntas frequentes
+ Por que algumas letras são grandes e outras pequenas? ＋ O Unicode não tem forma de sobrescrito ou subscrito para todas as letras. As que faltam ficam no tamanho normal — é uma limitação conhecida do estilo, não um erro do gerador.
+ Dá para escrever números tiny? ＋ Sim — os dígitos em sobrescrito e subscrito são completos, do ⁰ ao ⁹ e do ₀ ao ₉. Por isso o H₂O sai perfeito.
+ Texto tiny dá para ler? ＋ Em tamanho de bio, quase. É melhor para uma ou duas palavras, não frases — e nunca para informação que precisa ser acessível.
+ Posso usar texto tiny na minha bio do Instagram? ＋ Sim — as letras em sobrescrito e subscrito colam em bios e nomes de exibição do Instagram. Elas contam como caracteres normais no limite, então deixe a parte tiny em uma ou duas palavras.
+ Texto tiny é acessível? ＋ Não muito. Leitores de tela podem pular as letras modificadoras ou lê-las fora de ordem, e o tamanho força a vista em escala de bio. Use como tempero, nunca como substância.
+ Por que o texto tiny fica desigual em alguns celulares? ＋ As fontes desenham as letras modificadoras em tamanhos um pouco diferentes, e onde falta letra o original em tamanho cheio cria buracos. Os versaletes são a opção mais estável se a mistura incomodar.
+Teste outro estilo
+ Versalete
+ Texto pequeno bonito: versalete, sobrescrito e subscrito renderizam ao digitar e copiam com um toque, discretos para bios e assinaturas.
+ Números
+ Números bonitos e estilosos: negrito, vazado, monoespaçado, circulado ① e bolha ➊. Renderizam ao digitar e copiam com um toque, para anos e listas.
+ Estético
+ Letras estéticas bonitas: fullwidth ＡＥＳＴＨＥＴＩＣ com molduras vaporwave ✧ ｡ﾟ. Aparecem ao digitar e copiam com um toque, o visual retrô para bios e legendas.
+ Bolha
+ Letras bolha bonitas: ⓐ circuladas, quadradas, parênteses e bolhas cheias. Aparecem ao digitar e copiam com um toque, divertidas para nomes e numeração.

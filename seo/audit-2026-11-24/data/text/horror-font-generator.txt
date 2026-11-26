@@ -1,0 +1,84 @@
+URL: /horror-font-generator
+TITLE: Horror Font Generator — Cursed & Scary Text
+H1: Horror Font Generator
+---
+Home 
+ → Font styles 
+ → Horror 
+Horror Font Generator
+A Ä̭̼ À̬͍̹͈̈́ 𝔄 
+Type below for cursed text: creeping Zalgo corruption in three intensities, spidery gothic caps, slashed and inverted looks. Every card is plain characters — copy it and the corruption travels with the text, no font install needed on the other end.
+ Hunting Ghastly Panic — the spindly horror caps all over edit accounts? That&#x27;s a real font file, not Unicode. This page hands you the closest copy-paste lookalikes and the facts about what the actual font is.
+ Your text Don&#x27;t Look 10 /120 characters 
+Search styles… 🔍 
+Emoji 
+ Glitch light Any character 
+⚠ Dense marks can confuse some apps and screen readers.
+ D̘on̹&#x27;̪̇t ͅL͈o̪ok
+Glitch medium Any character 
+⚠ Dense marks can confuse some apps and screen readers.
+ D̰̥̆̊ō̤̪̈ñ̢̃&#x27;̖̓t̹̖͊̽ ̹͍̃L̪͌ŏ̫ŏ̦̗̾k̤͋̆
+Glitch heavy Any character 
+⚠ Very heavy marks may break layout or copying in some apps.
+ D̪̭̥̹́̈́̆̄ǒ̥̤̃n͎͉̋̾̂&#x27;̜̭́́t͇̥̖͌͌̆ ̦̖̈́̽L̡̮̦̪̓̂̇́o̡̠̠͊̈́̆o̢͇̾̀̇̈́k̤̰͂̾̀͂
+Gothic Letters only 
+𝔇𝔬𝔫&#x27;𝔱 𝔏𝔬𝔬𝔨
+Bold gothic Letters only 
+𝕯𝖔𝖓&#x27;𝖙 𝕷𝖔𝖔𝖐
+Upside down Letters + digits 
+ʞoo˥ ʇ,uop
+Slashed Any character 
+D̸o̸n̸&#x27;̸t̸ ̸L̸o̸o̸k̸
+Bold strikethrough Letters + digits 
+𝐃̶𝐨̶𝐧̶&#x27;̶𝐭̶ ̶𝐋̶𝐨̶𝐨̶𝐤̶
+Negative circled Letters + digits 
+⚠ Often renders as a colorful emoji.
+ 🅓🅞🅝&#x27;🅣 🅛🅞🅞🅚
+Negative squared Letters only 
+⚠ Often renders as a colorful emoji.
+ 🅳🅾🅽&#x27;🆃 🅻🅾🅾🅺
+Zalgo cleaner
+ Paste corrupted text here and strip the stacked marks in one tap. Everything runs in your browser.
+ Paste corrupted text Waiting for input
+Decoration combos
+ Using “Don&#x27;t Look” as the sample: the main style wrapped in each decoration pair. Copy, then swap in your own text.
+ Skulls
+ ☠ D̘on̹&#x27;̪̇t ͅL͈o̪ok ☠
+ Structure : ☠ + … + ☠
+Blades
+ ⚔ D̘on̹&#x27;̪̇t ͅL͈o̪ok ⚔
+ Structure : ⚔ + … + ⚔
+How to use
+ 1 Type the word, name or tag you want cursed.
+2 Start at light Zalgo and step up — compare against the gothic and slashed rows.
+3 Tap a card to copy. Went too far? Drop the text in the cleaner below to strip the marks.
+4 Paste into a Discord name, Halloween caption or bio — heavy stacks can clip in tight layouts.
+Horror fonts vs cursed text
+ Ghastly Panic is the reference point: a free horror typeface from the Sinister Fonts foundry, published in 2005 — thin, narrow, pointy caps-only letterforms, 228 glyphs in the set. Install it and your machine draws the spiky caps; send the plain text to a friend without the font installed, and it renders normal again — font files don&#x27;t travel with text.
+ Cursed text inverts that. Zalgo stacks combining marks above and below each letter, so the decay lives inside the characters themselves and survives copy and paste anywhere Unicode goes. The cost is control: heavy stacks clip in small line heights, and strict name fields or games can strip the marks entirely.
+The Ghastly Panic look, in characters
+ The font&#x27;s vibe — thin, pointy, caps-only — sits closest to the fraktur gothic looks on this page; add slashes and strikethroughs for the scratched, eroded feel it&#x27;s known for. One spec worth knowing: it is caps-only, so its "lowercase" is just the same shapes scaled down — while Unicode gothic gives you real upper and lower case.
+Gothic fonts → 
+ Zalgo text generator → 
+Cursed, not unreadable
+ Keep horror styles to short names, tags and one-line captions. Stacked combining marks scramble screen readers and strain eyes at small sizes, so anything people actually need to read deserves a plain version nearby.
+Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
+Related guides
+ Why boxes appear
+ Boxes mean the receiving device lacks the glyph — not a broken copy. The mechanism, the high-risk styles, the safe ones, and what to do when it happens.
+ Screen reader safety
+ Screen readers may announce 𝗕𝗼𝗹𝗱 as “mathematical bold capital B…” — cool for you, noise for blind users. The real costs and the boundaries.
+FAQ
+ What is the Ghastly Panic font? ＋ A free display horror typeface from Sinister Fonts, out since 2005: 228 glyphs of thin, spidery, caps-only letterforms that spread from font download sites to TikTok edits. dafont lists it as personal-use while 1001fonts lists commercial use allowed — read the license file in the ZIP before any commercial project.
+ Why does cursed text break in some apps? ＋ Zalgo piles dozens of combining marks on each letter, and apps with tight line heights clip the stack. Some games&#x27; fonts lack the marks entirely, and strict name filters strip them at input. Light intensity survives most places — save the heavy stacks for images and bios.
+ Is cursed text okay for screen readers? ＋ Mostly no — stacked combining marks get spelled out, skipped or read as gibberish. Decorate short labels with it, never information anyone needs to read, and keep a plain-text version for anything important.
+ How do I remove Zalgo from text? ＋ Paste it into the cleaner on this page: it strips the combining marks and returns the original letters. It also fixes text from other cursed-text generators — any zalgo input cleans up the same way.
+Try another style
+ Zalgo
+ Stack cursed fancy-text marks in three intensities on any character. Copy in one tap, or strip corruption with the built-in cleaner. Screen readers skip it.
+ Gothic
+ 𝔊𝔬𝔱𝔥𝔦𝔠 — turn text into Fraktur blackletter like this. Two weights plus the full catalog, live preview, one-tap copy. Free, no sign-up.
+ Dark
+ Dark fancy-text generator for copy-and-paste names: blackletter with a skull ☠ or crossed blades ⚔. For dark bios and emo names — not a font download.
+ Stranger Things
+ Flip text Upside Down and copy eerie Stranger Things-style looks — plus the real logo story: ITC Benguiat, its stretched S and R, why Unicode can&#x27;t copy it.

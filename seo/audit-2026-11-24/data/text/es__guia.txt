@@ -1,0 +1,18 @@
+URL: /es/guia
+TITLE: Guías — Principios, límites y compatibilidad
+H1: Guías
+---
+Inicio 
+ → Guías 
+ Guías
+ Principios, solución de cuadros □, reglas de plataformas y combinaciones de estilo — el resultado es texto Unicode normal, verificado.
+ Guía 1 ¿Qué son las fuentes Unicode?
+ Las fuentes fancy no son archivos de fuente: son caracteres Unicode con estilo. El principio, dónde funcionan, dónde fallan y qué las hace diferentes.
+Guía 2 Por qué salen cuadros
+ Los cuadros (□) significan que al receptor le falta el glifo: la copia no falló. El mecanismo, los estilos de riesgo y cómo arreglarlo.
+Guía 3 Límites de longitud
+ Límites de nick y bio en Instagram, TikTok, Discord, WhatsApp, Roblox y Free Fire: cómo cuentan los caracteres y qué hacer en el límite.
+Guía 4 Riesgos de baneo
+ Los nombres con estilo son texto ordinario: no provocan baneos. Dónde trazan la línea las plataformas: listas blancas, búsqueda que no coincide y suplantación.
+Guía 5 Guía de texto para WhatsApp
+ WhatsApp trae *negrita*, _cursiva_, ~tachado~ y monoespaciado con puntuación — y acepta Unicode: nombre ~25, About ~139. Límites honestos, sin apps.

@@ -9,6 +9,9 @@ import { platformPageLocales, platformPages } from "@/lib/platform-pages";
 import { contentUpdated, getSiteUrl } from "@/lib/site";
 import { stylePageLocales, stylePages } from "@/lib/style-pages";
 
+// output: "export" 要求 route handler 显式声明静态。
+export const dynamic = "force-static";
+
 function languagesFor(path: string, available: readonly Locale[]): Record<string, string> {
   const siteUrl = getSiteUrl();
   const languages: Record<string, string> = {};
@@ -74,8 +77,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const locale of ACTIVE_LOCALES) push(locale, `/${slug}/`, ACTIVE_LOCALES, "weekly", 0.9);
   }
 
-  // 迁移工具页(符号库/空白字符):首版仅英文,无 hreflang 兄弟
-  for (const path of ["/symbols/", "/blank-space/"]) {
+  // 迁移工具页(符号库/空白字符)+ 混排编辑器:首版仅英文,无 hreflang 兄弟
+  for (const path of ["/symbols/", "/blank-space/", "/fancy-text-editor/"]) {
     entries.push({
       url: `${siteUrl}${path}`,
       lastModified,

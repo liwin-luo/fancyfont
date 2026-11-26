@@ -1,0 +1,69 @@
+URL: /pt-br/platforms
+TITLE: Fontes para cada plataforma
+H1: Fontes por plataforma
+---
+Início 
+ → Por plataforma 
+ Fontes por plataforma
+ Cada página é feita para o app: limites de nome, renderização segura e combinações prontas. Escolha onde você vai postar.
+ Limites de caracteres de relance
+ Limites aproximados coletados de cada página de plataforma. São valores publicados, não testados aqui — a página de cada plataforma tem os detalhes.
+ Plataforma Campo Limite aproximado 
+ Instagram Nome de exibição 30 caracteres, símbolos estilizados contam 
+ Instagram Bio 150 caracteres, aceita quebras de linha e caracteres estilizados 
+ TikTok Nickname Cerca de 24 caracteres — confie no contador da tela de edição 
+ TikTok Bio Cerca de 80 caracteres, símbolos estilizados contam 
+ Facebook Nome do perfil Cerca de 50 caracteres — caracteres enfeitados podem contar como mais de um 
+ Facebook Intro Cerca de 101 caracteres na linha curta da intro 
+ YouTube Nome do canal Cerca de 100 caracteres — o campo que acaba primeiro 
+ YouTube @usuário Cerca de 30 caracteres, letras minúsculas/dígitos/sublinhados/pontos simples 
+ WhatsApp Nome do perfil Cerca de 25 caracteres 
+ WhatsApp Recado Cerca de 139 caracteres 
+ Jogos Nick típico De 6 a 16 caracteres por jogo — o contador do jogo manda 
+ Jogos Custo da troca Cartas ou moeda na maioria; teste aqui antes de gastar 
+ Roblox Nome de exibição 3–20 caracteres; trocas podem ter limite de frequência 
+ Roblox @usuário 3–20 caracteres, só letras/números/sublinhado 
+ Fortnite Nome de exibição Cerca de 16 caracteres — o campo do jogo é o juiz final 
+ Fortnite Trocas de nome Feitas pelas configurações da conta Epic; a Epic limita a frequência 
+ Call of Duty Nome do jogador Cerca de 16 caracteres em muitos títulos — o teto varia por jogo 
+ Call of Duty Tag do clã Cerca de 2–4 caracteres, texto simples — nome estilizado não cabe 
+ Adopt Me! Nome de exibição Cerca de 20 caracteres (a Roblox anunciou 3–20) — cada coração conta 
+ Adopt Me! @usuário 3–20 caracteres, letras/dígitos/um sublinhado — só caracteres simples 
+ Berry Avenue Nome de exibição Cerca de 20 caracteres (a Roblox anunciou 3–20) — laços e corações contam 
+ Berry Avenue @usuário Letras/dígitos/um sublinhado simples — fontes não entram aqui 
+ Free Fire Nickname Aprox. 6–12 caracteres 
+ Free Fire Custo da troca Moeda do jogo / diamantes — veja a prévia antes de gastar 
+Quanto custa errar?
+ Antes de escolher um nome estilizado, saiba o que custa trocar depois. Comparação curta — os passos exatos ficam em cada página.
+ Plataforma Trocar o nome Conclusão 
+ Discord Grátis, quando quiser O melhor lugar para testar — experimente aqui os estilos arriscados. 
+ Instagram Grátis, com limite de frequência Seguro para estilizar, mas evite ficar trocando de volta. 
+ Free Fire Grátis, com cooldown Teste a string exata em outro lugar antes de trocar aqui. 
+ Roblox Grátis, ritmo moderado Vale para o nome visível; o username é a parte cara. 
+ PUBG / Call of Duty Custa WC / COD Points Trate trocas como compras: valide antes no Discord. 
+Redes sociais
+ In Fontes do Instagram
+ Ⓘⓝⓢⓣⓐ — letras fancy para sua bio e legendas do Instagram. 180+ estilos Unicode, prévia ao vivo, copie num toque. Grátis.
+ Ti Fontes do TikTok
+ 𝗧𝗶𝗸𝗧𝗼𝗸 — letras que se destacam em legendas e bios. 180+ estilos, prévia ao vivo, copie num toque. Grátis.
+ Fa Facebook
+ Fontes para o nome e a intro do Facebook — Unicode de verdade, com prévia e cópia em um toque. O nome cabe em ~50 caracteres; o @usuário fica simples.
+ Yo YouTube
+ Fontes para o nome e a descrição do canal do YouTube — estilize aqui, veja a prévia, copie e cole no YouTube Studio. O @usuário continua simples.
+ Wh Fontes do WhatsApp
+ Fontes bonitas para o WhatsApp: nome com cerca de 25 e recado com cerca de 139; renderiza ao digitar e copia com um toque. As mensagens mantêm o estilo.
+Jogos
+ Jo Nomes para jogos
+ Nicks gamer com molduras ꧁꧂, estilos Unicode e símbolos para qualquer jogo — o campo costuma pedir de 6 a 16 caracteres. Prévia ao digitar, cópia em um toque.
+ Ro Nomes do Roblox
+ Nomes bonitos para o Roblox: negrito, cursiva e vazado no nome de exibição (3–20). Renderiza ao digitar e copia com um toque; o @usuário continua simples.
+ Fo Fortnite
+ 𝐕𝐢𝐜𝐭𝐨𝐫𝐲 — nomes de Fortnite assim, dentro do limite de ~16 caracteres. 180+ estilos, copie num toque. Grátis.
+ Ca COD
+ Nomes estilosos para Call of Duty — o nome do jogador cabe em cerca de 16 caracteres e a tag do clã fica curta e simples. Veja a prévia, copie e teste no jogo.
+ Ad Adopt Me
+ Fontes para o Adopt Me que cabem no nome de exibição do Roblox — corações preppy e laços fofos perto dos ~20 caracteres. Prévia, cópia e salvar no Roblox.
+ Be Berry Avenue
+ Fontes grátis para Berry Avenue no nome de exibição do Roblox — laços, script e versalete perto dos ~20 caracteres. Veja, copie, cole. Não é para o @usuário.
+ Fr Nomes do Free Fire
+ Nomes bonitos para o Free Fire: molduras ꧁꧂, negrito e vazado, que aparecem ao digitar e copiam com um toque. O nickname aceita aprox. 6–12 caracteres.

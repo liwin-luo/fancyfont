@@ -1,0 +1,13 @@
+URL: /de/contact
+TITLE: Kontakt — FancyFont
+H1: Kontakt
+---
+Start 
+ → Kontakt 
+ Kontakt
+ Ein einziges Postfach erreicht das Team: hello@fancyfont.tools
+ Schreib uns, auf welcher Seite du warst, welchen Browser oder welches Gerät du nutzt und was passiert ist — Screenshots helfen. Wir antworten meist innerhalb einer Woche.
+ Was wir gern entgegennehmen
+ Fehlerberichte (Stile, die falsch dargestellt werden, Seiten, die zicken); Wünsche für Stile und Deko; Korrekturen, wenn sich Plattformregeln ändern; Kooperationsanfragen — stell uns deine Organisation bitte vor.
+Was wir nicht bearbeiten
+ Konto-Beschwerden: Wir sind mit keiner Plattform verbunden und können bei Bans nichts ausrichten. Bezahlte Platzierungen: werden nicht angenommen. Anfragen, „die Validierung einer Plattform zu umgehen“: Diese Validierungen schützen Menschen, und wir werden nicht antworten.
