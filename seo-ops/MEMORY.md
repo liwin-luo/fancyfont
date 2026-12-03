@@ -23,7 +23,7 @@
 2. **指南正文只链工具页**；数值必须官方口径，查不到写「以 App 内为准」。
 3. **勿重复立案**：镜像页 desc/es-de hub 本地化/39 对高相似（UI 假象）/AASA 404（Apple 探测无害）均已闭环或裁定。
 4. **zh-cn 旧路径 308 幽灵条目**出现在 GSC 属正常记账，勿当败品修复。
-5. **用户在制品**：roblox-display-name-guide（12-02）只观察不改动。**12-02 晚实战确认**：工作区存在 `M src/lib/content/guides-en.ts` + 未跟踪 roblox 素材 → 本站任何部署都会连带发布在制品，部署前 `git status` 是硬门禁；在制品提交或用户放行前，fancyfont 窗口一律只做核实/准备，不部署。
+5. **用户在制品（已解决，2026-12-03）**：roblox-display-name-guide WIP 经用户授权完成度核验（63/63 tests + typecheck/build 0 错 + 7 内链全存在）后由全局窗口发布——commit `b4530d3`，部署 `fontdrafts-36imxix0d`，线上 200/sitemap/IndexNow 200。**部署冻结解除**；规则保留：每次部署前仍须 `git status` 核对，工作区不干净即停。
 6. 质检先跑 `scripts/qc-sweep.mjs`；28 项标准见用户钦定质检 rubric。
 7. **zh 平台页已达标勿重复立案**：QC 11-24 的「51–62 词薄页」结论已被 11-26 release `140834d` 兑现（12-02 晚实测三页 936–955 中文字符/页，线上渲染 ~5,000 字符）；W-2 以核实完成关闭，后续槽位不要再排 zh 平台页补强。
 

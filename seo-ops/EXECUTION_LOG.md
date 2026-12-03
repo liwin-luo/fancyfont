@@ -22,3 +22,12 @@
 **处置**：W-2 以「核实完成」关闭（WEEKLY_PLAN 已回写证据），零文件改动、零部署。
 
 **阻塞记录（部署门禁触发）**：`git status` 发现用户在制品——`M src/lib/content/guides-en.ts` + 未跟踪 roblox 文章素材（`public/guides/roblox-dn-vs.png`、`scripts/img/roblox-dn-vs.html`、`seo/keyword-analysis/article-brief-2026-12-02-roblox-display-name.md`），即 MEMORY 纪律 #5 之 roblox-display-name-guide。按 MEMORY 硬规则「部署连带发布未提交文件 → 先询问」，本窗口**不执行任何 fancyfont 部署**。后续窗口部署前须确认：用户在制品已提交，或用户明确同意连带发布。
+
+---
+
+## 2026-12-03 18:40 | 部署冻结解除 — roblox 文章完成度核验后发布（用户授权）
+
+- 背景：12-02 晚发现的用户在制品（周三 10:00 文章自动化产物）阻塞本站部署；12-03 用户选择「检查完成度后处理」。
+- **核验**：文章结构完整（intro+4 章节+配方表+FAQ×6+相关工具×3）；7 个内链目标全部存在（japanese-font-generator 为 style-pages 注册页）；**63/63 tests + typecheck 0 错 + build 0 错 + out 产物渲染正常**。
+- **发布**：commit `b4530d3`（含配图与简报入库）→ push → `vercel --prod --yes` 部署 `fontdrafts-36imxix0d` → 线上 [/learn/roblox-display-name-guide/](https://fancyfont.tools/learn/roblox-display-name-guide/) 200、sitemap 含、IndexNow 1 URL 200（key=dbcb60ec…）。
+- **状态**：**部署冻结解除**；git status 硬门禁规则继续保留。
