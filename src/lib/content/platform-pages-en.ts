@@ -504,6 +504,19 @@ export const platformPagesEn: Record<string, { [L in Locale]?: PlatformPageCopy 
         "If the filter refuses, try the next candidate — don't fight the whitelist.",
         "Ask a teammate to check the ID list rendering.",
       ],
+      extraSections: [
+        {
+          heading: "One ID for many games: design for the strictest first",
+          paragraphs: [
+            "If you play across shooters, MOBAs and gacha titles, build the name once for the strictest game you play — the shortest character limit and the hardest whitelist. A core name of 5–6 plain letters survives nearly every nickname field; adding one frame pair (꧁name꧂) costs 4 characters and still passes most shooters and MOBAs. Heavy stacks — ★彡name彡★, multi-symbol tribes — pass the permissive titles first, which is why they belong on the permissive game, not your shared ID.",
+            "Keep the ladder concrete: design the bare core → test one frame pair in the strictest game's rename screen → only then decorate outward for games you've verified accept more. Rename cards are the reason to work this way: one design session here beats re-earning a name change in three games.",
+          ],
+          links: [
+            { slug: "roblox-name-generator", label: "Roblox Name Generator" },
+            { slug: "free-fire-name-generator", label: "Free Fire Name Generator" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Why do some games refuse fancy names?",

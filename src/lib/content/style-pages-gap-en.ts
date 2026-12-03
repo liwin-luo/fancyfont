@@ -192,6 +192,26 @@ export const stylePagesGapEn: Record<string, { [L in Locale]?: StylePageCopy }> 
           "Where it does not work is inside game engines with fixed font packs: Minecraft chat, Roblox in-game text and most console UIs render 𝖌𝖔𝖙𝖍𝖎𝖈 as boxes, because the game ships its own alphabet. Use medieval styles around the games — platform bios, Discord names, clan tags on services that accept them — and test in the actual field before committing anywhere permanent.",
         ],
       },
+      extraSections: [
+        {
+          heading: "A lettering style with a real history",
+          paragraphs: [
+            "Fraktur is not a fantasy design — it is a real blackletter style that dominated German-language printing for roughly four centuries, from early printing through the early 20th century, which is why 𝕱𝖗𝖆𝖐𝖙𝖚𝖗 still reads as authority and tradition to modern eyes. Newspaper mastheads, old books and certificates kept the look alive long after the medieval period it gestures at.",
+            "That history is worth knowing for one practical reason: the style reads formal and old-world, not playful. It suits guild names, clan tags and tabletop characters perfectly; it tends to clash with cutesy bios and pastel aesthetics, where rounded or script styles carry the mood better.",
+          ],
+        },
+        {
+          heading: "Clan tag frames that fit the letters",
+          paragraphs: [
+            "Medieval names read strongest with frames from the same dark register: ♜ ♞ ♛ chess pieces, ⚔ and 🛡 arms, ✠ crosses — all ordinary Unicode symbols, one character each against the name-length limit. A bracketed clan-tag format like [𝕲𝖚𝖎𝖑𝖉]𝕹𝖆𝖒𝖊 keeps the tag searchable-ish and the styled name visible at once.",
+            "Pair frames deliberately: one symbol pair per name is usually enough — ♜𝕮𝖆𝖒𝖊𝖑𝖔𝖙♜ says more than a stack of five marks, and every extra symbol costs a character and a compatibility risk. The symbols library has the full dark-register collection with search.",
+          ],
+          links: [
+            { slug: "symbols", label: "Symbols to Copy and Paste" },
+            { slug: "gothic-fonts", label: "Gothic Font Generator" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Is this the same as your Gothic fonts page?",
@@ -245,6 +265,18 @@ export const stylePagesGapEn: Record<string, { [L in Locale]?: StylePageCopy }> 
           "Where it does not work: games with character whitelists often refuse katakana in names, and nothing here translates — ａｅｓｔｈｅｔｉｃ in katakana still just spells aesthetic. Use it for bios, display names and decorative captions; keep anything a Japanese speaker must actually read in real Japanese.",
         ],
       },
+      extraSections: [
+        {
+          heading: "Katakana or fullwidth: which row for which job",
+          paragraphs: [
+            "The two signature rows solve different problems. Katakana サクラ reads as real Japanese sound-units — the strongest Japan-flavor, and it renders on virtually every device because Japanese fonts ship everywhere. Fullwidth ｓａｋｕｒａ keeps your English letters readable letter by letter, so bilingual readers catch the word at a glance — the aesthetic vaporwave look with zero decoding.",
+            "A quick chooser: display name where recognition matters → fullwidth (your word stays readable); bio accent line or full-commitment aesthetic → katakana; captions mixing English and Japanese → fullwidth keyword plus real Japanese elsewhere, since both share the same character width. Games with whitelists treat both rows the same way — test in the field before committing.",
+          ],
+          links: [
+            { slug: "aesthetic-fonts", label: "Aesthetic Font Generator" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Is this real Japanese?",
@@ -297,6 +329,18 @@ export const stylePagesGapEn: Record<string, { [L in Locale]?: StylePageCopy }> 
           "The result pastes anywhere Korean text renders, but two things trip: character whitelists in games often refuse jamo outright, and the spelling is shape-based, so it will not read as Korean words. Use it for bios, display names and aesthetic captions — not for anything a Korean speaker needs to read.",
         ],
       },
+      extraSections: [
+        {
+          heading: "Mixed-script bios: real Hangul plus styled Latin",
+          paragraphs: [
+            "The strongest K-styled bios don't fake the language — they pair it. A real Hangul word (사랑, 안녕) types correctly from any Korean keyboard and renders everywhere Hangul fonts ship, while the look-alike jamo row handles the Latin name beside it: 사랑 ✧ sarang reads as a bilingual pair, not an impostor.",
+            "Why not jamo-only? Two reasons this page is honest about: the look-alike spelling ㅅㅏㄹㅏㄴㄱ is decoration a native reader cannot parse as a word, and game whitelists refuse jamo more readily than full syllable blocks. So the working convention — real Hangul for the meaningful word, styled Latin for the name, one ✧ or ♡ between them — keeps the bio legible, aesthetic and platform-safe at once.",
+          ],
+          links: [
+            { slug: "aesthetic-fonts", label: "Aesthetic Font Generator" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Is this real Korean?",

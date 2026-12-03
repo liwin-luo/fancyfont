@@ -152,6 +152,17 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
           "Algunas letras (C, H, I, R, Z) no tienen punto de código fraktur estándar, así que las ocupan los sustitutos decorativos de siempre: la misma convención que sigue cualquier generador.",
         ],
       },
+      extraSections: [
+        {
+          heading: "Gótica con tildes y eñes: la regla de «Ángel» y «Muñoz»",
+          paragraphs: [
+            "El fraktur de Unicode cubre solo la A a la Z sin tildes ni eñes: «Ángel» convertida queda «Angel» gótica, y «Muñoz» pierde la ñ porque ningún bloque de letras estilizadas la trae. No es falla del generador — es el alfabeto que existe; todos los generadores producen lo mismo.",
+            "Las tres salidas que mejor funcionan en español: dejar la palabra acentuada en texto normal y rodearla de adornos neutrales — «☠ Ángel ☠» conserva la tilde intacta y el ambiente lo ponen los símbolos; aceptar la forma sin tilde («Angel», «Munoz»), que es lo aceptado en apodos; o repartir el trabajo — el apellido gótico sin tilde en el nombre visible y la versión completa con tilde y eñe en la bio, donde la ortografía se lee entera.",
+          ],
+          examples: ["☠ Ángel ☠", "𝔐𝔲𝔫𝔬𝔷", "𝕭𝖆𝖓𝖉𝖎𝖉𝖔 ✠"],
+          links: [{ slug: "symbols", label: "Símbolos para copiar y pegar" }],
+        },
+      ],
       faq: [
         {
           q: "¿Puedo usar letras góticas en juegos?",
@@ -326,6 +337,17 @@ export const stylePagesEs: Record<string, { [L in Locale]?: StylePageCopy }> = {
           "Los símbolos decorativos no compatan igual: ♡ y ✿ funcionan casi en todas partes, mientras que ୨୧ puede volverse cuadros en dispositivos viejos. Publica una prueba antes de decidir: cada tarjeta trae su nota de riesgo.",
         ],
       },
+      extraSections: [
+        {
+          heading: "Nombres tiernos en español: la ñ y los acentos",
+          paragraphs: [
+            "Ninguna letra estilizada trae ñ ni tildes — el español tiene tres letras problemáticas que los bloques de Unicode decorados no cubren. «Sole» y «Bella» se convierten enteras, pero «Fabián» pierde el acento y «Ibáñez» se queda sin ñ: la conversión las escribe «Fabian» y «Ibanez», la costumbre aceptada en apodos.",
+            "Si la ortografía te importa, el truco dulce favorito invierte el orden: la palabra con ñ y tilde va en texto normal — porque las letras comunes sí las traen — y lo tierno lo ponen los adornos: «♡Fabián♡» conserva el acento intacto y el ambiente lo aportan los corazones. Para nombres cortos sin ñ, la burbuja entera funciona: 𝔅𝔢𝔩𝔩𝔞, Ⓑⓔⓛⓛⓐ, ♡𝐁𝐞𝐥𝐥𝐚♡.",
+          ],
+          examples: ["♡Fabián♡", "✿ Melocotón ✿", "Ⓑⓔⓛⓛⓐ"],
+          links: [{ slug: "cursive-fonts", label: "Letras cursivas" }],
+        },
+      ],
       faq: [
         {
           q: "¿Cómo hago nombres a juego para parejas o mejores amigas?",

@@ -49,6 +49,10 @@ Cómo usarlo
 Letra de periódico hecha Unicode
  El bloque de Símbolos Alfanuméricos Matemáticos de Unicode incluye un fraktur de la A a la Z. Su legibilidad es baja de por sí, así que limítalo a dos o tres palabras: apodos y títulos, nunca frases completas.
  Algunas letras (C, H, I, R, Z) no tienen punto de código fraktur estándar, así que las ocupan los sustitutos decorativos de siempre: la misma convención que sigue cualquier generador.
+Gótica con tildes y eñes: la regla de «Ángel» y «Muñoz»
+ El fraktur de Unicode cubre solo la A a la Z sin tildes ni eñes: «Ángel» convertida queda «Angel» gótica, y «Muñoz» pierde la ñ porque ningún bloque de letras estilizadas la trae. No es falla del generador — es el alfabeto que existe; todos los generadores producen lo mismo.
+ Las tres salidas que mejor funcionan en español: dejar la palabra acentuada en texto normal y rodearla de adornos neutrales — «☠ Ángel ☠» conserva la tilde intacta y el ambiente lo ponen los símbolos; aceptar la forma sin tilde («Angel», «Munoz»), que es lo aceptado en apodos; o repartir el trabajo — el apellido gótico sin tilde en el nombre visible y la versión completa con tilde y eñe en la bio, donde la ortografía se lee entera.
+Símbolos para copiar y pegar → 
 Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
 Preguntas frecuentes
  ¿Puedo usar letras góticas en juegos? ＋ La mayoría de los juegos acepta apodos Unicode y el blackletter suele pasar. Los juegos con validación de lista blanca pueden rechazarlo: si ves un error de «caracteres no válidos», ahí solo quedan las letras normales.

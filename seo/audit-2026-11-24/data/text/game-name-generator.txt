@@ -419,6 +419,11 @@ How to use
 2 Open the rename screen in your game and paste the first one.
 3 If the filter refuses, try the next candidate — don&#x27;t fight the whitelist.
 4 Ask a teammate to check the ID list rendering.
+One ID for many games: design for the strictest first
+ If you play across shooters, MOBAs and gacha titles, build the name once for the strictest game you play — the shortest character limit and the hardest whitelist. A core name of 5–6 plain letters survives nearly every nickname field; adding one frame pair (꧁name꧂) costs 4 characters and still passes most shooters and MOBAs. Heavy stacks — ★彡name彡★, multi-symbol tribes — pass the permissive titles first, which is why they belong on the permissive game, not your shared ID.
+ Keep the ladder concrete: design the bare core → test one frame pair in the strictest game&#x27;s rename screen → only then decorate outward for games you&#x27;ve verified accept more. Rename cards are the reason to work this way: one design session here beats re-earning a name change in three games.
+Roblox Name Generator → 
+ Free Fire Name Generator → 
 Related guides
  Name length limits
  Nickname and bio character limits for Instagram, TikTok, Discord, WhatsApp, Roblox and shooters — how fancy characters count, and what to do at the limit.

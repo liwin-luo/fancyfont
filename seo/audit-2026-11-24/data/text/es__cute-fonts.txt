@@ -54,6 +54,10 @@ Cómo usarlo
 La receta de lo tierno
  Lo tierno sale de glifos redondos más adornos simétricos. Las letras burbuja y circulares aportan la redondez; corazones y flores a los dos lados agregan un ritmo suave.
  Los símbolos decorativos no compatan igual: ♡ y ✿ funcionan casi en todas partes, mientras que ୨୧ puede volverse cuadros en dispositivos viejos. Publica una prueba antes de decidir: cada tarjeta trae su nota de riesgo.
+Nombres tiernos en español: la ñ y los acentos
+ Ninguna letra estilizada trae ñ ni tildes — el español tiene tres letras problemáticas que los bloques de Unicode decorados no cubren. «Sole» y «Bella» se convierten enteras, pero «Fabián» pierde el acento y «Ibáñez» se queda sin ñ: la conversión las escribe «Fabian» y «Ibanez», la costumbre aceptada en apodos.
+ Si la ortografía te importa, el truco dulce favorito invierte el orden: la palabra con ñ y tilde va en texto normal — porque las letras comunes sí las traen — y lo tierno lo ponen los adornos: «♡Fabián♡» conserva el acento intacto y el ambiente lo aportan los corazones. Para nombres cortos sin ñ, la burbuja entera funciona: 𝔅𝔢𝔩𝔩𝔞, Ⓑⓔⓛⓛⓐ, ♡𝐁𝐞𝐥𝐥𝐚♡.
+Letras cursivas → 
 Los caracteres con estilo se ven bien en la mayoría de dispositivos modernos; en equipos viejos o con símbolos exóticos pueden verse cuadros (□). Las tarjetas marcan los riesgos con ⚠ — haz una prueba en la plataforma antes de decidirte.
 Guías relacionadas
  Por qué salen cuadros

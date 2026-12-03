@@ -49,6 +49,11 @@ How to use
 Newspaper lettering as Unicode
  Unicode&#x27;s Mathematical Alphanumeric Symbols block includes a Fraktur A–Z. Its readability is naturally low, so keep it to two or three words — nicknames and titles, never sentences.
  A few letters (C, H, I, R, Z) have no standard Fraktur code point, so the well-known decorative substitutes fill in — the same convention every generator follows.
+The dark family: gothic, medieval or glitch?
+ Three pages on this site share one mood, and picking the right one is about how much ornament you want. Gothic (this page) is the pure blackletter weight — two weights, nothing stacked on the letters. Medieval stays inside the same Fraktur family but adds decorated variants: underline, halo, wavy and arrow marks around the letters. Glitch leaves letterforms alone and corrupts around them — strikes, static and combining noise.
+ A practical rule of thumb: metal-band and newspaper vibes take plain gothic; D&D characters, guild tags and clan names take medieval&#x27;s decorated variants; cursed and corrupted aesthetics take glitch or zalgo. All three travel as plain Unicode characters with the same compatibility profile — the difference is taste, not support.
+Medieval Font Generator → 
+ Glitch Text Generator → 
 Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
 Related guides
  Pick your style

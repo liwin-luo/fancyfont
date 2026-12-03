@@ -167,6 +167,19 @@ export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
           "A few letters (C, H, I, R, Z) have no standard Fraktur code point, so the well-known decorative substitutes fill in — the same convention every generator follows.",
         ],
       },
+      extraSections: [
+        {
+          heading: "The dark family: gothic, medieval or glitch?",
+          paragraphs: [
+            "Three pages on this site share one mood, and picking the right one is about how much ornament you want. Gothic (this page) is the pure blackletter weight — two weights, nothing stacked on the letters. Medieval stays inside the same Fraktur family but adds decorated variants: underline, halo, wavy and arrow marks around the letters. Glitch leaves letterforms alone and corrupts around them — strikes, static and combining noise.",
+            "A practical rule of thumb: metal-band and newspaper vibes take plain gothic; D&D characters, guild tags and clan names take medieval's decorated variants; cursed and corrupted aesthetics take glitch or zalgo. All three travel as plain Unicode characters with the same compatibility profile — the difference is taste, not support.",
+          ],
+          links: [
+            { slug: "medieval-fonts", label: "Medieval Font Generator" },
+            { slug: "glitch-text-generator", label: "Glitch Text Generator" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Can I use gothic text in games?",
@@ -271,6 +284,18 @@ export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
           "The decoration combos use characters from the same width family, so the rhythm stays even instead of turning noisy like random emoji do.",
         ],
       },
+      extraSections: [
+        {
+          heading: "Bilingual bios: the even-rhythm trick",
+          paragraphs: [
+            "The reason ａｅｓｔｈｅｔｉｃ pairs so well with actual Japanese or Korean text is width: a fullwidth Latin letter occupies exactly the same cell as a Han character or Hangul syllable. A bio that mixes ｄｒｅａｍｓ with 夢 or 사랑 lines up cell for cell instead of the usual lopsided Latin-next-to-CJK spacing — which is why so many bilingual bios open with a fullwidth word.",
+            "The recipe: one fullwidth keyword as the display line (ｓｌｏｗ ｌｉｆｅ, ｍｉｌｋ ｔｅａ), then ordinary text for anything that has to be read or searched. Both languages stay themselves — fullwidth changes the width of English letters, never the meaning of either script.",
+          ],
+          links: [
+            { slug: "japanese-font-generator", label: "Japanese Font Generator" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "How many characters does fullwidth count as?",
@@ -323,6 +348,19 @@ export const stylePagesEn: Record<string, { [L in Locale]?: StylePageCopy }> = {
           "Decoration symbols differ in compatibility: ♡ and ✿ work almost everywhere, while ୨୧ may turn into boxes on old devices. Post a test before committing — risk notes are on every card.",
         ],
       },
+      extraSections: [
+        {
+          heading: "Frame weights: from bulletproof to risky",
+          paragraphs: [
+            "Cute frames fall on a compatibility ladder, and picking the right rung saves you a re-paste. The safe tier — ♡, ✿, ✧ — ships with practically every font set and renders on anything modern. The middle tier — ｡ﾟ, ⸙, ♡̷ — draws on most devices but can miss on old Androids. The risky tier — ୨୧, ⸜⸝, ﹏ — uses rarer punctuation and is where boxes actually happen.",
+            "The practical order: build the look you want starting from the safe tier, step up a tier only if the platform shows it correctly after a test paste. Matching couple or bestie names work well one tier apart — ♡name♡ for one, ୨୧name୨୧ for the other — so the set is visibly paired even if one device drops a glyph.",
+          ],
+          links: [
+            { slug: "coquette-font-generator", label: "Coquette Font Generator" },
+            { slug: "symbols", label: "Symbols to Copy and Paste" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "How do I make matching names for couples or besties?",

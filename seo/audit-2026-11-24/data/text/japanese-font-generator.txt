@@ -48,6 +48,10 @@ How to use
 What this generator actually does — and what it doesn&#x27;t
  The katakana row spells your word syllable by syllable using the standard romaji-to-katakana chart: sa-ku-ra becomes サクラ, and doubled consonants pick up the small ッ (sakka → サッカ). Letters with no Japanese sound — q, x — pass through as themselves. The output is plain Unicode, so it pastes into any app that renders Japanese text.
  Where it does not work: games with character whitelists often refuse katakana in names, and nothing here translates — ａｅｓｔｈｅｔｉｃ in katakana still just spells aesthetic. Use it for bios, display names and decorative captions; keep anything a Japanese speaker must actually read in real Japanese.
+Katakana or fullwidth: which row for which job
+ The two signature rows solve different problems. Katakana サクラ reads as real Japanese sound-units — the strongest Japan-flavor, and it renders on virtually every device because Japanese fonts ship everywhere. Fullwidth ｓａｋｕｒａ keeps your English letters readable letter by letter, so bilingual readers catch the word at a glance — the aesthetic vaporwave look with zero decoding.
+ A quick chooser: display name where recognition matters → fullwidth (your word stays readable); bio accent line or full-commitment aesthetic → katakana; captions mixing English and Japanese → fullwidth keyword plus real Japanese elsewhere, since both share the same character width. Games with whitelists treat both rows the same way — test in the field before committing.
+Aesthetic Font Generator → 
 Styled characters display fine on most modern devices; old devices or exotic symbols may render as boxes (□). Style cards carry ⚠ risk notes — post a test on the target platform before you commit.
 Related guides
  What are Unicode fonts?

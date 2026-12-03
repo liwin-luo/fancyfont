@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:45:03.071Z",
+ "generated": "2026-12-03T11:05:19.278Z",
  "n": 280,
  "dupTitles": [],
  "dupDescs": [
@@ -414,7 +414,7 @@
   {
    "slug": "aesthetic-fonts",
    "locale": "en",
-   "wc": 655,
+   "wc": 768,
    "title": "Aesthetic Font Generator — Fullwidth & Vaporwave",
    "titleLen": 48,
    "desc": "Aesthetic fonts — ＡＥＳＴＨＥＴＩＣ fullwidth letters — the vaporwave fancy-text look — with ✧ ｡ﾟ heart combos. Live preview, one tap to copy for bios and capti…",
@@ -423,12 +423,12 @@
    "h1s": [
     "Aesthetic Font Generator"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 50,
-   "textWall": 34,
+   "paras": 52,
+   "textWall": 63,
    "internalLinks": 9,
    "genericAnchor": 0,
    "jsonld": [
@@ -452,10 +452,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 676,
+   "shingleN": 790,
    "twin": {
     "twin": "preppy-font-generator",
-    "c": 0.21
+    "c": 0.18
    }
   },
   {
@@ -1020,7 +1020,7 @@
   {
    "slug": "cute-fonts",
    "locale": "en",
-   "wc": 650,
+   "wc": 779,
    "title": "Cute Font Generator — Hearts, Bows & Soft Frames",
    "titleLen": 48,
    "desc": "Cute fonts — 🅒🅤🅣🅔 — soft, rounded letters like this for bios and nicknames. 180+ styles, live preview, one-tap copy. Free.",
@@ -1029,13 +1029,13 @@
    "h1s": [
     "Cute Font Generator"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 53,
-   "textWall": 32,
-   "internalLinks": 9,
+   "paras": 55,
+   "textWall": 58,
+   "internalLinks": 10,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -1045,7 +1045,7 @@
    ],
    "phraseN": 0,
    "headWord": "cute",
-   "headN": 6,
+   "headN": 7,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -1058,10 +1058,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 667,
+   "shingleN": 797,
    "twin": {
     "twin": "coquette-font-generator",
-    "c": 0.25
+    "c": 0.21
    }
   },
   {
@@ -3800,7 +3800,7 @@
   {
    "slug": "es/cute-fonts",
    "locale": "es",
-   "wc": 684,
+   "wc": 804,
    "title": "Generador de letras tiernas — corazones, moños y ♡",
    "titleLen": 50,
    "desc": "🅒🅤🅣🅔 — letras suaves y redondas para bios y apelidos. 180+ estilos, copia en un toque. Gratis.",
@@ -3809,12 +3809,12 @@
    "h1s": [
     "Generador de letras tiernas"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 3,
+   "listN": 5,
    "tabN": 0,
-   "paras": 51,
-   "textWall": 38,
+   "paras": 53,
+   "textWall": 59,
    "internalLinks": 8,
    "genericAnchor": 0,
    "jsonld": [
@@ -3838,10 +3838,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 678,
+   "shingleN": 798,
    "twin": {
     "twin": "es/coquette-font-generator",
-    "c": 0.21
+    "c": 0.18
    }
   },
   {
@@ -4223,7 +4223,7 @@
   {
    "slug": "es/gothic-fonts",
    "locale": "es",
-   "wc": 655,
+   "wc": 795,
    "title": "Generador de letras góticas — blackletter Old English",
    "titleLen": 53,
    "desc": "𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur como esta, en vivo desde tu texto. 180+ estilos, copia en un toque. Gratis.",
@@ -4232,13 +4232,13 @@
    "h1s": [
     "Generador de letras góticas"
    ],
-   "h2n": 5,
+   "h2n": 6,
    "h3n": 0,
-   "listN": 3,
+   "listN": 5,
    "tabN": 0,
-   "paras": 42,
-   "textWall": 38,
-   "internalLinks": 6,
+   "paras": 44,
+   "textWall": 75,
+   "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -4261,10 +4261,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 672,
+   "shingleN": 811,
    "twin": {
     "twin": "es/dark-font-generator",
-    "c": 0.2
+    "c": 0.16
    }
   },
   {
@@ -5561,7 +5561,7 @@
   {
    "slug": "game-name-generator",
    "locale": "en",
-   "wc": 1841,
+   "wc": 1984,
    "title": "Game Name Generator — Underline, Strike & Frames",
    "titleLen": 48,
    "desc": "Game name generator — 𝓖𝓪𝓶𝓮𝓻 — build game names like this, decorations included. 180+ styles, live preview, one-tap copy for any game ID. Free.",
@@ -5570,13 +5570,13 @@
    "h1s": [
     "Game Name Generator"
    ],
-   "h2n": 7,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 236,
-   "textWall": 30,
-   "internalLinks": 12,
+   "paras": 238,
+   "textWall": 77,
+   "internalLinks": 14,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -5586,8 +5586,8 @@
    ],
    "phraseN": 1,
    "headWord": "game",
-   "headN": 23,
-   "per500": 0.27,
+   "headN": 29,
+   "per500": 0.25,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -5599,10 +5599,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1781,
+   "shingleN": 1928,
    "twin": {
     "twin": "roblox-name-generator",
-    "c": 0.68
+    "c": 0.63
    }
   },
   {
@@ -5644,7 +5644,7 @@
   {
    "slug": "gothic-fonts",
    "locale": "en",
-   "wc": 729,
+   "wc": 859,
    "title": "Gothic Font Generator — Old English Blackletter",
    "titleLen": 47,
    "desc": "Gothic fonts — 𝔊𝔬𝔱𝔥𝔦𝔠 — turn text into Fraktur blackletter like this. Two weights plus the full catalog, live preview, one-tap copy. Free, no sign…",
@@ -5653,13 +5653,13 @@
    "h1s": [
     "Gothic Font Generator"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 52,
-   "textWall": 32,
-   "internalLinks": 11,
+   "paras": 54,
+   "textWall": 68,
+   "internalLinks": 12,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -5669,7 +5669,7 @@
    ],
    "phraseN": 0,
    "headWord": "gothic",
-   "headN": 12,
+   "headN": 15,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -5682,10 +5682,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 772,
+   "shingleN": 906,
    "twin": {
     "twin": "dark-font-generator",
-    "c": 0.27
+    "c": 0.23
    }
   },
   {
@@ -5924,7 +5924,7 @@
   {
    "slug": "japanese-font-generator",
    "locale": "en",
-   "wc": 755,
+   "wc": 874,
    "title": "Japanese Font Generator — Katakana & Vaporwave Text",
    "titleLen": 51,
    "desc": "Japanese font generator — Type romaji, get katakana — sakura becomes サクラ — plus vaporwave fullwidth text for bios, usernames and Discord. Honest note: t…",
@@ -5933,12 +5933,12 @@
    "h1s": [
     "Japanese Font Generator"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 44,
-   "textWall": 53,
+   "paras": 46,
+   "textWall": 55,
    "internalLinks": 8,
    "genericAnchor": 0,
    "jsonld": [
@@ -5949,8 +5949,8 @@
    ],
    "phraseN": 1,
    "headWord": "japanese",
-   "headN": 14,
-   "per500": 0.66,
+   "headN": 18,
+   "per500": 0.57,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -5962,16 +5962,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 771,
+   "shingleN": 893,
    "twin": {
     "twin": "korean-font-generator",
-    "c": 0.19
+    "c": 0.17
    }
   },
   {
    "slug": "korean-font-generator",
    "locale": "en",
-   "wc": 779,
+   "wc": 902,
    "title": "Korean Font Generator — Hangul-Style Text Copy & Paste",
    "titleLen": 54,
    "desc": "Korean font generator — Turn text into look-alike Korean letters — sarang becomes ㅅㅏㄹㅏㄴㄱ — for bios, nicknames and profiles. One-tap copy; honest note i…",
@@ -5980,12 +5980,12 @@
    "h1s": [
     "Korean Font Generator"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 44,
-   "textWall": 61,
+   "paras": 46,
+   "textWall": 63,
    "internalLinks": 8,
    "genericAnchor": 0,
    "jsonld": [
@@ -5996,8 +5996,8 @@
    ],
    "phraseN": 1,
    "headWord": "korean",
-   "headN": 18,
-   "per500": 0.64,
+   "headN": 19,
+   "per500": 0.55,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -6009,10 +6009,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 799,
+   "shingleN": 930,
    "twin": {
     "twin": "japanese-font-generator",
-    "c": 0.18
+    "c": 0.16
    }
   },
   {
@@ -7215,7 +7215,7 @@
   {
    "slug": "medieval-fonts",
    "locale": "en",
-   "wc": 851,
+   "wc": 1063,
    "title": "Medieval Font Generator (𝕮𝖔𝖕𝖞 𝖆𝖓𝖉 𝖕𝖆𝖘𝖙𝖊)",
    "titleLen": 52,
    "desc": "Medieval fonts — Turn text into 𝖒𝖊𝖉𝖎𝖊𝖛𝖆𝖑 fonts — Fraktur and Old English styles for clan tags, guild names, D&D characters and bios. Free, no si…",
@@ -7224,13 +7224,13 @@
    "h1s": [
     "Medieval Font Generator"
    ],
-   "h2n": 6,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 44,
+   "paras": 48,
    "textWall": 60,
-   "internalLinks": 8,
+   "internalLinks": 9,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -7240,8 +7240,8 @@
    ],
    "phraseN": 3,
    "headWord": "medieval",
-   "headN": 8,
-   "per500": 1.76,
+   "headN": 10,
+   "per500": 1.41,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -7253,10 +7253,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 876,
+   "shingleN": 1095,
    "twin": {
     "twin": "stranger-things-font-generator",
-    "c": 0.17
+    "c": 0.14
    }
   },
   {
