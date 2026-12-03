@@ -55,6 +55,27 @@ export const legalPtBr: LegalBundle = {
           "Recursos de conta: não temos vínculo com nenhuma plataforma e não podemos agir sobre bans. Publicidade paga: não aceitamos. Pedidos para “burlar a validação de uma plataforma”: elas existem para proteger as pessoas, e não vamos responder.",
         ],
       },
+      {
+        heading: "Como escrever um relato que dá para agir",
+        paragraphs: [
+          "Os relatos mais úteis trazem quatro coisas: a URL da página, seu aparelho e navegador, o que você esperava e o que aconteceu de fato — uma captura de tela ou o texto exato que você colou encurta o caminho entre relato e correção.",
+          "Relatos de compatibilidade são os mais valiosos: diga em qual app e aparelho os glifos viraram quadradinhos. É assim que as notas de risco ⚠ dos cartões de estilo são escritas.",
+        ],
+      },
+      {
+        heading: "Propostas de parceria",
+        paragraphs: [
+          "Toda proposta de parceria é lida. O que ajuda: quem vocês são, qual público trazem e uma proposta concreta — o que querem construir e o que esperam do nosso lado.",
+          "O que não muda a resposta: publicidade paga e estilos patrocinados seguem recusados. Os cartões de recomendação deste site não estão à venda.",
+        ],
+      },
+      {
+        heading: "Antes de escrever",
+        paragraphs: [
+          "A maioria das perguntas já tem resposta na página em que você estava — a FAQ no fim de cada gerador cobre limites, quadradinhos e particularidades das plataformas, e os guias explicam compatibilidade em detalhe.",
+          "Se uma plataforma mudou uma regra e alguma página ficou desatualizada, escreva “correção” no assunto e link a fonte. São os e-mails mais úteis que recebemos — os fatos de plataforma são a base de tudo que está escrito aqui.",
+        ],
+      },
     ],
   },
   privacy: {

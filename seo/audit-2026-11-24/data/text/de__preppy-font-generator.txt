@@ -67,3 +67,5 @@ Weitere Tools
  Ruhige Kapitälchen, Hoch- und Tiefstellung für aufgeräumte Bios. Live-Vorschau, ein Tipp zum Kopieren. Ehrlich: Ein paar Großbuchstaben bleiben unverändert.
  Coquette
  Kostenlose Coquette-Buchstaben mit ୨୧-Schleife. Script kopieren und einfügen für Instagram-Anzeigenamen und Discord-Nicknames — kein Font-Download.
+ Chicano
+ Chicano-Schriftgenerator für Namen und Bios: Fraktur mit Verzierung, dazu eine Script-Zeile zum Kopieren. Kostenlos — keine Fontdatei, keine Schablone.

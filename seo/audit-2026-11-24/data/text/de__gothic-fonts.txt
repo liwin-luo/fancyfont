@@ -49,6 +49,9 @@ So funktioniert’s
 Zeitungsschrift als Unicode
  Unicodes Block „Mathematical Alphanumeric Symbols“ enthält ein Fraktur A–Z. Seine Lesbarkeit ist von Natur aus niedrig, halte dich also an zwei, drei Wörter — Nicknames und Titel, nie Sätze.
  Ein paar Buchstaben (C, H, I, R, Z) haben keinen standardmäßigen Fraktur-Codepunkt, deshalb springen die bekannten dekorativen Ersatz-Zeichen ein — dieselbe Konvention, der jeder Generator folgt.
+Fraktur: die deutsche Schrift
+ Was international Gothic oder Old English heißt, heißt auf Deutsch Fraktur — die traditionelle deutsche Buchschrift, die heute auf Metal-Logos, Tattoo-Vorlagen und in Subkulturen weiterlebt. Genau diesen Look liefert der Unicode-Block hier, Buchstabe für Buchstabe.
+ Unicode-Fraktur kennt keine Umlaute: In 𝔐𝔲𝔫𝔠𝔥𝔢𝔫 bleibt das ü als einziges Zeichen plain, 𝔅𝔢𝔯𝔩𝔦𝔫 schreibt sich komplett stilisiert. Für den reinsten Eindruck ein umlautfreies Wort wählen — deutsche Städtenamen ohne ä, ö und ü machen das leicht.
 Gestylte Zeichen werden auf den meisten modernen Geräten korrekt angezeigt; auf alten Geräten oder bei exotischen Symbolen können Kästchen (□) erscheinen. Stilkarten tragen ⚠ Risikohinweise — teste vorher auf der Zielplattform, bevor du dich festlegst.
 FAQ
  Kann ich Fraktur-Text in Spielen benutzen? ＋ Die meisten Spiele akzeptieren Unicode-Nicknames, und Schwarzletter kommt meist durch. Spiele mit Whitelist-Validierung können ablehnen — siehst du einen Fehler wegen „unerlaubter Zeichen“, bleiben dort nur normale Buchstaben.
@@ -57,6 +60,8 @@ FAQ
  Braucht Fraktur-Text mehr Zeichen? ＋ Nein — es ist ein Eins-zu-eins-Buchstabentausch, 𝔊𝔬𝔱𝔥𝔦𝔠 zählt also gleich wie „gothic“. Deko wie ☠ zählt jeweils als eigenes Zeichen dazu.
  Ist Schwarzletter für Screenreader lesbar? ＋ Nicht natürlich — sie geben ihn eher als „Fraktur“- oder „mathematische“ Buchstaben aus. Halte Fraktur bei Nicknames und Titeln; benutze ihn nie für einen Satz, den jemand hören muss.
  Kann ich ☠ oder ⚔ an einen Fraktur-Namen hängen? ＋ Ja — es sind gewöhnliche Unicode-Symbole und passen natürlich zu Schwarzletter. Beide sind weit unterstützt, auch wenn einige sehr alte Geräte weiterhin Kästchen zeigen.
+ Woher kommt der Name Fraktur? ＋ Von lateinisch fractus, „gebrochen“ — nach den gebrochenen Strichen der Schrift. In Deutschland war die Fraktur die Buchschrift schlechthin und stand bis 1941 sogar amtlich im Druck; danach kehrte die Antiqua zurück. Der Name blieb das deutsche Wort für diesen Schwarzletter-Look.
+ Was hat Fraktur mit den Umlaut-Punkten zu tun? ＋ Mehr als du denkst: Historische Fraktur hatte keine Umlaut-Zeichen, Schreiber setzten ein kleines e hinter den Vokal — daraus wurden später die Punkte des ä. Das heutige Unicode-Fraktur kehrt das um und hat gar keine Umlaute: In 𝔐𝔲𝔫𝔠𝔥𝔢𝔫 bleibt das ü plain, also lieber 𝔅𝔢𝔯𝔩𝔦𝔫 kopieren.
 Weitere Tools
  Zalgo
  Stapele verfluchte Zeichen in drei Intensitäten. Ein Tipp zum Kopieren, oder befreie den Text mit dem eingebauten Cleaner. Screenreader überspringen es.

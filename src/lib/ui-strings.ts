@@ -1103,6 +1103,18 @@ const PT: UiStrings = {
         q: "Por que aparecem quadradinhos (□) em outros aparelhos?",
         a: "O quadradinho significa que as fontes do outro aparelho não têm aquele glifo. Trocar o estilo normalmente resolve; letras fullwidth e símbolos comuns são os mais seguros. Cada cartão marca os riscos com ⚠.",
       },
+      {
+        q: "Funciona no WhatsApp?",
+        a: "Sim — e o Brasil é o maior mercado do WhatsApp, então as páginas foram pensadas para ele: nome do perfil (aprox. 25 caracteres), About e nomes de grupo aceitam os estilos. Para contatos de trabalho, deixe o nome em escrita comum e guarde o estilo para o About. A página do WhatsApp detalha os limites.",
+      },
+      {
+        q: "E nos jogos — Free Fire, Roblox, Adopt Me?",
+        a: "Depende do campo: o nickname do Free Fire aceita estilos (aprox. 6–12 caracteres, molduras ꧁꧂ inclusas), enquanto o ID da conta e o @usuário do Roblox ficam sempre em caracteres comuns. Cada página de jogo lista o que passa no filtro e o que ele recusa.",
+      },
+      {
+        q: "Serve para Berry Avenue e roleplay?",
+        a: "Sim — nomes curtos com molduras leves são o padrão do roleplay em jogos de vida. A página de Berry Avenue mostra combinações prontas, e as molduras de decoração funcionam com qualquer caractere, sem trocar as letras.",
+      },
     ],
     startHeading: "Comece por aqui",
     startLinks: [

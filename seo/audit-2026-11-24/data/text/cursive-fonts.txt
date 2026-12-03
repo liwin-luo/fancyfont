@@ -64,6 +64,8 @@ Related guides
  Fancy fonts aren&#x27;t font files — they&#x27;re styled Unicode characters. The principle behind them, where they work, where they fail, and what makes them differ.
  Pick your style
  Game IDs, social nicknames, work signatures, matching names — different places call for different styles. Six scenarios with ready-made formulas.
+ TikTok bio fonts
+ Fancy fonts work in your TikTok Name and Bio, but not your @username. Copy styled text, paste it in Edit profile, then check the 30 and 80 character counters.
  LingoJam alternatives
  LingoJam still works — but when it&#x27;s down or too basic for you: honest alternatives compared, symbol libraries, IG-focused tools and live-preview generators.
  Best fancy font generator

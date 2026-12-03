@@ -34,6 +34,8 @@ Styled characters display fine on most modern devices; old devices or exotic sym
 Related guides
  Instagram bio fonts
  Three text zones with three personalities: the 30-character Name, the 150-character Bio, and captions. Where fancy fonts belong — and a bio layout that works.
+ TikTok bio fonts
+ Fancy fonts work in your TikTok Name and Bio, but not your @username. Copy styled text, paste it in Edit profile, then check the 30 and 80 character counters.
  Copy and paste guide
  How copy-paste fancy text works under the hood, why the style survives pasting into Instagram, TikTok, Discord and games, and the few places it genuinely fails.
  Dyslexia fonts

@@ -445,7 +445,7 @@ Ver todas as plataformas →
 Texto para jogos e roleplay
  Estilos curtos para nomes dentro do jogo, placas e roleplay. O usuário da conta continua em letras comuns — salve só o que o jogo aceitar.
  Berry Avenue
- Fontes grátis para Berry Avenue no nome de exibição do Roblox — laços, script e versalete perto dos ~20 caracteres. Veja, copie, cole. Não é para o @usuário.
+ Fontes para Berry Avenue para copiar e colar: laços coquette, versalete preppy e emojis para o nome de exibição do Roblox. O @usuário fica simples.
  Nomes do Roblox
  Nomes bonitos para o Roblox: negrito, cursiva e vazado no nome de exibição (3–20). Renderiza ao digitar e copia com um toque; o @usuário continua simples.
  Adopt Me
@@ -471,6 +471,9 @@ Perguntas frequentes
  Meu texto é enviado para algum servidor? ＋ Não. A conversão acontece inteiramente no seu navegador, sem servidor: o que você digita nunca sai do dispositivo.
  Onde posso colar texto estilizado? ＋ Campos de exibição geralmente aceitam: nome exibido, bio, assinatura. Campos de busca não: @usuário, ID e hashtag só aceitam caracteres comuns. Cada página de plataforma detalha os casos.
  Por que aparecem quadradinhos (□) em outros aparelhos? ＋ O quadradinho significa que as fontes do outro aparelho não têm aquele glifo. Trocar o estilo normalmente resolve; letras fullwidth e símbolos comuns são os mais seguros. Cada cartão marca os riscos com ⚠.
+ Funciona no WhatsApp? ＋ Sim — e o Brasil é o maior mercado do WhatsApp, então as páginas foram pensadas para ele: nome do perfil (aprox. 25 caracteres), About e nomes de grupo aceitam os estilos. Para contatos de trabalho, deixe o nome em escrita comum e guarde o estilo para o About. A página do WhatsApp detalha os limites.
+ E nos jogos — Free Fire, Roblox, Adopt Me? ＋ Depende do campo: o nickname do Free Fire aceita estilos (aprox. 6–12 caracteres, molduras ꧁꧂ inclusas), enquanto o ID da conta e o @usuário do Roblox ficam sempre em caracteres comuns. Cada página de jogo lista o que passa no filtro e o que ele recusa.
+ Serve para Berry Avenue e roleplay? ＋ Sim — nomes curtos com molduras leves são o padrão do roleplay em jogos de vida. A página de Berry Avenue mostra combinações prontas, e as molduras de decoração funcionam com qualquer caractere, sem trocar as letras.
 Comece por aqui
  Letras coquette
  Laço e script para copiar. Não muda o usuário da conta.

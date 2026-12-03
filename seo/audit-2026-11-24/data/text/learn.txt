@@ -24,31 +24,35 @@ Guide 8 Discord fonts deep-dive
  Discord has two styling systems — markdown and Unicode — and they do different jobs. Where fancy fonts land in names, nicknames, statuses and messages.
 Guide 9 Instagram bio fonts
  Three text zones with three personalities: the 30-character Name, the 150-character Bio, and captions. Where fancy fonts belong — and a bio layout that works.
-Guide 10 Free Fire name styles
+Guide 10 TikTok bio fonts
+ Fancy fonts work in your TikTok Name and Bio, but not your @username. Copy styled text, paste it in Edit profile, then check the 30 and 80 character counters.
+Guide 11 Free Fire name styles
  How Free Fire nicknames work: the 6–12 character field, which styled letters survive the in-game font, how ꧁꧂ frames are assembled — plus ready examples.
-Guide 11 LingoJam alternatives
+Guide 12 LingoJam alternatives
  LingoJam still works — but when it&#x27;s down or too basic for you: honest alternatives compared, symbol libraries, IG-focused tools and live-preview generators.
-Guide 12 WhatsApp text guide
+Guide 13 WhatsApp text guide
  WhatsApp has native *bold* and _italic_ codes most people never use — plus where Unicode fonts work: name ~25, About ~139, messages ~65,536. Honest limits.
-Guide 13 Nickname ideas
+Guide 14 Nickname ideas
  Nickname formulas that beat random syllables — hobby + verb, mains, real-name derivatives, frames ꧁꧂ — with 50 examples grouped by look, sized for real limits.
-Guide 14 Japanese & Korean style text
+Guide 15 Japanese & Korean style text
  Katakana transliteration, Hangul look-alikes and fullwidth text: what each engine really does, who can read the output, and where each style survives.
-Guide 15 Best fancy font generator
+Guide 16 Best fancy font generator
  What separates a good fancy font generator from a bad one: style depth, live preview, safety, extras and cost — a checklist you can apply to any tool.
-Guide 16 Copy and paste guide
+Guide 17 Copy and paste guide
  How copy-paste fancy text works under the hood, why the style survives pasting into Instagram, TikTok, Discord and games, and the few places it genuinely fails.
-Guide 17 Blank space copy & paste
+Guide 18 Blank space copy & paste
  Why one blank pastes fine and another vanishes: the five invisible characters compared, with per-platform recipes and a troubleshooting matrix.
-Guide 18 What is a serif
+Guide 19 What is a serif
  Serif fonts explained: the small stroke-ends, the four classic families, when serif beats sans, and how to get serif-style text you can copy and paste.
-Guide 19 Fonts on iPhone
+Guide 20 Fonts on iPhone
  iOS has no system-wide font switch — what you can change (text size, bold, per-app fonts), what font apps really do, and where fancy text works.
-Guide 20 Famous font lookalikes
+Guide 21 Famous font lookalikes
  Cinzel, Canela, Anton, Permanent Marker, Calibri, Inter and more — what each famous font is, where you&#x27;ve seen it, and the closest Unicode you can paste.
-Guide 21 Yellow font on TikTok
+Guide 22 Yellow font on TikTok
  The yellow font meme on TikTok explained: what it signals, where it started, how creators color captions — and why you can&#x27;t paste colored text anywhere.
-Guide 22 Dyslexia fonts
+Guide 23 Dyslexia fonts
  Do OpenDyslexic and Dyslexie help reading? What studies found, what guidance recommends instead, and why fancy text works against readability.
-Guide 23 Coquette & preppy text
+Guide 24 Coquette & preppy text
  What the coquette aesthetic is, why there is no official coquette font, the ribbon-and-heart character kit behind it, and how coquette differs from preppy.
+Guide 25 Roblox display names
+ Display name vs username in Roblox: what the 7-day rule really means, what spaces and symbols pass, and how filters treat styled text.

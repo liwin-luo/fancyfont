@@ -1,12 +1,12 @@
 URL: /es/preppy-font-generator
-TITLE: Letras preppy — Generador para copiar y pegar | FancyFont
+TITLE: Letras preppy para copiar y pegar — Adopt Me y TikTok
 H1: Generador de letras preppy
 ---
 Inicio 
  → Estilos de letra 
  → Preppy 
 Generador de letras preppy
-Las letras preppy son versalitas limpias con un corazón ♡ ordenado: el estilo detrás de la mayoría de los nombres preppy de Adopt Me y de las bios de TikTok. Escribe Mila, Blair o Tess y las filas se arman mientras tecleas, un adorno por lado para que el nombre siga siendo lo importante.
+Las letras preppy son versalitas de Unicode que copias y pegas con un corazón ♡ ordenado: el estilo detrás de la mayoría de los nombres preppy de Adopt Me, de Roblox y de las bios de TikTok. Escribe Mila, Blair o Tess y las filas se arman mientras tecleas, un adorno por lado para que el nombre siga siendo lo importante. Abajo tienes nombres preppy listos para Adopt Me, Roblox y TikTok — toca uno para copiarlo.
  Las versalitas son letras modificadoras de Unicode que parecen mayúsculas de menor altura; el script y la burbuja son las segundas opciones, más suaves. El destello ✧ funciona cuando el corazón se siente demasiado dulce, y cada adorno es un símbolo aparte añadido alrededor de la fila que elijas.
  Tu texto Preppy 6 /120 caracteres 
 Buscar estilos… 🔍 
@@ -42,6 +42,8 @@ Corazones
 Moños
  ୨୧ᴘʀᴇᴘᴘʏ୨୧
  Estructura : ୨୧ + … + ୨୧
+Nombres preppy para Adopt Me, Roblox y TikTok
+ Cada nombre cabe en el nombre visible de Adopt Me (unos 20 caracteres, como muestra tu nombre visible de Roblox). Toca para copiar: el corazón ♡ y el destello ✧ son adornos comunes que la mayoría de dispositivos dibujan bien; si un adorno sale como un cuadro (□), copia la fila con el nombre en versalitas peladas y añade el adorno después.
 Cómo usarlo
  1 Escribe el nombre corto — una palabra de cinco letras o menos es el tamaño cómodo.
 2 Elige el adorno: un corazón ♡, un destello ✧, o nada en las filas peladas.
@@ -66,4 +68,6 @@ Herramientas relacionadas
  Versalitas
  Texto pequeño bonito: versalitas, superíndice y subíndice se dibujan en vivo al escribir y se copian con un toque, discretos para bios y firmas.
  Coquette
- Letras coquette gratis con lazo ୨୧. Copia y pega script para el nombre de Instagram o el apodo de Discord. No es un archivo de fuente para instalar.
+ Letras coquette para copiar y pegar: lazo ୨୧, emojis coquette y corazones ♡ para tu bio, TikTok o Adopt Me. Gratis, en el navegador, sin instalar una fuente.
+ Chicana
+ Texto de estilo chicano para copiar y pegar: gótica con un adorno por fila, más una línea script. Gratis en el navegador. No es una fuente ni un esténcil.

@@ -355,6 +355,19 @@ export const platformPagesEn: Record<string, { [L in Locale]?: PlatformPageCopy 
         "Paste, pass the filter, save.",
         "If refused, swap to the next candidate instead of tweaking symbols.",
       ],
+      extraSections: [
+        {
+          heading: "Style families that survive the Roblox filter",
+          paragraphs: [
+            "Not all styles face the filter equally. Whole-glyph replacements — bold 𝐁, script 𝓑, outline 𝔹, double-struck 𝔹 — swap one letter for one other letter, and these pass validation most reliably. Styles built from combining marks (strikethrough, zalgo) stack extra marks onto a base letter, and those added marks are exactly what the filter usually refuses.",
+            "The practical ladder: try bold or script first; if the filter refuses, step down to small caps or spaced letters; keep zalgo and strikethrough for games without name filters. Copy two or three candidates from different families before you open the settings screen, so a refusal costs you one paste instead of your one change window.",
+          ],
+          links: [
+            { slug: "bold-fonts", label: "Bold Font Generator" },
+            { slug: "small-caps-generator", label: "Small Caps Generator" },
+          ],
+        },
+      ],
       faq: [
         {
           q: "Why was my styled name rejected?",

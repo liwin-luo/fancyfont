@@ -419,6 +419,11 @@ Como usar
 2 Gere as candidatas aqui — cursiva e fullwidth são os clássicos da IG.
 3 Cole e confira os contadores de 30/150 caracteres.
 4 Depois de salvar, faça uma busca por você mesmo — mantenha uma versão simples na bio para ser encontrado.
+Nomes com acento: José, Vitória e a regra do A ao Z
+ No Brasil, tudo tem acento — José, Vitória, Conceição, até cidade tipo São Paulo — e aqui mora o detalhe: os alfabetos estilizados (cursiva, negrito, gótico) só cobrem as letras de A a Z sem acento. Na conversão, o é cai fora e José vira Jose; às vezes o acento reaparece torto sobre outra letra. Não é defeito do gerador: o Unicode simplesmente não tem versão estilizada para letra acentuada.
+ Resolve de três jeitos. Um: nome em texto comum com decoração em volta — ✦José✦ guarda o acento porque as letras são normais. Dois: soltar o acento e ficar com Jose, praxe antiga em apelido brasileiro na internet. Três, o híbrido que a gente recomenda: Nome do perfil estilizado sem acento e a grafia completa na bio, para quem procura te encontrar.
+Fontes cursivas para testar com nomes sem acento → 
+ Estilos aesthetic para a bio completa → 
 Guias relacionadas
  Limites de caracteres
  Limites de nick e bio no Instagram, TikTok, Discord, WhatsApp, Roblox e Free Fire: como os caracteres contam e o que fazer no limite.
@@ -432,3 +437,5 @@ Instagram: perguntas frequentes
  Caracteres estilizados gastam mais rápido os meus 30/150 caracteres? ＋ Em geral não — letras em cursiva, negrito e fullwidth contam uma a uma, igual às letras comuns. Alguns símbolos pesados podem contar como largura de exibição 2, então confira o contador da própria IG depois de colar.
  Fontes estilizadas funcionam em Stories ou Reels? ＋ Não como estilos de caractere — o texto de Stories e Reels usa o menu de fontes do próprio Instagram, separado do que você cola. O Unicode estilizado pertence ao Nome e à Bio; nos Stories, escolha entre os estilos nativos.
  Essa ferramenta de fontes para Instagram é grátis? ＋ Sim — grátis, sem cadastro, e nada é instalado ou conectado à sua conta. Você copia os caracteres aqui e cola você mesmo no Instagram.
+ Por que o acento do meu nome some quando eu estilizo? ＋ Porque os alfabetos estilizados só cobrem as 26 letras sem acento — não existe É cursivo nem Ã em negrito. O conversor troca letra por letra e o acento fica sem assento. Para não perder, decore o texto normal (✦Vitória✦) ou adote a versão sem acento, que é o padrão em nickname por aqui.
+ E o ç de Conceição? Também some na conversão? ＋ Some junto — a cedilha não tem versão estilizada nesses alfabetos. Vale a mesma saída do José: símbolos em volta do texto normal preservam o ç, e Conceicao sem cedilha é coisa comum em @ e nickname. Se o ç for inegociável, deixe o nome simples e invista o estilo em outra parte da bio.

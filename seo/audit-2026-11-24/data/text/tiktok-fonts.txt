@@ -1,5 +1,5 @@
 URL: /tiktok-fonts
-TITLE: TikTok Font Generator — Nickname ~24 & Bio ~80
+TITLE: TikTok Font Generator — Name up to 30 & Bio 80
 H1: TikTok Font Generator
 ---
 Home 
@@ -9,9 +9,9 @@ TikTok Font Generator
 TikTok nicknames accept fancy Unicode characters, and the bio takes most styles too. Type your nickname below — gamer frames, script, fullwidth — and tap to copy.
  Watch the boundary: your @handle only takes plain characters, and hashtags with fancy characters won&#x27;t match. Styles belong in the nickname and bio.
  TikTok: limits & rules
- Nickname About 24 characters — trust the edit screen&#x27;s counter 
+ Nickname Up to 30 characters — trust the edit screen&#x27;s counter 
  Bio About 80 characters, fancy symbols count in 
- @handle Letters/digits/dots/underscores only — no fancy characters 
+ @handle 2–24 letters, digits, dots or underscores — no fancy characters 
 😎
  ꧁starlight꧂
  bios accept fancy text too ✨
@@ -426,6 +426,8 @@ Related guides
  Fancy names are ordinary text — they don&#x27;t trigger bans. Where platforms actually draw lines: whitelists, search mismatch, and impersonation.
  Fancy text in usernames
  Usernames, display names and bios follow three different rulebooks. Per-field and per-platform verdicts for IG, TikTok, Discord, WhatsApp, Roblox and shooters.
+ TikTok bio fonts
+ Fancy fonts work in your TikTok Name and Bio, but not your @username. Copy styled text, paste it in Edit profile, then check the 30 and 80 character counters.
  Fonts on iPhone
  iOS has no system-wide font switch — what you can change (text size, bold, per-app fonts), what font apps really do, and where fancy text works.
  Yellow font on TikTok
@@ -440,5 +442,5 @@ TikTok FAQ
  Can I use fancy fonts in captions? ＋ Yes, captions accept the characters. But hashtags must stay plain or the tag won&#x27;t resolve.
  Why did my name fail to save? ＋ TikTok validates nicknames with a blocklist; a few exotic symbols trip it. Swap the decoration for a safer one (♡ ★ 『』) and retry.
  Why does my nickname show boxes on older Androids? ＋ Those devices lack fonts for the heavier styles — combining marks and rare stacks fail first. Script, bold and common frames (꧁꧂ ★ ♡) survive the widest range of phones.
- Do fancy characters count more toward the nickname or bio limit? ＋ Usually one each — but some heavy symbols count as display width 2. With only ~24 name characters to play with, watch the edit screen&#x27;s counter before saving.
- How often can I change my TikTok nickname? ＋ Nickname edits are rate-limited, so a failed save can lock you out for a while. Decide here first, star two candidates, and only paste one you&#x27;re confident in.
+ Do fancy characters count more toward the nickname or bio limit? ＋ Usually one each — but some heavy symbols count as display width 2. With only 30 name characters to play with, watch the edit screen&#x27;s counter before saving.
+ How often can I change my TikTok nickname? ＋ TikTok lets you change your nickname once every 7 days, so decide here first — star two candidates and paste the one you&#x27;re confident in.

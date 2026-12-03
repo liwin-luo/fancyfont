@@ -24,6 +24,7 @@ On this page
 A bio layout that works
  The layout above balances pretty and findable: the display name carries the style (𝓈𝓊𝓃𝓈ℯ𝓉), the first bio line states what you do in decorated plain text, small caps add a quiet signature line, and the last line keeps location or contact in ordinary characters. 
  The plain-text rule matters more than it looks: IG search and tag pages match ordinary characters, so one plain line in the bio keeps you discoverable while everything else stays styled.
+ On TikTok? The fields work differently — see TikTok bio fonts . 
  Line one styles the identity, line two says what you do, line three adds character, line four anchors with plain text.
 Limits and the lookup trade-off
  ■ Name: 30 characters, and decorations count — a double frame eats 4 of them. 

@@ -422,6 +422,10 @@ So funktioniert’s
 2 Kandidaten hier generieren — Schreibschrift und Fullwidth sind die IG-Klassiker.
 3 Einfügen und die 30/150-Zeichenzähler prüfen.
 4 Nach dem Speichern einmal selbst suchen — eine schlichte Version in der Bio behalten.
+Umlaute: das ä-ö-ü-Problem
+ Unicode-Stilalphabete decken nur A–Z ab — ä, ö, ü und ß haben keine stilisierten Formen. Konvertiere „Müller“ in einen Schreibschrift-Stil, bleibt das ü als einziges Zeichen schlicht stehen; „Schäfer“ und „Größe“ treffen es genauso.
+ Drei Auswege: den reinen Text dekorieren (✦Müller✦), die Umschrift nach DIN 5008 nutzen — Schaefer, Mueller, Grosse, die amtliche Schreibweise ohne Umlaute, wie sie auch im Reisepass steht — oder gleich einen umlautfreien Nickname wählen.
+Schreibschrift für umlautfreie Namen → 
 Weitere Guides
  Zeichenlimits
  Spitznamen- und Bio-Limits für Instagram, TikTok, Discord, WhatsApp, Roblox und Shooter — wie Zierzeichen zählen und was du am Limit tun kannst.
@@ -435,3 +439,5 @@ Instagram FAQ
  Verbrauchen Fancy-Zeichen mein 30/150-Limit schneller? ＋ Meistens nein — Schreibschrift-, Fett- und Fullwidth-Buchstaben zählen je eins, genauso wie normale Buchstaben. Einige schwere Symbole können als Anzeigebreite 2 zählen; prüfe nach dem Einfügen IGs eigenen Zähler.
  Funktionieren Fancy Fonts in Stories oder Reels? ＋ Nicht als Zeichenstile — Stories- und Reels-Text nutzt Instagrams In-App-Fontmenü, das vom Einfügen getrennt ist. Fancy Unicode gehört in Name und Bio; in Stories wähle aus den eingebauten Stilen.
  Ist dieses Instagram-Font-Tool kostenlos? ＋ Ja — kostenlos, ohne Anmeldung, und es wird nichts installiert oder mit deinem Konto verbunden. Du kopierst die Zeichen hier und fügst sie selbst in Instagram ein.
+ Warum bleibt mein ä im Instagram-Namen unstilisiert? ＋ Weil es kein stilisiertes ä gibt — Stilalphabete kennen nur A–Z. In 𝐒𝐜𝐡ä𝐟𝐞𝐫 steht das ä deshalb schlicht zwischen fetten Buchstaben. Entweder bewusst als Akzent nutzen oder zur Umschrift greifen: Schaefer statt Schäfer.
+ Ist „Mueller“ statt „Müller“ falsch geschrieben? ＋ Nein — ae, oe, ue und ss sind die amtliche Umschrift nach DIN 5008, so stehen Namen ohne Umlaute im Reisepass. Für einen Anzeigenamen ist Mueller damit korrekt und suchbar; der gestylte Mischmasch aus plain und stilisiert ist es nie.

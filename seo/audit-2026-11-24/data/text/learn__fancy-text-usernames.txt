@@ -25,7 +25,7 @@ On this page
  Bio / signature / About ✅ Mostly Presentation plus search on some platforms 
 Per-platform verdicts
  ■ Instagram: display Name ✅ (30 chars), bio ✅ (150), @username ❌ plain only. 
- ■ TikTok: nickname ✅ (about 24), bio ✅ (about 80), @handle ❌. 
+ ■ TikTok: nickname ✅ (up to 30), bio ✅ (about 80), @handle ❌. 
  ■ Discord: display name ✅ and per-server nicknames ✅ (about 32), messages ✅, @mentions ❌. 
  ■ WhatsApp: profile name ✅ (about 25), About ✅ (about 139). 
  ■ Roblox: display name ✅ but the filter is strict — whole-glyph styles pass, combining marks usually fail. @username ❌ plain. 

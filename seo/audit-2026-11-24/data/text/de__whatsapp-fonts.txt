@@ -422,6 +422,10 @@ So funktioniert’s
 2 Kandidaten hier generieren und einen kopieren.
 3 Einfügen und speichern.
 4 Einen Kontakt fragen, wie es dargestellt wird — alte Androids sind die üblichen Kästchen-Sünder.
+Straße, Vereinsleben und der richtige Ton
+ Auch ß hat keine stilisierte Form: In 𝐒𝐭𝐫𝐚ß𝐞 bleibt es schlicht zwischen fetten Buchstaben stehen. Sauberer ist die Umschrift Strasse — genau so schreiben Buchungen und alte Systeme ohnehin. Lieber konsequent ß oder konsequent ss, nicht mischen.
+ WhatsApp ist in Deutschland das Medium von Familie, Mannschaft und Verein. Für den Vereinschat gilt dasselbe wie für die Familiengruppe: dezente Stile reichen, Erkennbarkeit gewinnt. Der echte Name gehört ins Profil, die Deko in die Info-Zeile — so wirst du auch nach der nächsten Chorprobe noch gefunden.
+Fette Betonung für Nachrichten → 
 Weitere Tools
  Umgedreht
  Spiegle jeden Buchstaben und drehe die Zeile um — a wird ɐ, ! wird ¡. Tippen, Umkippen zusehen, ein Tipp zum Kopieren. Gut unterstützt in Bios und Nachrichten.
@@ -432,3 +436,5 @@ WhatsApp FAQ
  Warum zeigt mein Name bei manchen Kontakten Kästchen? ＋ Ihr Handy hat die Fonts für diese Glyphen nicht — alte Androids sind die üblichen Sünder. Lass vor dem Speichern einen Kontakt prüfen und behalte eine schlichtere Variante als Reserve markiert.
  Soll ich in Arbeitsgruppen einen ausgefallenen Namen nutzen? ＋ Lieber nicht — Kollegen finden und speichern dich über den Namen, und ein dekorierter geht leicht verloren. Halte deinen echten Namen schlicht für die Arbeit und verlege den Stil in die Info-Zeile oder private Chats.
  Können Screenreader gestylte WhatsApp-Namen lesen? ＋ Sie versuchen es, aber 𝓂𝒾𝓁𝓀 𝓉𝑒𝒶 kommt evtl. als Liste von „Schreibschrift“-Buchstabennamen heraus. Halte den Stil auf Profilname und Info beschränkt; schreibe Nachrichten, die verstanden werden müssen, in normalem Text.
+ Was passiert mit ß in gestyltem WhatsApp-Text? ＋ ß bleibt schlicht, denn Unicode hat keine stilisierte Form dafür — 𝐒𝐭𝐫𝐚ß𝐞 mischt fette und normale Zeichen. Für einen einheitlichen Look schreib Straße als Strasse, die amtliche Umschrift, und bleib dabei konsequent.
+ Kann ich den Namen unserer Familien- oder Verein-Gruppe stylen? ＋ Ja, Gruppennamen nehmen dieselben Zeichen wie Profilnamen — das Feld ist nur kurz. Bewährt hat sich: echter Gruppenname, höchstens ein dezentes Symbolpaar dazu („★ Stammtisch ★“). Ein ganzes Symbolwort wird bei 30 Mitgliedern schnell unlesbar.

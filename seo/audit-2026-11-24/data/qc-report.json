@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-26T14:45:19.548Z",
- "n": 278,
+ "generated": "2026-12-03T10:45:03.071Z",
+ "n": 280,
  "dupTitles": [],
  "dupDescs": [
   [
@@ -41,45 +41,21 @@
  ],
  "topPairs": [
   {
-   "a": "zh/bilibili-fonts",
-   "b": "zh/wechat-fonts",
-   "ab": 0.84,
-   "ba": 0.85
-  },
-  {
-   "a": "zh/qq-fonts",
-   "b": "zh/wechat-fonts",
-   "ab": 0.83,
-   "ba": 0.85
-  },
-  {
-   "a": "zh/douyin-fonts",
-   "b": "zh/xiaohongshu-fonts",
-   "ab": 0.84,
-   "ba": 0.84
-  },
-  {
    "a": "zh/fortnite-name-generator",
    "b": "zh/free-fire-name-generator",
    "ab": 0.8,
    "ba": 0.84
   },
   {
-   "a": "zh/bilibili-fonts",
-   "b": "zh/qq-fonts",
-   "ab": 0.83,
-   "ba": 0.83
-  },
-  {
    "a": "zh/tiktok-fonts",
    "b": "zh/weibo-fonts",
    "ab": 0.82,
-   "ba": 0.83
+   "ba": 0.76
   },
   {
    "a": "zh/whatsapp-fonts",
    "b": "zh/youtube-fonts",
-   "ab": 0.81,
+   "ab": 0.69,
    "ba": 0.82
   },
   {
@@ -90,12 +66,6 @@
   },
   {
    "a": "zh/adopt-me-fonts",
-   "b": "zh/whatsapp-fonts",
-   "ab": 0.78,
-   "ba": 0.81
-  },
-  {
-   "a": "zh/adopt-me-fonts",
    "b": "zh/youtube-fonts",
    "ab": 0.78,
    "ba": 0.81
@@ -108,12 +78,6 @@
   },
   {
    "a": "zh/cod-name-generator",
-   "b": "zh/whatsapp-fonts",
-   "ab": 0.78,
-   "ba": 0.81
-  },
-  {
-   "a": "zh/cod-name-generator",
    "b": "zh/youtube-fonts",
    "ab": 0.78,
    "ba": 0.81
@@ -122,19 +86,13 @@
    "a": "zh/facebook-fonts",
    "b": "zh/whatsapp-fonts",
    "ab": 0.81,
-   "ba": 0.81
+   "ba": 0.69
   },
   {
    "a": "zh/facebook-fonts",
    "b": "zh/youtube-fonts",
    "ab": 0.81,
    "ba": 0.81
-  },
-  {
-   "a": "pt-br/free-fire-name-generator",
-   "b": "pt-br/roblox-name-generator",
-   "ab": 0.8,
-   "ba": 0.72
   },
   {
    "a": "de/cod-name-generator",
@@ -143,16 +101,10 @@
    "ba": 0.79
   },
   {
-   "a": "pt-br/cod-name-generator",
-   "b": "pt-br/free-fire-name-generator",
-   "ab": 0.63,
-   "ba": 0.79
-  },
-  {
-   "a": "pt-br/free-fire-name-generator",
-   "b": "pt-br/game-name-generator",
-   "ab": 0.78,
-   "ba": 0.72
+   "a": "zh/bilibili-fonts",
+   "b": "zh/qq-fonts",
+   "ab": 0.79,
+   "ba": 0.77
   },
   {
    "a": "zh/adopt-me-fonts",
@@ -161,28 +113,40 @@
    "ba": 0.78
   },
   {
-   "a": "de/discord-fonts",
-   "b": "de/tiktok-fonts",
+   "a": "zh/adopt-me-fonts",
+   "b": "zh/whatsapp-fonts",
+   "ab": 0.78,
+   "ba": 0.69
+  },
+  {
+   "a": "zh/bilibili-fonts",
+   "b": "zh/wechat-fonts",
    "ab": 0.77,
-   "ba": 0.74
+   "ba": 0.78
+  },
+  {
+   "a": "zh/cod-name-generator",
+   "b": "zh/whatsapp-fonts",
+   "ab": 0.78,
+   "ba": 0.69
+  },
+  {
+   "a": "zh/qq-fonts",
+   "b": "zh/wechat-fonts",
+   "ab": 0.76,
+   "ba": 0.78
   },
   {
    "a": "de/facebook-fonts",
    "b": "de/instagram-fonts",
    "ab": 0.77,
-   "ba": 0.74
+   "ba": 0.67
   },
   {
    "a": "de/facebook-fonts",
    "b": "de/youtube-fonts",
    "ab": 0.77,
    "ba": 0.76
-  },
-  {
-   "a": "zh/game-name-generator",
-   "b": "zh/wechat-fonts",
-   "ab": 0.72,
-   "ba": 0.77
   },
   {
    "a": "de/cod-name-generator",
@@ -193,26 +157,20 @@
   {
    "a": "de/discord-fonts",
    "b": "de/facebook-fonts",
-   "ab": 0.75,
+   "ab": 0.67,
    "ba": 0.76
-  },
-  {
-   "a": "de/discord-fonts",
-   "b": "de/instagram-fonts",
-   "ab": 0.76,
-   "ba": 0.74
   },
   {
    "a": "de/facebook-fonts",
    "b": "de/tiktok-fonts",
    "ab": 0.76,
-   "ba": 0.73
+   "ba": 0.66
   },
   {
    "a": "de/facebook-fonts",
    "b": "de/whatsapp-fonts",
    "ab": 0.76,
-   "ba": 0.75
+   "ba": 0.67
   },
   {
    "a": "de/fortnite-name-generator",
@@ -229,32 +187,14 @@
   {
    "a": "de/instagram-fonts",
    "b": "de/youtube-fonts",
-   "ab": 0.74,
+   "ab": 0.67,
    "ba": 0.76
   },
   {
-   "a": "de/tiktok-fonts",
-   "b": "de/whatsapp-fonts",
-   "ab": 0.74,
-   "ba": 0.76
-  },
-  {
-   "a": "pt-br/fortnite-name-generator",
-   "b": "pt-br/free-fire-name-generator",
-   "ab": 0.63,
-   "ba": 0.76
-  },
-  {
-   "a": "pt-br/free-fire-name-generator",
-   "b": "pt-br/tiktok-fonts",
+   "a": "zh/douyin-fonts",
+   "b": "zh/xiaohongshu-fonts",
    "ab": 0.76,
-   "ba": 0.68
-  },
-  {
-   "a": "zh/bilibili-fonts",
-   "b": "zh/game-name-generator",
-   "ab": 0.76,
-   "ba": 0.72
+   "ba": 0.76
   },
   {
    "a": "zh/free-fire-name-generator",
@@ -270,15 +210,75 @@
   },
   {
    "a": "de/discord-fonts",
-   "b": "de/whatsapp-fonts",
-   "ab": 0.75,
+   "b": "de/youtube-fonts",
+   "ab": 0.67,
    "ba": 0.75
   },
   {
-   "a": "de/discord-fonts",
-   "b": "de/youtube-fonts",
+   "a": "de/fortnite-name-generator",
+   "b": "de/game-name-generator",
    "ab": 0.75,
+   "ba": 0.74
+  },
+  {
+   "a": "de/tiktok-fonts",
+   "b": "de/youtube-fonts",
+   "ab": 0.66,
    "ba": 0.75
+  },
+  {
+   "a": "de/whatsapp-fonts",
+   "b": "de/youtube-fonts",
+   "ab": 0.67,
+   "ba": 0.75
+  },
+  {
+   "a": "zh/bilibili-fonts",
+   "b": "zh/free-fire-name-generator",
+   "ab": 0.61,
+   "ba": 0.75
+  },
+  {
+   "a": "zh/free-fire-name-generator",
+   "b": "zh/qq-fonts",
+   "ab": 0.74,
+   "ba": 0.6
+  },
+  {
+   "a": "zh/free-fire-name-generator",
+   "b": "zh/wechat-fonts",
+   "ab": 0.74,
+   "ba": 0.62
+  },
+  {
+   "a": "zh/game-name-generator",
+   "b": "zh/qq-fonts",
+   "ab": 0.74,
+   "ba": 0.71
+  },
+  {
+   "a": "zh/fortnite-name-generator",
+   "b": "zh/game-name-generator",
+   "ab": 0.73,
+   "ba": 0.63
+  },
+  {
+   "a": "de/cod-name-generator",
+   "b": "de/facebook-fonts",
+   "ab": 0.68,
+   "ba": 0.72
+  },
+  {
+   "a": "de/facebook-fonts",
+   "b": "de/fortnite-name-generator",
+   "ab": 0.72,
+   "ba": 0.7
+  },
+  {
+   "a": "es/discord-fonts",
+   "b": "es/instagram-fonts",
+   "ab": 0.72,
+   "ba": 0.59
   }
  ],
  "pages": [
@@ -367,7 +367,7 @@
   {
    "slug": "adopt-me-fonts",
    "locale": "en",
-   "wc": 2068,
+   "wc": 2069,
    "title": "Adopt Me Fonts That Work – Roblox Display Names",
    "titleLen": 47,
    "desc": "Adopt Me fonts that fit your Roblox display name — preppy hearts and cute bows near the ~20 character limit. Preview, copy, then save on Roblox.",
@@ -461,21 +461,21 @@
   {
    "slug": "berry-avenue-fonts",
    "locale": "en",
-   "wc": 1897,
-   "title": "Berry Avenue Fonts — Free Copy & Paste (~20 Chars)",
-   "titleLen": 50,
-   "desc": "Free Berry Avenue fonts for your Roblox display name — bows, script and small caps near the ~20 limit. Preview, copy, paste. Not for the @username.",
-   "descLen": 147,
+   "wc": 2144,
+   "title": "Berry Avenue Fonts — Copy & Paste Names, Bios & Emoji Combos",
+   "titleLen": 60,
+   "desc": "Berry Avenue fonts to copy and paste — coquette bows, preppy caps and emoji combos for your Roblox display name. About 20 characters fit; @username stays plain.",
+   "descLen": 160,
    "canonical": "https://fancyfont.tools/berry-avenue-fonts/",
    "h1s": [
-    "Berry Avenue Fonts Generator"
+    "Berry Avenue Fonts: Copy & Paste Names, Bios & Emoji Combos"
    ],
-   "h2n": 7,
-   "h3n": 0,
-   "listN": 4,
-   "tabN": 1,
-   "paras": 224,
-   "textWall": 49,
+   "h2n": 9,
+   "h3n": 4,
+   "listN": 8,
+   "tabN": 2,
+   "paras": 226,
+   "textWall": 62,
    "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
@@ -484,10 +484,10 @@
     "HowTo",
     "BreadcrumbList"
    ],
-   "phraseN": 3,
+   "phraseN": 6,
    "headWord": "avenue",
-   "headN": 16,
-   "per500": 0.79,
+   "headN": 22,
+   "per500": 1.4,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -499,10 +499,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1828,
+   "shingleN": 2062,
    "twin": {
     "twin": "adopt-me-fonts",
-    "c": 0.61
+    "c": 0.54
    }
   },
   {
@@ -784,13 +784,13 @@
    "shingleN": 1782,
    "twin": {
     "twin": "pubg-name-generator",
-    "c": 0.66
+    "c": 0.67
    }
   },
   {
    "slug": "contact",
    "locale": "en",
-   "wc": 90,
+   "wc": 293,
    "title": "Contact — FancyFont",
    "titleLen": 19,
    "desc": "One inbox reaches the team: hello@fancyfont.tools",
@@ -799,19 +799,19 @@
    "h1s": [
     "Contact us"
    ],
-   "h2n": 2,
+   "h2n": 5,
    "h3n": 0,
    "listN": 1,
    "tabN": 0,
-   "paras": 4,
-   "textWall": 31,
+   "paras": 10,
+   "textWall": 40,
    "internalLinks": 1,
    "genericAnchor": 0,
    "jsonld": [],
    "phraseN": 2,
    "headWord": "contact",
    "headN": 2,
-   "per500": 11.11,
+   "per500": 3.41,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -823,10 +823,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 99,
+   "shingleN": 306,
    "twin": {
     "twin": "privacy",
-    "c": 0.01
+    "c": 0
    }
   },
   {
@@ -879,7 +879,7 @@
   {
    "slug": "coquette-font-generator",
    "locale": "en",
-   "wc": 805,
+   "wc": 806,
    "title": "Coquette Font Generator — Copy Paste Ribbon Letters",
    "titleLen": 51,
    "desc": "Coquette font generator — Free coquette fancy-text letters with a ୨୧ ribbon bow. Copy and paste script text for Instagram names and Discord nicknames —…",
@@ -904,7 +904,7 @@
    ],
    "phraseN": 1,
    "headWord": "coquette",
-   "headN": 12,
+   "headN": 13,
    "per500": 0.62,
    "clicheHits": {},
    "hypeHits": [],
@@ -917,7 +917,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 820,
+   "shingleN": 821,
    "twin": {
     "twin": "heart-font-generator",
     "c": 0.28
@@ -973,7 +973,7 @@
   {
    "slug": "cursive-fonts",
    "locale": "en",
-   "wc": 1105,
+   "wc": 1137,
    "title": "Cursive Font Generator — Script Styles, Copy & Paste",
    "titleLen": 52,
    "desc": "Cursive fonts — ℋℯ𝓁𝓁ℴ — turn plain letters into flowing cursive like this. 180+ styles, live preview, one-tap copy for IG, TikTok and game names. Free.",
@@ -986,9 +986,9 @@
    "h3n": 0,
    "listN": 5,
    "tabN": 0,
-   "paras": 61,
+   "paras": 63,
    "textWall": 98,
-   "internalLinks": 13,
+   "internalLinks": 14,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -999,7 +999,7 @@
    "phraseN": 1,
    "headWord": "cursive",
    "headN": 21,
-   "per500": 0.45,
+   "per500": 0.44,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -1011,16 +1011,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1143,
+   "shingleN": 1175,
    "twin": {
-    "twin": "bold-fonts",
-    "c": 0.16
+    "twin": "learn",
+    "c": 0.18
    }
   },
   {
    "slug": "cute-fonts",
    "locale": "en",
-   "wc": 649,
+   "wc": 650,
    "title": "Cute Font Generator — Hearts, Bows & Soft Frames",
    "titleLen": 48,
    "desc": "Cute fonts — 🅒🅤🅣🅔 — soft, rounded letters like this for bios and nicknames. 180+ styles, live preview, one-tap copy. Free.",
@@ -1058,7 +1058,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 666,
+   "shingleN": 667,
    "twin": {
     "twin": "coquette-font-generator",
     "c": 0.25
@@ -1158,7 +1158,7 @@
   {
    "slug": "de/aesthetic-fonts",
    "locale": "de",
-   "wc": 520,
+   "wc": 721,
    "title": "Aesthetic Schrift Generator — Fullwidth & Vaporwave",
    "titleLen": 51,
    "desc": "ＡＥＳＴＨＥＴＩＣ-Fullwidth-Buchstaben — der Vaporwave-Look — mit ✧ ｡ﾟ-Herz-Kombis. Live-Vorschau, ein Tipp zum Kopieren für Bios und Captions.",
@@ -1167,12 +1167,12 @@
    "h1s": [
     "Aesthetic Schrift Generator"
    ],
-   "h2n": 5,
+   "h2n": 6,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 44,
-   "textWall": 32,
+   "paras": 48,
+   "textWall": 60,
    "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
@@ -1196,16 +1196,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 556,
+   "shingleN": 766,
    "twin": {
-    "twin": "de/elegant-font-generator",
-    "c": 0.17
+    "twin": "de/preppy-font-generator",
+    "c": 0.12
    }
   },
   {
    "slug": "de/anleitung/account-safety",
    "locale": "de",
-   "wc": 364,
+   "wc": 668,
    "title": "Führt ein Ziername zur Sperre? Plattform-Regeln",
    "titleLen": 47,
    "desc": "Gestylte Namen sind normaler Text — sie lösen keine Sperren aus. Wo Plattformen tatsächlich Grenzen ziehen: Whitelists, Suchprobleme und Identitätsmissbrauch.",
@@ -1214,12 +1214,12 @@
    "h1s": [
     "Account-Sicherheit bei gestylten Namen: die echten Regeln"
    ],
-   "h2n": 5,
+   "h2n": 7,
    "h3n": 0,
    "listN": 4,
    "tabN": 0,
-   "paras": 17,
-   "textWall": 29,
+   "paras": 24,
+   "textWall": 43,
    "internalLinks": 5,
    "genericAnchor": 0,
    "jsonld": [
@@ -1242,10 +1242,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 377,
+   "shingleN": 680,
    "twin": {
-    "twin": "de/anleitung/name-length-limits",
-    "c": 0.03
+    "twin": "de/anleitung/why-boxes-appear",
+    "c": 0.01
    }
   },
   {
@@ -1946,7 +1946,7 @@
   {
    "slug": "de/discord-fonts",
    "locale": "de",
-   "wc": 1567,
+   "wc": 1734,
    "title": "Discord Text stylen — Namen, Status & Nachrichten",
    "titleLen": 49,
    "desc": "𝗗𝗶𝘀𝗰𝗼𝗿𝗱-Schrift für Servernamen und Nachrichten. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
@@ -1955,13 +1955,13 @@
    "h1s": [
     "Discord Font Generator"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 220,
-   "textWall": 26,
-   "internalLinks": 4,
+   "paras": 224,
+   "textWall": 39,
+   "internalLinks": 5,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -1971,8 +1971,8 @@
    ],
    "phraseN": 1,
    "headWord": "discord",
-   "headN": 11,
-   "per500": 0.32,
+   "headN": 13,
+   "per500": 0.29,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -1984,10 +1984,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1544,
+   "shingleN": 1729,
    "twin": {
     "twin": "de/tiktok-fonts",
-    "c": 0.77
+    "c": 0.68
    }
   },
   {
@@ -2228,7 +2228,7 @@
   {
    "slug": "de/gothic-fonts",
    "locale": "de",
-   "wc": 542,
+   "wc": 714,
    "title": "Fraktur Schrift Generator — Old English Schwarzletter",
    "titleLen": 53,
    "desc": "𝔊𝔬𝔱𝔥𝔦𝔠 — Fraktur wie diese, live aus deinem Text. 180+ Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
@@ -2237,12 +2237,12 @@
    "h1s": [
     "Fraktur Schrift Generator"
    ],
-   "h2n": 5,
+   "h2n": 6,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 42,
-   "textWall": 32,
+   "paras": 46,
+   "textWall": 45,
    "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
@@ -2253,7 +2253,7 @@
    ],
    "phraseN": 0,
    "headWord": "gothic",
-   "headN": 1,
+   "headN": 2,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -2266,10 +2266,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 594,
+   "shingleN": 771,
    "twin": {
     "twin": "de/dark-font-generator",
-    "c": 0.21
+    "c": 0.16
    }
   },
   {
@@ -2367,7 +2367,7 @@
   {
    "slug": "de/instagram-fonts",
    "locale": "de",
-   "wc": 1599,
+   "wc": 1756,
    "title": "Instagram Fonts kopieren — Name 30 & Bio 150",
    "titleLen": 44,
    "desc": "Ⓘⓝⓢⓣⓐ — Zierfonts für dein Instagram-Bio und Captions. 180+ Unicode-Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
@@ -2376,13 +2376,13 @@
    "h1s": [
     "Instagram Font Generator"
    ],
-   "h2n": 7,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 220,
-   "textWall": 28,
-   "internalLinks": 4,
+   "paras": 224,
+   "textWall": 39,
+   "internalLinks": 5,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -2392,8 +2392,8 @@
    ],
    "phraseN": 1,
    "headWord": "instagram",
-   "headN": 12,
-   "per500": 0.31,
+   "headN": 13,
+   "per500": 0.28,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -2405,10 +2405,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1595,
+   "shingleN": 1760,
    "twin": {
     "twin": "de/tiktok-fonts",
-    "c": 0.74
+    "c": 0.68
    }
   },
   {
@@ -2505,7 +2505,7 @@
   {
    "slug": "de/preppy-font-generator",
    "locale": "de",
-   "wc": 630,
+   "wc": 649,
    "title": "Preppy Schrift Generator — Kapitälchen & Herz ♡",
    "titleLen": 47,
    "desc": "Preppy-Schriften: saubere Kapitälchen mit einem ordentlichen Herz ♡. Kopieren und einfügen in Bios, TikTok-Namen und Adopt Me-Anzeigenamen — kostenlos.",
@@ -2518,9 +2518,9 @@
    "h3n": 0,
    "listN": 3,
    "tabN": 0,
-   "paras": 43,
+   "paras": 45,
    "textWall": 53,
-   "internalLinks": 6,
+   "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -2543,7 +2543,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 667,
+   "shingleN": 688,
    "twin": {
     "twin": "de/heart-font-generator",
     "c": 0.15
@@ -2821,7 +2821,7 @@
   {
    "slug": "de/tiktok-fonts",
    "locale": "de",
-   "wc": 1623,
+   "wc": 1784,
    "title": "TikTok Schrift Generator — Nickname ~24 & Bio ~80",
    "titleLen": 49,
    "desc": "𝗧𝗶𝗸𝗧𝗼𝗸-Schrift, die in Captions und Bios auffällt. 180+ Unicode-Stile, Live-Vorschau, ein Tipp zum Kopieren. Gratis.",
@@ -2830,13 +2830,13 @@
    "h1s": [
     "TikTok Font Generator"
    ],
-   "h2n": 7,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 220,
-   "textWall": 30,
-   "internalLinks": 4,
+   "paras": 224,
+   "textWall": 41,
+   "internalLinks": 5,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -2846,8 +2846,8 @@
    ],
    "phraseN": 1,
    "headWord": "tiktok",
-   "headN": 10,
-   "per500": 0.31,
+   "headN": 11,
+   "per500": 0.28,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -2859,10 +2859,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1593,
+   "shingleN": 1762,
    "twin": {
     "twin": "de/instagram-fonts",
-    "c": 0.75
+    "c": 0.68
    }
   },
   {
@@ -2962,7 +2962,7 @@
   {
    "slug": "de/whatsapp-fonts",
    "locale": "de",
-   "wc": 1592,
+   "wc": 1763,
    "title": "WhatsApp Font Generator — Name ~25 & Info ~139",
    "titleLen": 46,
    "desc": "Unicode-Fonts für den WhatsApp-Profilnamen (ca. 25 Zeichen) und die Info-Zeile (ca. 139). Stile überleben Nachrichten komplett — kopieren mit einem Tipp.",
@@ -2971,13 +2971,13 @@
    "h1s": [
     "WhatsApp Font Generator"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 218,
-   "textWall": 34,
-   "internalLinks": 3,
+   "paras": 222,
+   "textWall": 46,
+   "internalLinks": 4,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -2987,8 +2987,8 @@
    ],
    "phraseN": 1,
    "headWord": "whatsapp",
-   "headN": 12,
-   "per500": 0.31,
+   "headN": 14,
+   "per500": 0.28,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -3000,10 +3000,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1558,
+   "shingleN": 1732,
    "twin": {
     "twin": "de/tiktok-fonts",
-    "c": 0.76
+    "c": 0.68
    }
   },
   {
@@ -3241,7 +3241,7 @@
   {
    "slug": "es/adopt-me-fonts",
    "locale": "es",
-   "wc": 2045,
+   "wc": 2040,
    "title": "Fuentes para Adopt Me que caben – Nombres visibles de Roblox",
    "titleLen": 60,
    "desc": "Fuentes para Adopt Me que caben en tu nombre visible de Roblox: corazones preppy y lazos tiernos cerca del límite de ~20. Vista previa, copia y pega.",
@@ -3266,7 +3266,7 @@
    ],
    "phraseN": 0,
    "headWord": "adopt",
-   "headN": 13,
+   "headN": 14,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -3279,16 +3279,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1802,
+   "shingleN": 1797,
    "twin": {
-    "twin": "es/instagram-fonts",
+    "twin": "es/youtube-fonts",
     "c": 0.62
    }
   },
   {
    "slug": "es/aesthetic-fonts",
    "locale": "es",
-   "wc": 877,
+   "wc": 874,
    "title": "Generador de letras estéticas — texto fullwidth ＶＡＰＯＲＷＡＶＥ",
    "titleLen": 57,
    "desc": "Letras estéticas bonitas: fullwidth ＶＡＰＯＲＷＡＶＥ con adornos ✧ y ｡ﾟ. Se ven en vivo al escribir y se copian con un toque, para bios y descripciones.",
@@ -3326,30 +3326,30 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 868,
+   "shingleN": 867,
    "twin": {
     "twin": "es/preppy-font-generator",
-    "c": 0.14
+    "c": 0.13
    }
   },
   {
    "slug": "es/berry-avenue-fonts",
    "locale": "es",
-   "wc": 2077,
-   "title": "Fuentes para Berry Avenue — copia y pega el nombre (~20)",
+   "wc": 2358,
+   "title": "Fuentes Berry Avenue: copia y pega nombres, bio y emojis",
    "titleLen": 56,
-   "desc": "Fuentes gratis para Berry Avenue: lazos, script y versalitas cerca del límite de ~20 en tu nombre de Roblox. Vista previa, copia y pega. No es para el @usuario.",
-   "descLen": 160,
+   "desc": "Fuentes Berry Avenue para copiar y pegar: lazos coquette, versalitas y emojis para tu nombre visible de Roblox. Unos 20 caracteres; el @usuario queda plano.",
+   "descLen": 156,
    "canonical": "https://fancyfont.tools/es/berry-avenue-fonts/",
    "h1s": [
-    "Generador de fuentes para Berry Avenue"
+    "Fuentes para Berry Avenue: nombres, bio y emojis para copiar"
    ],
-   "h2n": 7,
-   "h3n": 0,
-   "listN": 4,
-   "tabN": 1,
-   "paras": 222,
-   "textWall": 53,
+   "h2n": 9,
+   "h3n": 4,
+   "listN": 8,
+   "tabN": 2,
+   "paras": 224,
+   "textWall": 72,
    "internalLinks": 5,
    "genericAnchor": 0,
    "jsonld": [
@@ -3360,7 +3360,7 @@
    ],
    "phraseN": 0,
    "headWord": "avenue",
-   "headN": 16,
+   "headN": 22,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -3373,10 +3373,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1837,
+   "shingleN": 2089,
    "twin": {
     "twin": "es/adopt-me-fonts",
-    "c": 0.6
+    "c": 0.53
    }
   },
   {
@@ -3659,21 +3659,21 @@
   {
    "slug": "es/coquette-font-generator",
    "locale": "es",
-   "wc": 834,
-   "title": "Letras coquette para copiar y pegar — lazo en bios",
-   "titleLen": 50,
-   "desc": "Letras coquette gratis con lazo ୨୧. Copia y pega script para el nombre de Instagram o el apodo de Discord. No es un archivo de fuente para instalar.",
-   "descLen": 148,
+   "wc": 912,
+   "title": "Letras coquette para copiar y pegar — lazos y emojis",
+   "titleLen": 52,
+   "desc": "Letras coquette para copiar y pegar: lazo ୨୧, emojis coquette y corazones ♡ para tu bio, TikTok o Adopt Me. Gratis, en el navegador, sin instalar una fuente.",
+   "descLen": 157,
    "canonical": "https://fancyfont.tools/es/coquette-font-generator/",
    "h1s": [
     "Letras coquette para copiar y pegar"
    ],
-   "h2n": 5,
+   "h2n": 6,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 48,
-   "textWall": 61,
+   "paras": 49,
+   "textWall": 86,
    "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
@@ -3684,7 +3684,7 @@
    ],
    "phraseN": 0,
    "headWord": "coquette",
-   "headN": 7,
+   "headN": 10,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -3697,10 +3697,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 821,
+   "shingleN": 901,
    "twin": {
     "twin": "es/heart-font-generator",
-    "c": 0.23
+    "c": 0.21
    }
   },
   {
@@ -3800,7 +3800,7 @@
   {
    "slug": "es/cute-fonts",
    "locale": "es",
-   "wc": 689,
+   "wc": 684,
    "title": "Generador de letras tiernas — corazones, moños y ♡",
    "titleLen": 50,
    "desc": "🅒🅤🅣🅔 — letras suaves y redondas para bios y apelidos. 180+ estilos, copia en un toque. Gratis.",
@@ -3838,10 +3838,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 685,
+   "shingleN": 678,
    "twin": {
     "twin": "es/coquette-font-generator",
-    "c": 0.22
+    "c": 0.21
    }
   },
   {
@@ -3941,7 +3941,7 @@
   {
    "slug": "es/elegant-font-generator",
    "locale": "es",
-   "wc": 754,
+   "wc": 753,
    "title": "Generador de letras elegantes — script y flor de lis",
    "titleLen": 52,
    "desc": "Cursiva elegante para copiar y pegar: script grueso con una flor de lis ⚜ o un corazón floral ❦. Para bios, captions y nombres formales — gratis.",
@@ -3979,7 +3979,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 739,
+   "shingleN": 738,
    "twin": {
     "twin": "es/heart-font-generator",
     "c": 0.19
@@ -4176,7 +4176,7 @@
   {
    "slug": "es/game-name-generator",
    "locale": "es",
-   "wc": 2054,
+   "wc": 2050,
    "title": "Nombres para juegos — generador con marcos y símbolos",
    "titleLen": 53,
    "desc": "Nombres gamer con marcos ꧁꧂, estilos Unicode y símbolos para cualquier juego — el campo suele pedir unos 6–16 caracteres. Vista previa, copia con un toque.",
@@ -4214,7 +4214,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1827,
+   "shingleN": 1823,
    "twin": {
     "twin": "es/free-fire-name-generator",
     "c": 0.61
@@ -4545,7 +4545,7 @@
   {
    "slug": "es/heart-font-generator",
    "locale": "es",
-   "wc": 768,
+   "wc": 767,
    "title": "Letras con corazón para copiar y pegar — script y flores",
    "titleLen": 56,
    "desc": "Texto con corazón para copiar y pegar: letras script con un corazón ♡ a cada lado, o una fila de flores ✿. Gratis en el navegador, sin instalar nada.",
@@ -4583,7 +4583,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 763,
+   "shingleN": 762,
    "twin": {
     "twin": "es/coquette-font-generator",
     "c": 0.25
@@ -4592,7 +4592,7 @@
   {
    "slug": "es",
    "locale": "en",
-   "wc": 2652,
+   "wc": 2647,
    "title": "Generador de letras bonitas — 182 estilos y 27 marcos",
    "titleLen": 53,
    "desc": "ℱ𝒶𝓃𝒸𝔂 — escribe una vez: 182 estilos fancy para letras y números y 27 marcos para apodos. Copia en un toque. Gratis y local.",
@@ -4616,7 +4616,7 @@
    "phraseN": 165,
    "headWord": "es",
    "headN": 165,
-   "per500": 31.11,
+   "per500": 31.17,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -4628,7 +4628,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 2267,
+   "shingleN": 2263,
    "twin": {
     "twin": "pt-br",
     "c": 0.15
@@ -4637,7 +4637,7 @@
   {
    "slug": "es/instagram-fonts",
    "locale": "es",
-   "wc": 2132,
+   "wc": 2131,
    "title": "Generador de fuentes para Instagram — nombre 30 y bio 150",
    "titleLen": 57,
    "desc": "Ⓘⓝⓢⓣⓐ — letras fancy para tu bio y captions de Instagram. 180+ estilos Unicode, vista en vivo, copia en un toque. Gratis.",
@@ -4662,7 +4662,7 @@
    ],
    "phraseN": 0,
    "headWord": "instagram",
-   "headN": 11,
+   "headN": 10,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -4675,7 +4675,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1910,
+   "shingleN": 1909,
    "twin": {
     "twin": "es/tiktok-fonts",
     "c": 0.6
@@ -4731,7 +4731,7 @@
   {
    "slug": "es/platforms",
    "locale": "es",
-   "wc": 790,
+   "wc": 786,
    "title": "Letras para cada plataforma",
    "titleLen": 27,
    "desc": "Letras fancy para Instagram, TikTok, Discord, Free Fire y más: límites de caracteres y compatibilidad de cada plataforma.",
@@ -4766,7 +4766,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 775,
+   "shingleN": 772,
    "twin": {
     "twin": "es/fortnite-name-generator",
     "c": 0.1
@@ -4775,22 +4775,22 @@
   {
    "slug": "es/preppy-font-generator",
    "locale": "es",
-   "wc": 788,
-   "title": "Letras preppy — Generador para copiar y pegar | FancyFont",
-   "titleLen": 57,
-   "desc": "Las letras preppy son versalitas Unicode limpias con un corazón ordenado. Genera, copia y pega en tu bio, nombre de TikTok o Adopt Me — gratis, sin registro.",
-   "descLen": 157,
+   "wc": 906,
+   "title": "Letras preppy para copiar y pegar — Adopt Me y TikTok",
+   "titleLen": 53,
+   "desc": "Letras preppy para copiar y pegar: versalitas con corazón ♡ para nombres de Adopt Me, Roblox y TikTok. Generador gratis, sin registro — Unicode, no una fuente.",
+   "descLen": 159,
    "canonical": "https://fancyfont.tools/es/preppy-font-generator/",
    "h1s": [
     "Generador de letras preppy"
    ],
-   "h2n": 5,
+   "h2n": 6,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 43,
-   "textWall": 70,
-   "internalLinks": 6,
+   "paras": 46,
+   "textWall": 75,
+   "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -4800,7 +4800,7 @@
    ],
    "phraseN": 0,
    "headWord": "preppy",
-   "headN": 14,
+   "headN": 16,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -4813,10 +4813,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 777,
+   "shingleN": 890,
    "twin": {
     "twin": "es/heart-font-generator",
-    "c": 0.16
+    "c": 0.14
    }
   },
   {
@@ -4958,7 +4958,7 @@
   {
    "slug": "es/styles",
    "locale": "es",
-   "wc": 820,
+   "wc": 817,
    "title": "Todos los estilos de letra",
    "titleLen": 26,
    "desc": "Explora todos los generadores: cursiva, gótica, mono, negrita, pequeña y glitch, agrupados por estilo. Copia y pega gratis.",
@@ -4993,10 +4993,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 771,
+   "shingleN": 764,
    "twin": {
     "twin": "es/bold-fonts",
-    "c": 0.13
+    "c": 0.14
    }
   },
   {
@@ -5561,7 +5561,7 @@
   {
    "slug": "game-name-generator",
    "locale": "en",
-   "wc": 1814,
+   "wc": 1841,
    "title": "Game Name Generator — Underline, Strike & Frames",
    "titleLen": 48,
    "desc": "Game name generator — 𝓖𝓪𝓶𝓮𝓻 — build game names like this, decorations included. 180+ styles, live preview, one-tap copy for any game ID. Free.",
@@ -5574,9 +5574,9 @@
    "h3n": 0,
    "listN": 4,
    "tabN": 1,
-   "paras": 234,
+   "paras": 236,
    "textWall": 30,
-   "internalLinks": 11,
+   "internalLinks": 12,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -5587,7 +5587,7 @@
    "phraseN": 1,
    "headWord": "game",
    "headN": 23,
-   "per500": 0.28,
+   "per500": 0.27,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -5599,9 +5599,9 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1753,
+   "shingleN": 1781,
    "twin": {
-    "twin": "pubg-name-generator",
+    "twin": "roblox-name-generator",
     "c": 0.68
    }
   },
@@ -5785,7 +5785,7 @@
   {
    "slug": "index",
    "locale": "en",
-   "wc": 2513,
+   "wc": 2514,
    "title": "Fancy Font Generator — 182 Styles & 27 Nickname Frames",
    "titleLen": 54,
    "desc": "ℱ𝒶𝓃𝒸𝔂 — type once, get 182 fancy font styles for letters & numbers plus 27 nickname frames. Live preview, one-tap copy. Free, local.",
@@ -5821,7 +5821,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 2319,
+   "shingleN": 2320,
    "twin": {
     "twin": "game-name-generator",
     "c": 0.12
@@ -6196,7 +6196,7 @@
    "shingleN": 1266,
    "twin": {
     "twin": "coquette-font-generator",
-    "c": 0.01
+    "c": 0.02
    }
   },
   {
@@ -6234,8 +6234,8 @@
     "count": 2,
     "noAlt": 0,
     "badName": 0,
-    "kbTotal": 274,
-    "bigImgs": 1,
+    "kbTotal": 149,
+    "bigImgs": 0,
     "unresolved": 0
    },
    "hasViewport": true,
@@ -6386,7 +6386,7 @@
   {
    "slug": "learn/fancy-text-usernames",
    "locale": "en",
-   "wc": 631,
+   "wc": 632,
    "title": "Fancy Fonts in Usernames — What Works on Every Platform",
    "titleLen": 55,
    "desc": "Usernames, display names and bios follow three different rulebooks. Per-field and per-platform verdicts for IG, TikTok, Discord, WhatsApp, Roblox and shooters.",
@@ -6423,7 +6423,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 671,
+   "shingleN": 672,
    "twin": {
     "twin": "learn/why-boxes-appear",
     "c": 0.01
@@ -6524,7 +6524,7 @@
   {
    "slug": "learn",
    "locale": "en",
-   "wc": 679,
+   "wc": 741,
    "title": "Guides — Principles, limits & compatibility",
    "titleLen": 43,
    "desc": "Principles, box troubleshooting, platform rules and style pairing — built on one fact: the output is plain Unicode text. Nothing we cannot verify.",
@@ -6537,9 +6537,9 @@
    "h3n": 0,
    "listN": 2,
    "tabN": 0,
-   "paras": 47,
-   "textWall": 27,
-   "internalLinks": 24,
+   "paras": 51,
+   "textWall": 29,
+   "internalLinks": 26,
    "genericAnchor": 0,
    "jsonld": [
     "CollectionPage",
@@ -6560,16 +6560,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 707,
+   "shingleN": 770,
    "twin": {
-    "twin": "bold-fonts",
+    "twin": "cursive-fonts",
     "c": 0.27
    }
   },
   {
    "slug": "learn/instagram-bio-fonts",
    "locale": "en",
-   "wc": 582,
+   "wc": 592,
    "title": "Instagram Bio Fonts — Name vs Bio vs Captions",
    "titleLen": 45,
    "desc": "Three text zones with three personalities: the 30-character Name, the 150-character Bio, and captions. Where fancy fonts belong — and a bio layout that works.",
@@ -6582,9 +6582,9 @@
    "h3n": 0,
    "listN": 3,
    "tabN": 1,
-   "paras": 21,
+   "paras": 22,
    "textWall": 44,
-   "internalLinks": 6,
+   "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
     "Article",
@@ -6601,12 +6601,12 @@
     "count": 2,
     "noAlt": 0,
     "badName": 0,
-    "kbTotal": 382,
-    "bigImgs": 1,
+    "kbTotal": 197,
+    "bigImgs": 0,
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 606,
+   "shingleN": 616,
    "twin": {
     "twin": "learn/name-length-limits",
     "c": 0.02
@@ -6707,7 +6707,7 @@
   {
    "slug": "learn/name-length-limits",
    "locale": "en",
-   "wc": 460,
+   "wc": 461,
    "title": "Name Length Limits by Platform — IG, TikTok, Discord & More",
    "titleLen": 59,
    "desc": "Nickname and bio character limits for Instagram, TikTok, Discord, WhatsApp, Roblox and shooters — how fancy characters count, and what to do at the limit.",
@@ -6744,7 +6744,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 489,
+   "shingleN": 490,
    "twin": {
     "twin": "learn/account-safety",
     "c": 0.03
@@ -6753,7 +6753,7 @@
   {
    "slug": "learn/nickname-ideas",
    "locale": "en",
-   "wc": 588,
+   "wc": 590,
    "title": "50 Nickname Ideas — Formulas, Frames & Examples",
    "titleLen": 47,
    "desc": "Nickname formulas that beat random syllables — hobby + verb, mains, real-name derivatives, frames ꧁꧂ — with 50 examples grouped by look, sized for real limits.",
@@ -6790,7 +6790,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 605,
+   "shingleN": 607,
    "twin": {
     "twin": "learn/free-fire-name-styles",
     "c": 0.03
@@ -6843,6 +6843,54 @@
    }
   },
   {
+   "slug": "learn/roblox-display-name-guide",
+   "locale": "en",
+   "wc": 1240,
+   "title": "Roblox Display Names: Rules, Symbols, and Ideas",
+   "titleLen": 47,
+   "desc": "Display name vs username in Roblox: what the 7-day rule really means, what spaces and symbols pass, and how filters treat styled text.",
+   "descLen": 134,
+   "canonical": "https://fancyfont.tools/learn/roblox-display-name-guide/",
+   "h1s": [
+    "Roblox Display Names: Rules, What&#x27;s Allowed, and How to Pick One"
+   ],
+   "h2n": 6,
+   "h3n": 0,
+   "listN": 3,
+   "tabN": 1,
+   "paras": 27,
+   "textWall": 98,
+   "internalLinks": 7,
+   "genericAnchor": 0,
+   "jsonld": [
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ],
+   "phraseN": 0,
+   "headWord": "learn/roblox",
+   "headN": 0,
+   "per500": 0,
+   "clicheHits": {
+    "ever-changing": 1
+   },
+   "hypeHits": [],
+   "imgs": {
+    "count": 1,
+    "noAlt": 0,
+    "badName": 0,
+    "kbTotal": 78,
+    "bigImgs": 0,
+    "unresolved": 0
+   },
+   "hasViewport": true,
+   "shingleN": 1265,
+   "twin": {
+    "twin": "tiktok-fonts",
+    "c": 0
+   }
+  },
+  {
    "slug": "learn/screen-reader-safety",
    "locale": "en",
    "wc": 361,
@@ -6886,6 +6934,52 @@
    "twin": {
     "twin": "learn/why-boxes-appear",
     "c": 0.03
+   }
+  },
+  {
+   "slug": "learn/tiktok-bio-fonts",
+   "locale": "en",
+   "wc": 1207,
+   "title": "How to Change Your TikTok Bio & Name Font (No App)",
+   "titleLen": 50,
+   "desc": "Fancy fonts work in your TikTok Name and Bio, but not your @username. Copy styled text, paste it in Edit profile, then check the 30 and 80 character counters.",
+   "descLen": 158,
+   "canonical": "https://fancyfont.tools/learn/tiktok-bio-fonts/",
+   "h1s": [
+    "How to Change Your TikTok Bio and Name Font"
+   ],
+   "h2n": 9,
+   "h3n": 0,
+   "listN": 5,
+   "tabN": 3,
+   "paras": 26,
+   "textWall": 98,
+   "internalLinks": 10,
+   "genericAnchor": 0,
+   "jsonld": [
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ],
+   "phraseN": 0,
+   "headWord": "learn/tiktok",
+   "headN": 0,
+   "per500": 0,
+   "clicheHits": {},
+   "hypeHits": [],
+   "imgs": {
+    "count": 2,
+    "noAlt": 0,
+    "badName": 0,
+    "kbTotal": 99,
+    "bigImgs": 0,
+    "unresolved": 0
+   },
+   "hasViewport": true,
+   "shingleN": 1247,
+   "twin": {
+    "twin": "tiktok-fonts",
+    "c": 0.01
    }
   },
   {
@@ -7215,7 +7309,7 @@
   {
    "slug": "nickname-generator",
    "locale": "en",
-   "wc": 764,
+   "wc": 766,
    "title": "Nickname Generator — Fancy Name Maker & Fonts",
    "titleLen": 45,
    "desc": "Nickname generator — Fancy nicknames in one place: styled fonts, ꧁꧂ gamer frames and name ideas — Instagram ~30, Roblox 3–20, Discord ~32. Live preview,…",
@@ -7253,7 +7347,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 782,
+   "shingleN": 787,
    "twin": {
     "twin": "signature-font-generator",
     "c": 0.14
@@ -7262,7 +7356,7 @@
   {
    "slug": "platforms",
    "locale": "en",
-   "wc": 995,
+   "wc": 998,
    "title": "Fancy Fonts for Every Platform",
    "titleLen": 30,
    "desc": "Fancy fonts and nicknames for Instagram, TikTok, Discord, Roblox and more — character limits and compatibility for each platform.",
@@ -7297,7 +7391,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1020,
+   "shingleN": 1026,
    "twin": {
     "twin": "index",
     "c": 0.12
@@ -7353,7 +7447,7 @@
   {
    "slug": "preppy-font-generator",
    "locale": "en",
-   "wc": 772,
+   "wc": 825,
    "title": "Preppy Fonts — Generator, Copy & Paste Clean Styles",
    "titleLen": 51,
    "desc": "Preppy font generator — Preppy fonts are clean small-cap fancy-text styles with one tidy heart ♡. Copy and paste them into bios, TikTok names and Adopt…",
@@ -7366,9 +7460,9 @@
    "h3n": 0,
    "listN": 3,
    "tabN": 0,
-   "paras": 47,
+   "paras": 51,
    "textWall": 61,
-   "internalLinks": 8,
+   "internalLinks": 10,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -7379,7 +7473,7 @@
    "phraseN": 1,
    "headWord": "preppy",
    "headN": 16,
-   "per500": 0.65,
+   "per500": 0.61,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -7391,10 +7485,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 788,
+   "shingleN": 843,
    "twin": {
     "twin": "heart-font-generator",
-    "c": 0.22
+    "c": 0.2
    }
   },
   {
@@ -7486,7 +7580,7 @@
   {
    "slug": "pt-br/adopt-me-fonts",
    "locale": "pt-br",
-   "wc": 2107,
+   "wc": 2105,
    "title": "Fontes para Adopt Me que cabem – Nomes de exibição do Roblox",
    "titleLen": 60,
    "desc": "Fontes para o Adopt Me que cabem no nome de exibição do Roblox — corações preppy e laços fofos perto dos ~20 caracteres. Prévia, cópia e salvar no Roblox.",
@@ -7524,9 +7618,9 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1882,
+   "shingleN": 1880,
    "twin": {
-    "twin": "pt-br/instagram-fonts",
+    "twin": "pt-br/berry-avenue-fonts",
     "c": 0.64
    }
   },
@@ -7580,21 +7674,21 @@
   {
    "slug": "pt-br/berry-avenue-fonts",
    "locale": "pt-br",
-   "wc": 2164,
-   "title": "Fontes para Berry Avenue — copie grátis (~20 caracteres)",
-   "titleLen": 56,
-   "desc": "Fontes grátis para Berry Avenue no nome de exibição do Roblox — laços, script e versalete perto dos ~20 caracteres. Veja, copie, cole. Não é para o @usuário.",
-   "descLen": 157,
+   "wc": 2436,
+   "title": "Fontes Berry Avenue: copie e cole nomes, bio e emojis",
+   "titleLen": 53,
+   "desc": "Fontes para Berry Avenue para copiar e colar: laços coquette, versalete preppy e emojis para o nome de exibição do Roblox. O @usuário fica simples.",
+   "descLen": 147,
    "canonical": "https://fancyfont.tools/pt-br/berry-avenue-fonts/",
    "h1s": [
-    "Gerador de fontes para Berry Avenue"
+    "Fontes para Berry Avenue: nomes, bio e emojis para copiar"
    ],
-   "h2n": 7,
-   "h3n": 0,
-   "listN": 4,
-   "tabN": 1,
-   "paras": 224,
-   "textWall": 53,
+   "h2n": 9,
+   "h3n": 4,
+   "listN": 8,
+   "tabN": 2,
+   "paras": 226,
+   "textWall": 72,
    "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
@@ -7605,7 +7699,7 @@
    ],
    "phraseN": 0,
    "headWord": "avenue",
-   "headN": 16,
+   "headN": 22,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -7618,10 +7712,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1943,
+   "shingleN": 2190,
    "twin": {
     "twin": "pt-br/adopt-me-fonts",
-    "c": 0.61
+    "c": 0.55
    }
   },
   {
@@ -7815,7 +7909,7 @@
   {
    "slug": "pt-br/contact",
    "locale": "pt-br",
-   "wc": 110,
+   "wc": 323,
    "title": "Contato — FancyFont",
    "titleLen": 19,
    "desc": "Um único e-mail chega à equipe: hello@fancyfont.tools",
@@ -7824,12 +7918,12 @@
    "h1s": [
     "Fale com a gente"
    ],
-   "h2n": 2,
+   "h2n": 5,
    "h3n": 0,
    "listN": 1,
    "tabN": 0,
-   "paras": 4,
-   "textWall": 37,
+   "paras": 10,
+   "textWall": 43,
    "internalLinks": 1,
    "genericAnchor": 0,
    "jsonld": [],
@@ -7848,10 +7942,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 110,
+   "shingleN": 324,
    "twin": {
     "twin": "pt-br/about",
-    "c": 0.01
+    "c": 0
    }
   },
   {
@@ -7904,7 +7998,7 @@
   {
    "slug": "pt-br/coquette-font-generator",
    "locale": "pt-br",
-   "wc": 799,
+   "wc": 797,
    "title": "Letras coquette para copiar e colar — laço nas bios",
    "titleLen": 51,
    "desc": "Letras coquette grátis com o laço ୨୧. Copie e cole o script no nome do Instagram ou no apelido do Discord — não é um arquivo de fonte para instalar.",
@@ -7929,7 +8023,7 @@
    ],
    "phraseN": 0,
    "headWord": "coquette",
-   "headN": 9,
+   "headN": 10,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -7942,7 +8036,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 785,
+   "shingleN": 783,
    "twin": {
     "twin": "pt-br/heart-font-generator",
     "c": 0.22
@@ -8045,7 +8139,7 @@
   {
    "slug": "pt-br/cute-fonts",
    "locale": "pt-br",
-   "wc": 651,
+   "wc": 649,
    "title": "Gerador de Fonte Fofa — corações, laços e miudezas",
    "titleLen": 50,
    "desc": "🅒🅤🅣🅔 — letras suaves e redondas para bios e apelidos. 180+ estilos, copie num toque. Grátis.",
@@ -8083,7 +8177,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 649,
+   "shingleN": 647,
    "twin": {
     "twin": "pt-br/coquette-font-generator",
     "c": 0.2
@@ -8327,7 +8421,7 @@
   {
    "slug": "pt-br/free-fire-name-generator",
    "locale": "pt-br",
-   "wc": 1712,
+   "wc": 1988,
    "title": "Nomes para Free Fire — gerador, aprox. 6–12 caracteres",
    "titleLen": 54,
    "desc": "Nomes bonitos para o Free Fire: molduras ꧁꧂, negrito e vazado, que aparecem ao digitar e copiam com um toque. O nickname aceita aprox. 6–12 caracteres.",
@@ -8336,13 +8430,13 @@
    "h1s": [
     "Gerador de Nome para Free Fire"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 215,
-   "textWall": 32,
-   "internalLinks": 3,
+   "paras": 219,
+   "textWall": 70,
+   "internalLinks": 5,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -8352,7 +8446,7 @@
    ],
    "phraseN": 0,
    "headWord": "free",
-   "headN": 6,
+   "headN": 8,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -8365,16 +8459,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1506,
+   "shingleN": 1784,
    "twin": {
     "twin": "pt-br/roblox-name-generator",
-    "c": 0.8
+    "c": 0.68
    }
   },
   {
    "slug": "pt-br/game-name-generator",
    "locale": "pt-br",
-   "wc": 1852,
+   "wc": 2131,
    "title": "Nomes para jogos — gerador com molduras e símbolos",
    "titleLen": 50,
    "desc": "Nicks gamer com molduras ꧁꧂, estilos Unicode e símbolos para qualquer jogo — o campo costuma pedir de 6 a 16 caracteres. Prévia ao digitar, cópia em um toque.",
@@ -8383,13 +8477,13 @@
    "h1s": [
     "Gerador de nomes para jogos"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 218,
-   "textWall": 33,
-   "internalLinks": 3,
+   "paras": 222,
+   "textWall": 68,
+   "internalLinks": 5,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -8399,7 +8493,7 @@
    ],
    "phraseN": 0,
    "headWord": "game",
-   "headN": 1,
+   "headN": 2,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -8412,10 +8506,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1647,
+   "shingleN": 1925,
    "twin": {
     "twin": "pt-br/roblox-name-generator",
-    "c": 0.73
+    "c": 0.63
    }
   },
   {
@@ -8744,7 +8838,7 @@
   {
    "slug": "pt-br",
    "locale": "en",
-   "wc": 2629,
+   "wc": 2780,
    "title": "Gerador de letras diferentes — 182 estilos e 27 molduras",
    "titleLen": 56,
    "desc": "ℱ𝒶𝓃𝒸𝔂 — digite uma vez: 182 estilos fancy para letras e números e 27 molduras para apelidos. Copie num toque. Grátis e local.",
@@ -8757,8 +8851,8 @@
    "h3n": 0,
    "listN": 0,
    "tabN": 0,
-   "paras": 277,
-   "textWall": 49,
+   "paras": 280,
+   "textWall": 55,
    "internalLinks": 25,
    "genericAnchor": 0,
    "jsonld": [
@@ -8780,16 +8874,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 2267,
+   "shingleN": 2419,
    "twin": {
     "twin": "es",
-    "c": 0.15
+    "c": 0.14
    }
   },
   {
    "slug": "pt-br/instagram-fonts",
    "locale": "pt-br",
-   "wc": 1899,
+   "wc": 2180,
    "title": "Gerador de Fontes para Instagram — nome 30 e bio 150",
    "titleLen": 52,
    "desc": "Ⓘⓝⓢⓣⓐ — letras fancy para sua bio e legendas do Instagram. 180+ estilos Unicode, prévia ao vivo, copie num toque. Grátis.",
@@ -8798,13 +8892,13 @@
    "h1s": [
     "Gerador de Fontes para Instagram"
    ],
-   "h2n": 7,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 220,
-   "textWall": 40,
-   "internalLinks": 4,
+   "paras": 224,
+   "textWall": 68,
+   "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -8827,10 +8921,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1693,
+   "shingleN": 1974,
    "twin": {
     "twin": "pt-br/tiktok-fonts",
-    "c": 0.72
+    "c": 0.62
    }
   },
   {
@@ -8883,7 +8977,7 @@
   {
    "slug": "pt-br/platforms",
    "locale": "pt-br",
-   "wc": 799,
+   "wc": 797,
    "title": "Fontes para cada plataforma",
    "titleLen": 27,
    "desc": "Letras estilizadas para Instagram, TikTok, Discord, Free Fire e mais: limites de caracteres e compatibilidade.",
@@ -8918,16 +9012,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 789,
+   "shingleN": 788,
    "twin": {
-    "twin": "pt-br/fortnite-name-generator",
+    "twin": "pt-br/berry-avenue-fonts",
     "c": 0.1
    }
   },
   {
    "slug": "pt-br/preppy-font-generator",
    "locale": "pt-br",
-   "wc": 757,
+   "wc": 786,
    "title": "Fontes preppy — gerador para copiar e colar estilos limpos",
    "titleLen": 58,
    "desc": "Fontes preppy são versaletes Unicode limpos com um coração arrumado ♡. Gere, copie e cole na bio, no nome do TikTok ou no Adopt Me — grátis, sem cadastro.",
@@ -8940,9 +9034,9 @@
    "h3n": 0,
    "listN": 3,
    "tabN": 0,
-   "paras": 43,
+   "paras": 45,
    "textWall": 67,
-   "internalLinks": 6,
+   "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -8965,10 +9059,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 743,
+   "shingleN": 772,
    "twin": {
-    "twin": "pt-br/elegant-font-generator",
-    "c": 0.15
+    "twin": "pt-br/heart-font-generator",
+    "c": 0.14
    }
   },
   {
@@ -9016,7 +9110,7 @@
   {
    "slug": "pt-br/roblox-name-generator",
    "locale": "pt-br",
-   "wc": 1884,
+   "wc": 2147,
    "title": "Gerador de Nomes para Roblox — exibição 3–20 e @ 3–20",
    "titleLen": 53,
    "desc": "Nomes bonitos para o Roblox: negrito, cursiva e vazado no nome de exibição (3–20). Renderiza ao digitar e copia com um toque; o @usuário continua simples.",
@@ -9025,13 +9119,13 @@
    "h1s": [
     "Gerador de Nomes para Roblox"
    ],
-   "h2n": 7,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 222,
-   "textWall": 34,
-   "internalLinks": 5,
+   "paras": 226,
+   "textWall": 64,
+   "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -9041,7 +9135,7 @@
    ],
    "phraseN": 0,
    "headWord": "roblox",
-   "headN": 16,
+   "headN": 22,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -9054,10 +9148,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1680,
+   "shingleN": 1942,
    "twin": {
-    "twin": "pt-br/free-fire-name-generator",
-    "c": 0.72
+    "twin": "pt-br/game-name-generator",
+    "c": 0.62
    }
   },
   {
@@ -9243,7 +9337,7 @@
   {
    "slug": "pt-br/tiktok-fonts",
    "locale": "pt-br",
-   "wc": 1899,
+   "wc": 2165,
    "title": "Gerador de Fontes para TikTok — nickname ~24 e bio ~80",
    "titleLen": 54,
    "desc": "𝗧𝗶𝗸𝗧𝗼𝗸 — letras que se destacam em legendas e bios. 180+ estilos, prévia ao vivo, copie num toque. Grátis.",
@@ -9252,13 +9346,13 @@
    "h1s": [
     "Gerador de Fontes para TikTok"
    ],
-   "h2n": 7,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 222,
-   "textWall": 34,
-   "internalLinks": 5,
+   "paras": 226,
+   "textWall": 59,
+   "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -9268,7 +9362,7 @@
    ],
    "phraseN": 0,
    "headWord": "tiktok",
-   "headN": 10,
+   "headN": 11,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -9281,10 +9375,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1686,
+   "shingleN": 1948,
    "twin": {
     "twin": "pt-br/whatsapp-fonts",
-    "c": 0.73
+    "c": 0.63
    }
   },
   {
@@ -9384,7 +9478,7 @@
   {
    "slug": "pt-br/whatsapp-fonts",
    "locale": "pt-br",
-   "wc": 1875,
+   "wc": 2152,
    "title": "Gerador de Fontes para WhatsApp — nome ~25 e recado ~139",
    "titleLen": 56,
    "desc": "Fontes bonitas para o WhatsApp: nome com cerca de 25 e recado com cerca de 139; renderiza ao digitar e copia com um toque. As mensagens mantêm o estilo.",
@@ -9393,13 +9487,13 @@
    "h1s": [
     "Gerador de Fontes para WhatsApp"
    ],
-   "h2n": 7,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 220,
-   "textWall": 37,
-   "internalLinks": 4,
+   "paras": 224,
+   "textWall": 69,
+   "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -9409,7 +9503,7 @@
    ],
    "phraseN": 0,
    "headWord": "whatsapp",
-   "headN": 12,
+   "headN": 14,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -9422,10 +9516,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1661,
+   "shingleN": 1936,
    "twin": {
     "twin": "pt-br/tiktok-fonts",
-    "c": 0.74
+    "c": 0.64
    }
   },
   {
@@ -9525,7 +9619,7 @@
   {
    "slug": "pubg-name-generator",
    "locale": "en",
-   "wc": 1690,
+   "wc": 1810,
    "title": "PUBG Name Generator — Gamer Frames, About 5–16",
    "titleLen": 46,
    "desc": "Pubg name generator — Stylish PUBG IDs with ꧁꧂ frames — nicknames run about 5–16 characters and renames cost a card. Star two candidates, paste-test, th…",
@@ -9534,12 +9628,12 @@
    "h1s": [
     "PUBG Name Generator"
    ],
-   "h2n": 7,
-   "h3n": 0,
-   "listN": 4,
+   "h2n": 8,
+   "h3n": 3,
+   "listN": 7,
    "tabN": 1,
-   "paras": 226,
-   "textWall": 33,
+   "paras": 227,
+   "textWall": 62,
    "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
@@ -9550,8 +9644,8 @@
    ],
    "phraseN": 1,
    "headWord": "pubg",
-   "headN": 5,
-   "per500": 0.3,
+   "headN": 9,
+   "per500": 0.28,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -9563,16 +9657,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1615,
+   "shingleN": 1741,
    "twin": {
     "twin": "game-name-generator",
-    "c": 0.74
+    "c": 0.68
    }
   },
   {
    "slug": "roblox-name-generator",
    "locale": "en",
-   "wc": 1655,
+   "wc": 1806,
    "title": "Roblox Name Generator — Display ~20, Username 3–20",
    "titleLen": 50,
    "desc": "Roblox name generator — Roblox display name styles (about 20 characters, filter-validated) and the @username rule: 3–20 plain characters. Star two candi…",
@@ -9581,13 +9675,13 @@
    "h1s": [
     "Roblox Name Generator"
    ],
-   "h2n": 7,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 224,
-   "textWall": 29,
-   "internalLinks": 6,
+   "paras": 228,
+   "textWall": 56,
+   "internalLinks": 9,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -9597,8 +9691,8 @@
    ],
    "phraseN": 1,
    "headWord": "roblox",
-   "headN": 17,
-   "per500": 0.3,
+   "headN": 20,
+   "per500": 0.28,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -9610,10 +9704,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1582,
+   "shingleN": 1736,
    "twin": {
     "twin": "game-name-generator",
-    "c": 0.75
+    "c": 0.69
    }
   },
   {
@@ -9666,7 +9760,7 @@
   {
    "slug": "small-fonts",
    "locale": "en",
-   "wc": 630,
+   "wc": 662,
    "title": "Small Font Generator — Small Caps & Subtle Bio Text",
    "titleLen": 51,
    "desc": "Small fonts — Quiet small caps, superscript and subscript for clean bios. Updates as you type, one tap to copy. Honest fancy-text coverage: a few capita…",
@@ -9679,9 +9773,9 @@
    "h3n": 0,
    "listN": 2,
    "tabN": 0,
-   "paras": 35,
+   "paras": 37,
    "textWall": 37,
-   "internalLinks": 9,
+   "internalLinks": 10,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -9704,10 +9798,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 649,
+   "shingleN": 681,
    "twin": {
-    "twin": "bold-fonts",
-    "c": 0.16
+    "twin": "cursive-fonts",
+    "c": 0.17
    }
   },
   {
@@ -9987,11 +10081,11 @@
   {
    "slug": "tiktok-fonts",
    "locale": "en",
-   "wc": 1771,
-   "title": "TikTok Font Generator — Nickname ~24 & Bio ~80",
+   "wc": 1804,
+   "title": "TikTok Font Generator — Name up to 30 & Bio 80",
    "titleLen": 46,
-   "desc": "Tiktok fonts — 𝗧𝗶𝗸𝗧𝗼𝗸 fonts that stand out in captions and bios. 180+ Unicode styles, live preview, one-tap copy. Free, works in the app.",
-   "descLen": 143,
+   "desc": "Tiktok fonts — Fancy fonts for TikTok nicknames (up to 30 characters) and bios (80). Live preview, one-tap copy; the @handle and hashtags stay plain.",
+   "descLen": 149,
    "canonical": "https://fancyfont.tools/tiktok-fonts/",
    "h1s": [
     "TikTok Font Generator"
@@ -10000,9 +10094,9 @@
    "h3n": 0,
    "listN": 4,
    "tabN": 1,
-   "paras": 230,
+   "paras": 232,
    "textWall": 30,
-   "internalLinks": 9,
+   "internalLinks": 10,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -10012,7 +10106,7 @@
    ],
    "phraseN": 1,
    "headWord": "tiktok",
-   "headN": 13,
+   "headN": 16,
    "per500": 0.28,
    "clicheHits": {},
    "hypeHits": [],
@@ -10025,10 +10119,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1701,
+   "shingleN": 1732,
    "twin": {
     "twin": "instagram-fonts",
-    "c": 0.72
+    "c": 0.7
    }
   },
   {
@@ -10447,8 +10541,8 @@
    "hasViewport": true,
    "shingleN": 301,
    "twin": {
-    "twin": "zh/strikethrough-text",
-    "c": 0.04
+    "twin": "zh/cute-fonts",
+    "c": 0.08
    }
   },
   {
@@ -10501,7 +10595,7 @@
   {
    "slug": "zh/bilibili-fonts",
    "locale": "zh",
-   "wc": 1847,
+   "wc": 2036,
    "title": "B站昵称字体生成器 — 16字内·绕开重名",
    "titleLen": 21,
    "desc": "B站花式昵称实时生成:✧二次元观察员✧、𝔐𝔬𝔫𝔰𝔱𝔢𝔯 一键复制,花式字符绕开重名。字数、弹幕建议与检索说明。",
@@ -10510,13 +10604,13 @@
    "h1s": [
     "B站字体生成器"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 1,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 253,
+   "paras": 258,
    "textWall": 11,
-   "internalLinks": 4,
+   "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -10539,10 +10633,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 886,
+   "shingleN": 964,
    "twin": {
-    "twin": "zh/wechat-fonts",
-    "c": 0.84
+    "twin": "zh/qq-fonts",
+    "c": 0.79
    }
   },
   {
@@ -10595,7 +10689,7 @@
   {
    "slug": "zh/bubble-fonts",
    "locale": "zh",
-   "wc": 513,
+   "wc": 657,
    "title": "气泡字转换器 — 圆圈/括号/方块四种",
    "titleLen": 19,
    "desc": "把字母装进圆圈方框:实心气泡、细线圆圈、括号字、方块字,即输即得一键复制。emoji 化风险与适用场景说明。",
@@ -10604,11 +10698,11 @@
    "h1s": [
     "气泡字转换器"
    ],
-   "h2n": 5,
+   "h2n": 6,
    "h3n": 0,
-   "listN": 2,
+   "listN": 3,
    "tabN": 0,
-   "paras": 40,
+   "paras": 44,
    "textWall": 11,
    "internalLinks": 8,
    "genericAnchor": 0,
@@ -10633,10 +10727,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 257,
+   "shingleN": 320,
    "twin": {
-    "twin": "zh/chicano-font-generator",
-    "c": 0.04
+    "twin": "zh/small-fonts",
+    "c": 0.03
    }
   },
   {
@@ -10919,7 +11013,7 @@
   {
    "slug": "zh/cursive-fonts",
    "locale": "zh",
-   "wc": 706,
+   "wc": 846,
    "title": "花体字转换器 — 英文花体一键复制",
    "titleLen": 17,
    "desc": "ℋℯ𝓁𝓁ℴ —— 把普通字母变成这样的手写花体,180+ 种样式实时预览,一键复制,免费免安装。",
@@ -10928,11 +11022,11 @@
    "h1s": [
     "花体字转换器"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 53,
+   "paras": 57,
    "textWall": 15,
    "internalLinks": 11,
    "genericAnchor": 0,
@@ -10957,16 +11051,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 371,
+   "shingleN": 431,
    "twin": {
-    "twin": "zh/upside-down-text",
-    "c": 0.06
+    "twin": "zh/italic-text-generator",
+    "c": 0.04
    }
   },
   {
    "slug": "zh/cute-fonts",
    "locale": "zh",
-   "wc": 617,
+   "wc": 749,
    "title": "可爱字体转换器 — 爱心/蝴蝶结/软括弧",
    "titleLen": 20,
    "desc": "🅒🅤🅣🅔 —— 软萌圆润的字,简介和昵称都好用,180+ 种样式实时预览,一键复制,免费。",
@@ -10975,12 +11069,12 @@
    "h1s": [
     "可爱字体转换器"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 0,
-   "listN": 3,
+   "listN": 4,
    "tabN": 0,
-   "paras": 57,
-   "textWall": 7,
+   "paras": 61,
+   "textWall": 9,
    "internalLinks": 11,
    "genericAnchor": 0,
    "jsonld": [
@@ -11004,10 +11098,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 315,
+   "shingleN": 377,
    "twin": {
-    "twin": "zh/heart-font-generator",
-    "c": 0.05
+    "twin": "zh/aesthetic-fonts",
+    "c": 0.06
    }
   },
   {
@@ -11093,8 +11187,8 @@
     "count": 1,
     "noAlt": 0,
     "badName": 0,
-    "kbTotal": 227,
-    "bigImgs": 1,
+    "kbTotal": 148,
+    "bigImgs": 0,
     "unresolved": 0
    },
    "hasViewport": true,
@@ -11154,7 +11248,7 @@
   {
    "slug": "zh/douyin-fonts",
    "locale": "zh",
-   "wc": 1873,
+   "wc": 2051,
    "title": "抖音字体生成器 — 昵称约20字·简介242字",
    "titleLen": 23,
    "desc": "抖音花式昵称实时生成:꧁星辰꧂、𝒮𝓊𝓃𝓈ℯ𝓉 即输即得一键复制。昵称/简介字数、改名频次、抖音号纯字母规则与兼容性说明。",
@@ -11163,13 +11257,13 @@
    "h1s": [
     "抖音字体生成器"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 1,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 253,
+   "paras": 258,
    "textWall": 11,
-   "internalLinks": 4,
+   "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -11192,10 +11286,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 897,
+   "shingleN": 974,
    "twin": {
     "twin": "zh/xiaohongshu-fonts",
-    "c": 0.84
+    "c": 0.76
    }
   },
   {
@@ -11476,8 +11570,8 @@
    "hasViewport": true,
    "shingleN": 941,
    "twin": {
-    "twin": "zh/bilibili-fonts",
-    "c": 0.72
+    "twin": "zh/qq-fonts",
+    "c": 0.74
    }
   },
   {
@@ -11709,8 +11803,8 @@
    "hasViewport": true,
    "shingleN": 209,
    "twin": {
-    "twin": "zh/cute-fonts",
-    "c": 0.05
+    "twin": "zh/cursive-fonts",
+    "c": 0.08
    }
   },
   {
@@ -11760,7 +11854,7 @@
   {
    "slug": "zh/preppy-font-generator",
    "locale": "zh",
-   "wc": 373,
+   "wc": 395,
    "title": "Preppy 风格字体生成器 — ✮ 星星风一键复制",
    "titleLen": 26,
    "desc": "Preppy 风格字体在线生成:✮ 星星、大小写混排、𝐛𝐨𝐥𝐝 粗体即时预览一键复制。TikTok preppy 生态、俱乐部名、签名档。",
@@ -11773,9 +11867,9 @@
    "h3n": 0,
    "listN": 3,
    "tabN": 0,
-   "paras": 40,
+   "paras": 42,
    "textWall": 12,
-   "internalLinks": 6,
+   "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -11798,10 +11892,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 235,
+   "shingleN": 246,
    "twin": {
     "twin": "zh/heart-font-generator",
-    "c": 0.08
+    "c": 0.07
    }
   },
   {
@@ -11849,7 +11943,7 @@
   {
    "slug": "zh/qq-fonts",
    "locale": "zh",
-   "wc": 1867,
+   "wc": 2056,
    "title": "QQ字体生成器 — 昵称约24字·电竞框大全",
    "titleLen": 22,
    "desc": "QQ 花式昵称实时生成:꧁༺狂战士༻꧂、☬夜刃☬ 一键复制,兼容性全场最佳。昵称/群名片字数与分组显示说明。",
@@ -11858,13 +11952,13 @@
    "h1s": [
     "QQ字体生成器"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 1,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 255,
+   "paras": 260,
    "textWall": 11,
-   "internalLinks": 5,
+   "internalLinks": 7,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -11874,7 +11968,7 @@
    ],
    "phraseN": 0,
    "headWord": "qq",
-   "headN": 15,
+   "headN": 21,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -11887,10 +11981,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 894,
+   "shingleN": 978,
    "twin": {
     "twin": "zh/bilibili-fonts",
-    "c": 0.83
+    "c": 0.77
    }
   },
   {
@@ -11943,7 +12037,7 @@
   {
    "slug": "zh/strikethrough-text",
    "locale": "zh",
-   "wc": 509,
+   "wc": 659,
    "title": "删除线文字转换器 — 斜线/下划线",
    "titleLen": 17,
    "desc": "删除线/斜线/下划线文字在线转换,汉字和 emoji 也能画线,一键复制。组合符号原理与字数翻倍提示。",
@@ -11952,11 +12046,11 @@
    "h1s": [
     "删除线文字转换器"
    ],
-   "h2n": 5,
+   "h2n": 6,
    "h3n": 0,
-   "listN": 2,
+   "listN": 3,
    "tabN": 0,
-   "paras": 36,
+   "paras": 40,
    "textWall": 5,
    "internalLinks": 7,
    "genericAnchor": 0,
@@ -11981,10 +12075,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 277,
+   "shingleN": 346,
    "twin": {
-    "twin": "zh/aesthetic-fonts",
-    "c": 0.04
+    "twin": "zh/styles",
+    "c": 0.03
    }
   },
   {
@@ -12170,7 +12264,7 @@
   {
    "slug": "zh/upside-down-text",
    "locale": "zh",
-   "wc": 506,
+   "wc": 649,
    "title": "倒立文字转换器 — 字母标点全翻转",
    "titleLen": 17,
    "desc": "倒立文字在线转换:字母镜像+倒序排列,标点也翻转,即输即得一键复制。中英混排效果与还原方法说明。",
@@ -12179,11 +12273,11 @@
    "h1s": [
     "倒立文字转换器"
    ],
-   "h2n": 5,
+   "h2n": 6,
    "h3n": 0,
-   "listN": 2,
+   "listN": 3,
    "tabN": 0,
-   "paras": 35,
+   "paras": 39,
    "textWall": 6,
    "internalLinks": 7,
    "genericAnchor": 0,
@@ -12208,16 +12302,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 241,
+   "shingleN": 302,
    "twin": {
-    "twin": "zh/cursive-fonts",
-    "c": 0.1
+    "twin": "zh/decorated-nicknames",
+    "c": 0.04
    }
   },
   {
    "slug": "zh/wechat-fonts",
    "locale": "zh",
-   "wc": 1829,
+   "wc": 2021,
    "title": "微信昵称字体生成器 — 名字约16字",
    "titleLen": 18,
    "desc": "微信花式昵称实时生成:『一人之下』、𝐑𝐞𝐚𝐝𝐢𝐧𝐠 一键复制。名字长度、状态兼容、朋友圈与微信号 ID 规则说明。",
@@ -12226,13 +12320,13 @@
    "h1s": [
     "微信字体生成器"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 1,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 251,
+   "paras": 256,
    "textWall": 11,
-   "internalLinks": 3,
+   "internalLinks": 5,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -12255,16 +12349,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 874,
+   "shingleN": 952,
    "twin": {
     "twin": "zh/bilibili-fonts",
-    "c": 0.85
+    "c": 0.78
    }
   },
   {
    "slug": "zh/weibo-fonts",
    "locale": "zh",
-   "wc": 1872,
+   "wc": 2054,
    "title": "微博字体生成器 — 昵称约30字·话题需普通字",
    "titleLen": 23,
    "desc": "微博花式昵称实时生成:━追风的人━、𝐕𝐢𝐬𝐢𝐨𝐧 一键复制。昵称字数、话题标签必须普通文字、重名检测说明。",
@@ -12273,13 +12367,13 @@
    "h1s": [
     "微博字体生成器"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 1,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 253,
+   "paras": 258,
    "textWall": 11,
-   "internalLinks": 4,
+   "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -12302,16 +12396,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 892,
+   "shingleN": 967,
    "twin": {
     "twin": "zh/tiktok-fonts",
-    "c": 0.83
+    "c": 0.76
    }
   },
   {
    "slug": "zh/whatsapp-fonts",
    "locale": "zh",
-   "wc": 1631,
+   "wc": 1932,
    "title": "WhatsApp 昵称字体生成器 — 名称约25字符/About约139",
    "titleLen": 36,
    "desc": "WhatsApp 花式昵称实时生成:𝑀𝒶𝓎、⋆好天气⋆ 一键复制。姓名与 About 的字数规则、群名兼容性、内置格式与花式字符的区别。",
@@ -12320,13 +12414,13 @@
    "h1s": [
     "WhatsApp 字体生成器"
    ],
-   "h2n": 6,
+   "h2n": 8,
    "h3n": 0,
-   "listN": 4,
+   "listN": 6,
    "tabN": 1,
-   "paras": 216,
+   "paras": 223,
    "textWall": 10,
-   "internalLinks": 4,
+   "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -12336,7 +12430,7 @@
    ],
    "phraseN": 0,
    "headWord": "whatsapp",
-   "headN": 11,
+   "headN": 13,
    "per500": 0,
    "clicheHits": {},
    "hypeHits": [],
@@ -12349,16 +12443,16 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 810,
+   "shingleN": 952,
    "twin": {
     "twin": "zh/youtube-fonts",
-    "c": 0.81
+    "c": 0.69
    }
   },
   {
    "slug": "zh/xiaohongshu-fonts",
    "locale": "zh",
-   "wc": 1865,
+   "wc": 2047,
    "title": "小红书字体生成器 — 昵称约24字·甜系装饰",
    "titleLen": 22,
    "desc": "小红书花式昵称实时生成:୨୧小奶油୨୧、♡甜度超标♡ 甜系样式一键复制。字数限制、改名冷却与搜索友好性说明。",
@@ -12367,13 +12461,13 @@
    "h1s": [
     "小红书字体生成器"
    ],
-   "h2n": 6,
+   "h2n": 7,
    "h3n": 1,
-   "listN": 4,
+   "listN": 5,
    "tabN": 1,
-   "paras": 253,
+   "paras": 258,
    "textWall": 11,
-   "internalLinks": 4,
+   "internalLinks": 6,
    "genericAnchor": 0,
    "jsonld": [
     "WebApplication",
@@ -12396,10 +12490,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 895,
+   "shingleN": 977,
    "twin": {
     "twin": "zh/douyin-fonts",
-    "c": 0.84
+    "c": 0.76
    }
   },
   {

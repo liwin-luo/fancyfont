@@ -56,6 +56,8 @@ Related guides
  Three text zones with three personalities: the 30-character Name, the 150-character Bio, and captions. Where fancy fonts belong — and a bio layout that works.
  Coquette & preppy text
  What the coquette aesthetic is, why there is no official coquette font, the ribbon-and-heart character kit behind it, and how coquette differs from preppy.
+ Roblox display names
+ Display name vs username in Roblox: what the 7-day rule really means, what spaces and symbols pass, and how filters treat styled text.
 FAQ
  Is preppy the same as coquette? ＋ No. Coquette is flowing script with a ribbon-bow pair. Preppy is small caps with one clean heart — tidier, shorter, closer to the ground.
  Will this work as an Adopt Me username? ＋ No — the Roblox username stays letters, digits and one underscore. Try the styled name as the display name, and only after the game&#x27;s own preview accepts it.
@@ -72,3 +74,5 @@ Try another style
  Quiet small caps, superscript and subscript for clean bios. Updates as you type, one tap to copy. Honest fancy-text coverage: a few capitals stay unchanged.
  Coquette
  Free coquette fancy-text letters with a ୨୧ ribbon bow. Copy and paste script text for Instagram names and Discord nicknames — not a font file to install.
+ Chicano
+ Chicano fancy-text generator for names and bios: blackletter with one ornament, plus a script line to copy. Free — not a font file or a tattoo stencil.

@@ -231,6 +231,20 @@ export const guidesDe: GuideDef[] = [
           "Nach einer Umbenennung einen Test posten: prüfen, dass Anzeige und Suche weiterhin funktionieren.",
         ],
       },
+      {
+        heading: "Wo Zierzeichen nichts zu suchen haben",
+        paragraphs: [
+          "Amtliche Formulare, Verträge und Konteneröffnungen verlangen normale Schrift in den Identifikationsfeldern — gestylte Zeichen führen dort zu Ablehnung oder Rückfragen, nicht zu Stilpunkten. Dasselbe gilt für Zahlungsdaten: eine vollbreite Ziffer oder ein dekoratives Komma kann Buchungen brechen.",
+          "Auch berufliche Konten (Bewerbungsportale, Kundenprofile, geschäftliche Netzwerke) leben von Erkennbarkeit. Die Faustregel: Der echte Name bleibt schlicht, die Deko zieht in private Profile, Bios und Signatur um — dort ist sie Ausdruck, hier wäre sie Hindernis.",
+        ],
+      },
+      {
+        heading: "Wenn gemeldet wird: was wirklich passiert",
+        paragraphs: [
+          "Eine Meldung wegen des Namens allein ist selten wirksam — Plattformen prüfen Verhalten und Inhalt, und ein dekorierter Name ohne Täuschungsabsicht ist gewöhnlicher Profil-Schmuck. Ernst wird es erst bei Identitätsmissbrauch oder Filterumgehung; dann entscheidet der Kontext, nicht die Zeichenbilder.",
+          "Bei einer berechtigten Sperre läuft die Klärung über den Support der jeweiligen Plattform — diese Seite ist unabhängig und kann keine Sperren beeinflussen. Der pragmatische Weg: Name auf gewöhnliche Schrift zurückstellen, den konkreten Verstoß verstehen und erst nach der Klärung neu dekorieren.",
+        ],
+      },
     ],
     faq: [
       {
@@ -244,6 +258,18 @@ export const guidesDe: GuideDef[] = [
       {
         q: "Warum akzeptiert mein Spiel den Namen nicht?",
         a: "Viele Spiele prüfen gegen eine Whitelist erlaubter Zeichen. „Ungültige Zeichen“ ist eine Ablehnung, keine Sperre — reduziere die Deko oder wähle schlichte Zeichenbilder.",
+      },
+      {
+        q: "Können in Zierzeichen Viren oder Schadcode stecken?",
+        a: "Nein — Zierzeichen sind gewöhnliche Textzeichen ohne Code. Schaden entsteht höchstens durch Täuschung: Betrüger imitieren mit ähnlich aussehenden Zeichen bekannte Absender. Das Zeichen selbst ist unschädlich; die Absicht dahinter ist das Problem.",
+      },
+      {
+        q: "Mein Kind liebt Ziernamen — worauf achte ich als Eltern?",
+        a: "Regeln kennen statt verbieten: Spiel-Whitelists lehnen manche Zeichen ab (nur „ungültige Zeichen“, kein Grund zur Sorge), und die echten Risiken sind Identitätsmissbrauch und Filterumgehung. Praktisch: nach der Umbenennung gemeinsam einen Testpost prüfen und die Faustregel vereinbaren, dass Kontodaten immer in normaler Schrift bleiben.",
+      },
+      {
+        q: "Warum findet mich die Suche nicht, seit ich gestylt bin?",
+        a: "Suchen indexieren gewöhnliche Buchstaben — ein gestyltes 𝐒 ist ein anderer Codepunkt als S. Solange Freundschaftsanfragen über den @namen laufen und dein echter Name woanders steht (Bio, Info-Zeile), bleibst du auffindbar.",
       },
     ],
     relatedTools: [

@@ -14,7 +14,7 @@ On this page
  50 examples, grouped by look 
  The friend-test 
  Random syllable generators produce names that fail the friend-test: nobody can pronounce them, nobody remembers them, and six months later you are renaming again. Nicknames that stick come from small formulas applied to something personal — then dressed with a frame and a font.
- This page gives the five formulas first, the dressing rules second, and 50 ready examples grouped by look — every one sized for real platform limits (6–16 in most games, ~24 on TikTok, 3–20 on Roblox). Take one as-is or rebuild it with your own base word.
+ This page gives the five formulas first, the dressing rules second, and 50 ready examples grouped by look — every one sized for real platform limits (6–16 in most games, up to 30 on TikTok, 3–20 on Roblox). Take one as-is or rebuild it with your own base word.
  Five formulas that produce usable nicknames
  ■ Hobby + verb: PixelRuns, ByteForge, ClayShots — a thing you do plus an action reads as a person, not a product. 
  ■ Main + role: AshMain, SupportQueen, IGLShadow — instant identity in team games. 
@@ -36,7 +36,7 @@ The friend-test
  ■ Search honesty: 𝒮𝓉𝒶𝓇𝓁𝒾𝑔𝒽𝓉 does not match a search for starlight — keep the @handle plain and a plain spelling somewhere findable. 
  ■ Never impersonate: styling a pro player&#x27;s or staff member&#x27;s name reads as a violation even when the characters differ. 
 FAQ
- How long should a nickname be? ＋ The sweet spot is 4–12 characters: short enough for every field (most games cap 6–16, TikTok ~24, Instagram ~30), long enough to be pronounceable. Decorations count toward every limit.
+ How long should a nickname be? ＋ The sweet spot is 4–12 characters: short enough for every field (most games cap 6–16, TikTok 30, Instagram ~30), long enough to be pronounceable. Decorations count toward every limit.
  Are styled nicknames bad for being found? ＋ Partly — search matches exact characters, so styled text breaks name search everywhere. Keep the @handle plain and drop a plain-text spelling in a bio line; the styled version is the display layer.
  Why not just use a random generator? ＋ Random output fails the friend-test — unpronounceable, unmemorable, replaceable. Formulas produce a base that is yours; the generator&#x27;s job is the fonts, frames and limits around that base.
 Try it yourself

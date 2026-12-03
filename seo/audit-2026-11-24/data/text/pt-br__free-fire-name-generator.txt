@@ -419,6 +419,11 @@ Como usar
 2 Abra o jogo → perfil → trocar nome → digite o novo nome.
 3 Cole a primeira candidata; se o filtro recusar, use a reserva.
 4 Entre na squad e peça para um colega conferir seu nome na lista.
+Free Fire no Brasil: tag de clã, nick curto e a lista branca da Garena
+ O Free Fire é fenômeno nacional — o Brasil está entre os maiores mercados do jogo no mundo — e a cultura de clã explica boa parte do visual do nick por aqui. A tag entre colchetes na frente do nome, tipo [𝐌𝐅], é tradição que identifica a squad no lobby e na lista de abates. Com nick de cerca de 6–12 caracteres, a fórmula clássica é tag curta + nome curto + moldura.
+ Dois avisos de quem joga por aqui: a Garena ajusta a lista branca de caracteres a cada atualização, então símbolo que validava no mês passado pode dar recusa hoje; e acento não tem vez no nick estilizado — Líder entra como 𝐋𝐢𝐝𝐞𝐫 sem acento ou Lider em texto comum. Favorite suas candidatas e reteste depois de cada update antes de gastar diamantes.
+Negrito e gótico para a tag do clã → 
+ Números estilizados para tag e ID → 
 Guias relacionadas
  Risco de ban
  Nomes estilizados são texto comum — não disparam ban. Onde as plataformas realmente traçam a linha: listas brancas, busca que não casa e falsificação.
@@ -426,3 +431,5 @@ Free Fire: perguntas frequentes
  Nome estilizado dá ban? ＋ Não — os caracteres são texto, não trapaça. Bans miram comportamento e palavras ofensivas; falha de validação só recusa o salvamento.
  Por que deu “caracteres inválidos”? ＋ O jogo só aceita caracteres de uma lista branca, e o seu símbolo não está nela. Escolha uma moldura mais comum ou solte as decorações.
  A troca de nome custa mesmo diamantes? ＋ A troca usa moeda do jogo, então veja a prévia aqui antes de gastar e leve uma candidata reserva para não queimar a tentativa.
+ Como coloco a tag do clã no nick? ＋ Colchetes + letras estilizadas antes do nome, no estilo [𝐌𝐅]ACE. Cada símbolo conta no limite de 6–12 caracteres, então tag curta sobra espaço para o nick de verdade. Se o clã já tem tag definida, gere aqui as variações em negrito e gótico e passe para os membros colarem no jogo.
+ Meu nick validava antes e agora dá recusa — foi update da Garena? ＋ Provavelmente sim — a lista branca de caracteres é ajustada a cada atualização, e símbolo que passava ontem pode ser barrado hoje. O nome salvo em geral continua, mas a próxima troca passa pelo filtro novo. Reteste as candidatas aqui antes de gastar a troca de nome.

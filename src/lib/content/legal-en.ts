@@ -54,6 +54,27 @@ export const legalEn: LegalBundle = {
           "Account appeals: we're unaffiliated with any platform and can't act on bans. Paid placements: not accepted. Requests to “bypass a platform's validation”: those exist to protect people, and we won't reply.",
         ],
       },
+      {
+        heading: "How to write a report we can act on",
+        paragraphs: [
+          "The fastest reports share four things: the page URL, your device and browser, what you expected, and what actually happened — a screenshot or the exact text you pasted closes the gap between report and fix.",
+          "Compatibility reports are the most useful of all: tell us the app and device where glyphs showed as boxes. That's how the ⚠ risk notes on the style cards get written.",
+        ],
+      },
+      {
+        heading: "Partnership inquiries",
+        paragraphs: [
+          "We read every partnership email. What helps: who you are, the audience you bring, and a concrete proposal — what you want to build and what you expect from our side.",
+          "What won't change the answer: paid placements and sponsored styles stay declined. The recommendation cards on this site are not for sale.",
+        ],
+      },
+      {
+        heading: "Before you write",
+        paragraphs: [
+          "Most questions are already answered on the page you were using — the FAQ at the bottom of each generator covers limits, boxes and platform quirks, and the guides explain compatibility in depth.",
+          "If a platform changed a rule and one of our pages is stale, put “correction” in the subject and link the source. Those are the most useful emails we get — platform facts are the base everything here is written from.",
+        ],
+      },
     ],
   },
   privacy: {

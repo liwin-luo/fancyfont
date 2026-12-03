@@ -422,6 +422,10 @@ So funktioniert’s
 2 Kandidaten hier generieren und den Favoriten kopieren.
 3 In das Namensfeld einfügen und speichern.
 4 Eine Nachricht und einen Ping testen — Erwähnungen müssen deinen schlichten Handle weiter treffen.
+Clan-Server, Nickname-Regeln und Umlaute
+ Deutsche Discord-Communities — vom eSport-Clan bis zum vereinartigen Stamm — nutzen die pro-Server-Trennung konsequent: im Clan ꧁ACE꧂, im Kumpel-Server schlicht. Der Trick ist die Aufteilung: Der kontoweite Anzeigename bleibt dein echter Name, der Stil wandert in den Server-Nickname.
+ Die Grenzen ähneln Spielen: ca. 32 Zeichen pro Namen, jedes Rahmenpaar kostet 2. Und die Umlaut-Lücke trifft deutsche Server hart — 𝔡𝔞𝔯𝔨𝔦𝔤𝔥𝔱 funktioniert, 𝔡ä𝔪𝔬𝔫 wird zum Mischwort, weil das ä plain bleibt. Rein gestylt heißt es also Daemon statt Dämon.
+Spielername-Rahmen für Clan-Server → 
 Weitere Guides
  Warum Kästchen erscheinen
  Kästchen bedeuten: Dem Gerät fehlt das Zeichenbild — kein kaputter Text. Mechanismus, risikoreiche Stile, die sicheren und der Rettungsweg.
@@ -434,3 +438,5 @@ Discord FAQ
  Zählt Fancy-Text anders gegen Discords Limits? ＋ Nein — jedes Zeichen zählt normal gegen das ~32-Zeichen-Namenlimit und das 2000-Zeichen-Nachrichtenlimit. Ein Rahmenpaar wie ꧁꧂ kostet nur 2.
  Sind gestylte Discord-Namen für Screenreader in Ordnung? ＋ Screenreader buchstabieren 𝔡𝔞𝔯𝔨𝔦𝔤𝔥𝔱 evtl. als „Fraktur“-Buchstaben — für Zuhörende Rauschen. Ein gestylter Anzeigename ist deine Entscheidung; Nachrichten, die wirklich gelesen werden müssen, in reinem Text halten.
  Kann ich in jedem Server einen anderen ausgefallenen Namen haben? ＋ Ja — Server-Nicknames werden pro Server gesetzt: in der einen Community 𝔡𝔞𝔯𝔨𝔦𝔤𝔥𝔱, in der anderen schlicht. Dein kontoweit gesetzter Anzeigename bleibt, was du in den Nutzereinstellungen setzt.
+ Darf ich auf Gaming-Servern jeden gestylten Namen tragen? ＋ Discord selbst lässt alles zu, aber viele deutsche Gaming- und Community-Server schreiben eigene Nickname-Regeln vor: lesbar, erkennbar, kein Admin-Look. Ein Blick in den #regeln-Kanal erspart dir, dass Mods den Namen zurücksetzen.
+ Wie kombiniere ich einen Clan-Tag mit einem Stil? ＋ Wie im Spiel: Tag zuerst, dann Name — [TAG]꧁ACE꧂ oder ★彡ACE彡★. Der Tag bleibt schlicht und lesbar, der Stil trägt den Rest. Alles zusammen zählt gegen die ca. 32 Zeichen; wird es eng, kürze den Namen, nicht den Tag.

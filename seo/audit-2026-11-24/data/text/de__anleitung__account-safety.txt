@@ -12,6 +12,8 @@ Auf dieser Seite
  Drei Formen der Plattform-Regeln 
  Die drei Dinge, die wirklich zählen 
  Die Checkliste für sichere Nutzung 
+ Wo Zierzeichen nichts zu suchen haben 
+ Wenn gemeldet wird: was wirklich passiert 
  „Kann ich mit einem Ziernamen gesperrt werden?“ ist die meistgestellte Frage. Antwort: Zierzeichen sind normaler Text ohne Code darin — keine Plattform sperrt dich wegen der Zeichen selbst.
  Echte Einschränkungen häufen sich in drei Arten: Zeichen-Whitelists (manche Spiele), Suchprobleme (die Suche greift nicht) und Identitätsmissbrauch (gestylter Text, der offiziell wirkt). Nur das letzte ist ein echtes Sperren-Risiko.
  Drei Formen der Plattform-Regeln
@@ -27,10 +29,19 @@ Die Checkliste für sichere Nutzung
  ■ Kritische Infos (Kontakte, IDs, Beträge): immer in normalen Zeichen. 
  ■ Fehler „ungültige Zeichen“: Zeichen oder Plattform wechseln; keine Umwege suchen. 
  ■ Nach einer Umbenennung einen Test posten: prüfen, dass Anzeige und Suche weiterhin funktionieren. 
+Wo Zierzeichen nichts zu suchen haben
+ Amtliche Formulare, Verträge und Konteneröffnungen verlangen normale Schrift in den Identifikationsfeldern — gestylte Zeichen führen dort zu Ablehnung oder Rückfragen, nicht zu Stilpunkten. Dasselbe gilt für Zahlungsdaten: eine vollbreite Ziffer oder ein dekoratives Komma kann Buchungen brechen.
+ Auch berufliche Konten (Bewerbungsportale, Kundenprofile, geschäftliche Netzwerke) leben von Erkennbarkeit. Die Faustregel: Der echte Name bleibt schlicht, die Deko zieht in private Profile, Bios und Signatur um — dort ist sie Ausdruck, hier wäre sie Hindernis.
+Wenn gemeldet wird: was wirklich passiert
+ Eine Meldung wegen des Namens allein ist selten wirksam — Plattformen prüfen Verhalten und Inhalt, und ein dekorierter Name ohne Täuschungsabsicht ist gewöhnlicher Profil-Schmuck. Ernst wird es erst bei Identitätsmissbrauch oder Filterumgehung; dann entscheidet der Kontext, nicht die Zeichenbilder.
+ Bei einer berechtigten Sperre läuft die Klärung über den Support der jeweiligen Plattform — diese Seite ist unabhängig und kann keine Sperren beeinflussen. Der pragmatische Weg: Name auf gewöhnliche Schrift zurückstellen, den konkreten Verstoß verstehen und erst nach der Klärung neu dekorieren.
 FAQ
  Jemand sagte, sein Ziername habe zu Drosselung geführt — stimmt das? ＋ Drosselung zielt auf Inhalte und Verhalten, nicht auf Zeichenformen. Der zeitliche Zufall lässt sich leicht auf den neuen Namen schieben; prüfe den tatsächlichen Post, der begrenzt wurde.
  Stören gestylte Zeichen die Sicherheitsprüfung des Accounts? ＋ Nein — Sicherheit bindet an Telefon-/E-Mail-/ID-Verifizierung. Anzeigenamen sind rein zur Anzeige und fließen nie in Sicherheitsabläufe ein.
  Warum akzeptiert mein Spiel den Namen nicht? ＋ Viele Spiele prüfen gegen eine Whitelist erlaubter Zeichen. „Ungültige Zeichen“ ist eine Ablehnung, keine Sperre — reduziere die Deko oder wähle schlichte Zeichenbilder.
+ Können in Zierzeichen Viren oder Schadcode stecken? ＋ Nein — Zierzeichen sind gewöhnliche Textzeichen ohne Code. Schaden entsteht höchstens durch Täuschung: Betrüger imitieren mit ähnlich aussehenden Zeichen bekannte Absender. Das Zeichen selbst ist unschädlich; die Absicht dahinter ist das Problem.
+ Mein Kind liebt Ziernamen — worauf achte ich als Eltern? ＋ Regeln kennen statt verbieten: Spiel-Whitelists lehnen manche Zeichen ab (nur „ungültige Zeichen“, kein Grund zur Sorge), und die echten Risiken sind Identitätsmissbrauch und Filterumgehung. Praktisch: nach der Umbenennung gemeinsam einen Testpost prüfen und die Faustregel vereinbaren, dass Kontodaten immer in normaler Schrift bleiben.
+ Warum findet mich die Suche nicht, seit ich gestylt bin? ＋ Suchen indexieren gewöhnliche Buchstaben — ein gestyltes 𝐒 ist ein anderer Codepunkt als S. Solange Freundschaftsanfragen über den @namen laufen und dein echter Name woanders steht (Bio, Info-Zeile), bleibst du auffindbar.
 Probiere es selbst
  Spielnamen-Generator
  Sichere Deko-Ideen fürs Spiel.

@@ -419,9 +419,14 @@ Como usar
 2 Abra a tela de troca de nome e cole a primeira.
 3 Se o filtro recusar, teste a próxima — não brigue com a whitelist.
 4 Peça para um companheiro conferir como seu ID aparece na lista.
+Como o Brasil busca: nomes estéticos, nomes para ff e nomes de times
+ No Brasil, a caça ao nick tem três apelidos famosos. “Nomes estéticos” puxa para o lado suave e limpo — coração, versalete, letras pequenas. “Nomes para ff” é o universo Free Fire, com molduras ꧁꧂ e tag de clã. “Nomes de times” é a squad querendo visual igual para todo mundo. O mesmo gerador atende os três; o que muda é a família de estilo que você favorita.
+ A regra de ouro segue de pé: desenhe o nick para o jogo mais rigoroso da sua lista — limite mais curto, lista branca mais dura — e ele entra nos outros sem ajuste. E não estranhe a falta de acento: nick de jogo no Brasil já nasce sem acento, então Tóxico vira Toxico e ninguém sente falta. Para times, feche a moldura e varie as letras — ꧁REY꧂, ꧁MAX꧂, ꧁LEO꧂.
+Nomes para ff com moldura e tag de clã → 
+ Estilos aesthetic para nomes estéticos → 
 Ferramentas relacionadas
  Berry Avenue
- Fontes grátis para Berry Avenue no nome de exibição do Roblox — laços, script e versalete perto dos ~20 caracteres. Veja, copie, cole. Não é para o @usuário.
+ Fontes para Berry Avenue para copiar e colar: laços coquette, versalete preppy e emojis para o nome de exibição do Roblox. O @usuário fica simples.
 Jogos: perguntas frequentes
  Por que alguns jogos recusam nomes estilizados? ＋ Filtros anti-personificação usam whitelist de caracteres permitidos; todo o resto é recusado. É uma trava de salvamento, não um ban — volte a caracteres simples.
  Um nome estilizado pode parecer de admin e dar problema? ＋ Personificar administradores ou moderadores é infração por si só — os caracteres estilizados não te protegem. Nunca decore um nome para parecer oficial.
@@ -429,3 +434,5 @@ Jogos: perguntas frequentes
  Os enfeites contam no limite de 6–16 caracteres? ＋ Sim — cada símbolo é um caractere, então ꧁ACE꧂ custa 7, não 3. Monte o nome base primeiro e só acrescente moldura se o contador do jogo tiver espaço.
  O gerador é grátis? Preciso de conta? ＋ Grátis, sem conta e sem instalar nada — nomes estilizados são caracteres Unicode que você mesmo copia e cola. O que custa dinheiro fica dentro do jogo, como as cartas de troca de nome.
  Quais estilos combinam com jogos de anime ou fofos? ＋ Molduras suaves — ♡nome♡, ✿nome✿, versalete — combinam melhor com essa arte do que as pilhas pesadas de shooter. Validam igual a qualquer outro caractere; a diferença é puramente estética.
+ Como faço nomes de times iguais para a squad toda? ＋ Feche o visual primeiro: uma moldura combinada e o nome de cada membro dentro dela — ꧁REY꧂, ꧁MAX꧂, ꧁LEO꧂. Respeite o limite do jogo mais apertado da galera: se o mais exigente só aceita 6 caracteres, moldura + nome precisa caber nele. Gere a série aqui e mande cada um colar a sua no jogo.
+ Nome estético é outra coisa diferente de nome gamer? ＋ No vocabulário daqui, “nome estético” aponta para o estilo suave — coração, versalete, letras pequenas e espaçadas — enquanto “nome para ff” remete às molduras de shooter. Nos bastidores é a mesma tecnologia: caracteres Unicode que validam igual em qualquer campo. Escolha pelo clima da squad, não por regra diferente.

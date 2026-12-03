@@ -432,11 +432,13 @@ Related guides
  Nickname formulas that beat random syllables — hobby + verb, mains, real-name derivatives, frames ꧁꧂ — with 50 examples grouped by look, sized for real limits.
  Blank space copy & paste
  Why one blank pastes fine and another vanishes: the five invisible characters compared, with per-platform recipes and a troubleshooting matrix.
+ Roblox display names
+ Display name vs username in Roblox: what the 7-day rule really means, what spaces and symbols pass, and how filters treat styled text.
 Related tools
  Minecraft
  Minecraft renders a fixed font, so most fancy letters turn to boxes in-game. Style your server Discord, clan tag and video titles instead — copy in one tap.
  Berry Avenue
- Free Berry Avenue fonts for your Roblox display name — bows, script and small caps near the ~20 limit. Preview, copy, paste. Not for the @username.
+ Berry Avenue fonts to copy and paste — coquette bows, preppy caps and emoji combos for your Roblox display name. About 20 characters fit; @username stays plain.
  Pokémon
  The Pokémon logo is custom lettering, not a font — style your Discord server, stream titles and fan-community names instead. Copy in one tap, honest limits.
 Games FAQ

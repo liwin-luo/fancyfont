@@ -259,6 +259,16 @@ export const stylePagesDe: Record<string, { de: StylePageCopy }> = {
           "Die Deko-Kombis benutzen Zeichen aus derselben Breitenfamilie, dadurch bleibt der Rhythmus gleichmäßig und wird nicht so laut wie bei zufälligem Emoji.",
         ],
       },
+      extraSections: [
+        {
+          heading: "ａｅｓｔｈｅｔｉｃ mit Umlauten: ä, ö, ü und ß im Fullwidth-Modus",
+          paragraphs: [
+            "Das Fullwidth-Repertoire stammt aus dem CJK-Satz: A bis Z, a bis z, Ziffern und Satzzeichen — mehr nicht. ä, ö, ü und ß haben keine vollbreiten Formen, und ein nachträgliches Kombinationszeichen (ｕ plus Punkte) sitzt auf den breiten Glyphen schlecht — die Punkte rutschen in die Nachbarzelle. Deutsche Wörter im Fullwidth-Modus heißen daher konsequent ohne Umlaute: ｍｕｅｓｓｅ nach DIN 5008 statt „müsse“.",
+            "Der einfache Weg für deutsche Bios: die Schlüsselwörter fullwidth und umlautfrei wählen (ｔｒａｕｍ, ｌｉｅｂｅ, ｎａｃｈｔ), während der Satz drumherum in normaler Schrift mit korrekten ä/ö/ü bleibt. Die feinen Dekos ✧・｡ﾟ sind umlautneutral und dürfen zwischen alle Teile. So bleibt die Orthographie intakt und der Look trotzdem komplett.",
+          ],
+          examples: ["ｔｒａｕｍ ✧", "ｌｉｅｂｅ ・｡ﾟ", "ｍｏｎｄ ｎａｃｈｔ"],
+        },
+      ],
       faq: [
         {
           q: "Wie viele Zeichen zählt Fullwidth?",
@@ -283,6 +293,14 @@ export const stylePagesDe: Record<string, { de: StylePageCopy }> = {
         {
           q: "Muss ich einen Vaporwave-Font herunterladen?",
           a: "Nein — Fullwidth-Buchstaben sind standardmäßige Unicode-Zeichen, keine Fontdateien. Nichts zu installieren, kein Konto nötig; der Look reist mit dem kopierten Text mit.",
+        },
+        {
+          q: "Gibt es vollbreite Umlaute (ä, ö, ü)?",
+          a: "Nein — der Fullwidth-Block enthält nur A–Z, a–z, Ziffern und Satzzeichen. Zwei saubere Wege für deutsche Wörter: Umlaute nach DIN 5008 umschreiben (müsse → ｍｕｅｓｓｅ) oder das Umlautwort in normaler Schrift lassen und nur den Rest dekorieren.",
+        },
+        {
+          q: "Welche deutschen Wörter eignen sich für ａｅｓｔｈｅｔｉｃ-Bios?",
+          a: "Am besten solche ohne Umlaute und ß: ｔｒａｕｍ, ｌｉｅｂｅ, ｍｏｎｄ, ｓｏｍｍｅｒｎａｃｈｔ — sie kommen ohne Kompromisse in den vollbreiten Look. Wörter wie „schön“ oder „Grüße“ gehören in den normalen Satzteil, damit die Punkte nicht verloren gehen.",
         },
       ],
     },

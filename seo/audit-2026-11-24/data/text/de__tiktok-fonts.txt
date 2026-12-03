@@ -422,6 +422,10 @@ So funktioniert’s
 2 Kandidaten hier generieren und zwei oder drei markieren.
 3 In das Namensfeld einfügen und den Zähler im Blick behalten.
 4 Speichern, dann dein Profil auf einem anderen Gerät prüfen.
+Deutsche Langwörter gegen die ~24-Zeichen-Grenze
+ Der Nickname darf rund 24 Zeichen — Sehenswürdigkeit allein verbraucht 17 davon, und Deko wie ꧁꧂ kommt obendrauf. Lange Komposita also teilen: nachtfalter und sternenhimmel passen, ein abgeschnittener Rest sieht kaputt aus.
+ Fürs Bio bleiben ca. 80 Zeichen — genug für eine deutsche Kurzzeile plus schlichten Alias, den Leute tippen können, um dich zu finden. Und die Umlaut-Regel gilt hier wie überall: Stilalphabete kennen nur A–Z, in 𝐉ä𝐠𝐞𝐫 bleibt das ä einfach normal stehen.
+Kapitälchen für kurze Bios → 
 Weitere Guides
  Zeichenlimits
  Spitznamen- und Bio-Limits für Instagram, TikTok, Discord, WhatsApp, Roblox und Shooter — wie Zierzeichen zählen und was du am Limit tun kannst.
@@ -435,3 +439,5 @@ TikTok FAQ
  Warum zeigt mein Nickname auf älteren Androids Kästchen? ＋ Diesen Geräten fehlen Fonts für die schwereren Stile — kombinierende Zeichen und seltene Stapel versagen zuerst. Schreibschrift, Fett und gängige Rahmen (꧁꧂ ★ ♡) überleben die meisten Handys.
  Zählen Fancy-Zeichen mehr beim Nickname- oder Bio-Limit? ＋ Meist je eins — aber manche schwere Symbole zählen als Anzeigebreite 2. Mit nur ~24 Namenszeichen: vor dem Speichern den Zähler des Bearbeitungsfensters checken.
  Wie oft darf ich meinen TikTok-Nickname ändern? ＋ Nickname-Änderungen sind ratenbegrenzt; ein fehlgeschlagenes Speichern kann dich eine Weile aussperren. Entscheide hier zuerst, markiere zwei Kandidaten und füge nur einen ein, bei dem du sicher bist.
+ Passt „Donnerstagabend“ in meinen TikTok-Namen? ＋ Knapp nicht — 15 Zeichen sind zwei Drittel des ~24-Zeichen-Budgets, und ein Rahmen kostet extra. Teile das Kompositum (donnerstag, donnerstagvibes) oder verlege das lange Wort ins Bio und halte den Nickname kurz.
+ Warum ist mein Name halb stilisiert, halb normal? ＋ An den Umlauten: ä, ö und ü haben keine stilisierten Formen, 𝐉ä𝐠𝐞𝐫 zeigt das ä plain. Kein Bug — die Stilalphabete decken nur A–Z ab. Für einen durchgestylten Look schreib Jäger als Jaeger oder wähle ein umlautfreies Wort.

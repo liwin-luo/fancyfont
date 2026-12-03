@@ -17,7 +17,7 @@ On this page
  The quick reference
  Platform Name limit (about) Decoration advice 
  Instagram Name 30 / Bio 150 Name for the style, Bio for a plain-text lookup line 
- TikTok About 24 (Bio ~80) Single-symbol frames ✧ ⋆ keep room for text 
+ TikTok Up to 30 (Bio 80) Single-symbol frames ✧ ⋆ keep room for text 
  Discord About 32 (display name) Room for double frames ꧁༺༻꧂ 
  WhatsApp About 25 (About ~139) Thin frames ━ ✧ fit the tight field 
  Roblox 3–20 display name Validation is strict — plain glyphs pass most often 

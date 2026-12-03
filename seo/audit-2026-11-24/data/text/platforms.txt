@@ -13,7 +13,7 @@ Home
  Instagram Bio 150 characters, supports line breaks & fancy characters 
  X (Twitter) Display name About 50 characters — the field that takes styles best 
  X (Twitter) Bio About 160 characters, styled text and line breaks work 
- TikTok Nickname About 24 characters — trust the edit screen&#x27;s counter 
+ TikTok Nickname Up to 30 characters — trust the edit screen&#x27;s counter 
  TikTok Bio About 80 characters, fancy symbols count in 
  Facebook Profile name About 50 characters — fancy characters may count as more than one 
  Facebook Intro About 101 characters on the short intro line 
@@ -57,7 +57,7 @@ Social platforms
  X X (Twitter)
  Fonts for Twitter and X: style your display name (50 characters) and bio (160) with real Unicode, preview live, copy in one tap. The @handle stays plain.
  Ti TikTok fonts
- 𝗧𝗶𝗸𝗧𝗼𝗸 fonts that stand out in captions and bios. 180+ Unicode styles, live preview, one-tap copy. Free, works in the app.
+ Fancy fonts for TikTok nicknames (up to 30 characters) and bios (80). Live preview, one-tap copy; the @handle and hashtags stay plain.
  Fa Facebook
  Facebook fonts for your profile name and intro — real Unicode characters with live preview and one-tap copy. Name fits ~50 characters; the username stays plain.
  Yo YouTube
@@ -84,7 +84,7 @@ Games
  Ad Adopt Me
  Adopt Me fonts that fit your Roblox display name — preppy hearts and cute bows near the ~20 character limit. Preview, copy, then save on Roblox.
  Be Berry Avenue
- Free Berry Avenue fonts for your Roblox display name — bows, script and small caps near the ~20 limit. Preview, copy, paste. Not for the @username.
+ Berry Avenue fonts to copy and paste — coquette bows, preppy caps and emoji combos for your Roblox display name. About 20 characters fit; @username stays plain.
  Fr Free Fire
  Stylish Free Fire nicknames — ꧁꧂ frames, fonts and symbols sized for the 6–12 field. Live preview, favorites, copy in one tap. Honest box-risk notes.
 More tools

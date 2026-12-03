@@ -1,12 +1,12 @@
 URL: /es/berry-avenue-fonts
-TITLE: Fuentes para Berry Avenue — copia y pega el nombre (~20)
-H1: Generador de fuentes para Berry Avenue
+TITLE: Fuentes Berry Avenue: copia y pega nombres, bio y emojis
+H1: Fuentes para Berry Avenue: nombres, bio y emojis para copiar
 ---
 Inicio 
  → Por plataforma 
  → Berry Avenue 
-Generador de fuentes para Berry Avenue
-Berry Avenue muestra tu nombre visible de Roblox sobre tu personaje — ese campo ronda los 20 caracteres, y el @usuario se queda plano. Filas como 𝜗𝜚 𝓢𝓸𝓯𝓲 𝜗𝜚 y 𐙚 𝓡𝓸𝓼𝓪 𐙚 son el look coquette, medidas para caber. Escribe abajo y toca para copiar.
+Fuentes para Berry Avenue: nombres, bio y emojis para copiar
+Las fuentes de Berry Avenue son letras y símbolos Unicode que copias y pegas en tu nombre visible de Roblox — el nombre que Berry Avenue muestra sobre tu personaje. El nombre visible cabe en unos 20 caracteres, lazos y emojis incluidos, y filas como 𝜗𝜚 𝓢𝓸𝓯𝓲 𝜗𝜚 vienen medidas para caber. El @usuario queda plano: Roblox solo permite letras, dígitos y un guion bajo normal ahí.
  Son caracteres Unicode que pegas, no una fuente que instalas — así que el filtro de Roblox y los glifos de tu dispositivo deciden el look final. Mantén el nombre visible dentro del límite, guarda solo cuando la pantalla de Roblox lo acepte, y reserva las líneas largas para el chat o un letrero.
  Reglas y límites de Berry Avenue
  Nombre visible Unos 20 caracteres (Roblox anunció 3–20) — lazos y corazones cuentan 
@@ -32,6 +32,18 @@ Apodos listos para copiar
  ᴊᴀᴅᴇ ᴠᴀʟʟᴇ
  ꒰ 𝓝𝓲𝓬𝓸𝓵𝓮 ꒱
  𐙚 𝓒𝓪𝓶𝓲𝓵𝓪
+Ejemplos de nombres y bio para Berry Avenue
+ Cada fila cabe en el nombre visible de ~20 caracteres — toca para copiar. El lazo ୨୧ y la estrella 𐙚 son los símbolos que más suelen dibujarse como cuadro (□) en algunos dispositivos; los corazones ♡, los destellos ✧ y los emojis como 🎀 se ven en casi todos los teléfonos modernos. Los mismos caracteres sirven en cualquier campo que acepte texto pegado, así que bios y líneas de rol más largas pueden reutilizar estas filas.
+ Coquette y tierno
+Preppy
+Rol familiar: mamá, papá y bebé
+Combos estéticos con emojis
+Dónde van las fuentes de Berry Avenue — campo por campo
+ Campo ¿Fuentes? Notas 
+ Nombre visible Sí Pega caracteres Unicode. Unos 20 caracteres (Roblox anunció 3–20) — lazos, corazones y emojis cuentan en el límite. 
+ @usuario No — solo plano Letras, dígitos y un guion bajo. Los demás jugadores te siguen encontrando por ese handle. 
+ Chat Sí, con filtro Berry Avenue no publica un límite. El filtro de Roblox puede convertir palabras con estilo en #### — guarda un respaldo en texto plano. 
+ Letrero de la casa Sí Tampoco hay límite publicado. Comprueba que las líneas largas se dibujen en tu dispositivo antes de decorar. 
 Tu texto luna 4 /120 caracteres 
 Buscar estilos… 🔍 
 Con emoji 
@@ -429,7 +441,7 @@ Herramientas relacionadas
  Adopt Me
  Fuentes para Adopt Me que caben en tu nombre visible de Roblox: corazones preppy y lazos tiernos cerca del límite de ~20. Vista previa, copia y pega.
  Coquette
- Letras coquette gratis con lazo ୨୧. Copia y pega script para el nombre de Instagram o el apodo de Discord. No es un archivo de fuente para instalar.
+ Letras coquette para copiar y pegar: lazo ୨୧, emojis coquette y corazones ♡ para tu bio, TikTok o Adopt Me. Gratis, en el navegador, sin instalar una fuente.
 Berry Avenue: preguntas frecuentes
  ¿Qué fuentes sirven para Berry Avenue? ＋ Empieza con un nombre visible de unos 20 caracteres. Las filas calladas de versalitas no añaden símbolos. Suma un lazo solo si la pantalla de nombre de Roblox todavía lo acepta. Son caracteres Unicode para pegar, no un archivo de fuente para instalar.
  ¿Las fuentes de Berry Avenue van en el usuario? ＋ No. Roblox trata el nombre visible y el @usuario como campos distintos: el nombre visible es el que ven los demás sobre tu personaje; el @usuario es el nombre para entrar. Las letras con estilo van solo en el nombre visible, y una línea de rol más larga pertenece al chat.
@@ -437,3 +449,4 @@ Berry Avenue: preguntas frecuentes
  ¿Por qué las fuentes de Berry Avenue salen como cuadros vacíos? ＋ Una letra con estilo es un carácter Unicode, y un dispositivo sin glifo para ella dibuja un cuadro (□). Esta página no instala una fuente: tu teléfono o computadora decide qué puede dibujar. Copia la fila de versalitas plana y revisa el nombre en el dispositivo donde juegas.
  ¿Cómo copio y pego mi nombre de Berry Avenue? ＋ Toca una fila para copiarla, abre Roblox → Configuración → Información de la cuenta → Nombre visible, y pega. Berry Avenue recoge el nombre desde Roblox — no hay un campo de nombre dentro del juego que buscar.
  ¿Esto es un generador de fuentes de Berry Avenue? ＋ Prepara un nombre visible para copiar, y no es una herramienta oficial de Berry Avenue ni de Roblox. Nada aquí garantiza que el juego acepte los caracteres — la pantalla de Roblox es la revisión final.
+ ¿Puedo usar las fuentes de Berry Avenue en mi bio? ＋ Sí — cualquier campo que acepte texto pegado admite los mismos caracteres, incluidas bios y líneas de rol más largas. Solo el nombre visible (~20 caracteres) y el @usuario (plano) tienen reglas declaradas; para el resto no hay límite publicado de Berry Avenue, así que pega y comprueba que se dibuje en tu dispositivo.

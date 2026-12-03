@@ -1,12 +1,12 @@
 URL: /pt-br/berry-avenue-fonts
-TITLE: Fontes para Berry Avenue — copie grátis (~20 caracteres)
-H1: Gerador de fontes para Berry Avenue
+TITLE: Fontes Berry Avenue: copie e cole nomes, bio e emojis
+H1: Fontes para Berry Avenue: nomes, bio e emojis para copiar
 ---
 Início 
  → Por plataforma 
  → Berry Avenue 
-Gerador de fontes para Berry Avenue
-O Berry Avenue mostra seu nome de exibição do Roblox sobre o personagem — esse campo fica em cerca de 20 caracteres, e o @usuário continua simples. Linhas como 𝜗𝜚 𝑩𝒍𝒂𝒊𝒓 𝜗𝜚 e 𐙚 𝓡𝓸𝓼𝓲𝓮 𐙚 são o visual coquette, no tamanho que cabe. Digite abaixo e toque para copiar.
+Fontes para Berry Avenue: nomes, bio e emojis para copiar
+As fontes de Berry Avenue são letras e símbolos Unicode que você copia e cola no nome de exibição do Roblox — o nome que o Berry Avenue mostra sobre o personagem. O nome de exibição fica em cerca de 20 caracteres, laços e emojis incluídos, e linhas como 𝜗𝜚 𝑩𝒍𝒂𝒊𝒓 𝜗𝜚 já nascem no tamanho que cabe. O @usuário continua simples: a Roblox só permite letras, dígitos e um sublinhado comuns ali.
  São caracteres Unicode para colar, não uma fonte para instalar — então o filtro do Roblox e os glifos do seu aparelho decidem o visual final. Mantenha o nome de exibição dentro do limite, salve só quando a tela do Roblox aceitar, e deixe as linhas compridas para o chat ou para uma placa.
  Limites e regras do Berry Avenue
  Nome de exibição Cerca de 20 caracteres (a Roblox anunciou 3–20) — laços e corações contam 
@@ -32,6 +32,18 @@ Apelidos prontos para copiar
  ᴊᴀᴅᴇ ᴠᴀʟᴇ
  ꒰ 𝓝𝓲𝓬𝓸𝓵𝓮 ꒱
  𐙚 𝑫𝒂𝒚𝒍𝒆𝒆
+Exemplos de nomes e bio para Berry Avenue
+ Cada linha cabe no nome de exibição de ~20 caracteres — toque para copiar. O laço ୨୧ e a estrela 𐙚 são os símbolos que mais viram quadrado (□) em alguns aparelhos; corações ♡, brilhos ✧ e emojis como 🎀 aparecem em quase todo celular moderno. Os mesmos caracteres funcionam em qualquer campo que aceite texto colado, então bios e falas de RP mais longas podem reutilizar essas linhas.
+ Coquette e fofa
+Preppy
+RP de família: mamãe, papai e bebê
+Combos estéticos com emojis
+Onde as fontes de Berry Avenue funcionam — campo por campo
+ Campo Aceita fontes? Observações 
+ Nome de exibição Sim Cole caracteres Unicode. Cerca de 20 caracteres (a Roblox anunciou 3–20) — laços, corações e emojis contam no limite. 
+ @usuário Não — só simples Letras, dígitos e um sublinhado. Os jogadores ainda te encontram por esse @. 
+ Chat Sim, com filtro Sem limite publicado do Berry Avenue. O filtro do Roblox pode transformar palavras estilizadas em #### — guarde uma versão em texto simples. 
+ Placa da casa Sim Também sem limite publicado. Confira se as linhas compridas renderizam no seu aparelho antes de decorar. 
 Seu texto estrela 7 /120 caracteres 
 Buscar estilos… 🔍 
 Com emoji 
@@ -439,3 +451,4 @@ Berry Avenue: perguntas frequentes
  Por que as fontes de Berry Avenue viram quadrados vazios? ＋ Uma letra estilizada é um caractere Unicode, e um aparelho sem o glifo dela desenha um quadrado (□). Esta página não instala fonte — seu celular ou computador decide o que consegue desenhar. Copie a linha de versalete simples e confira o nome no aparelho em que você joga.
  Como copio e colo meu nome de Berry Avenue? ＋ Toque numa linha para copiar, abra o Roblox → Configurações → Informações da conta → Nome de exibição e cole. O Berry Avenue puxa o nome do Roblox — não existe campo de nome dentro do jogo.
  Isto é um gerador de fontes para Berry Avenue? ＋ Ele rascunha um nome de exibição para copiar. Não é uma ferramenta oficial do Berry Avenue nem da Roblox, e nada aqui garante que o jogo aceite os caracteres — a tela do próprio Roblox é a conferência final.
+ Posso usar as fontes de Berry Avenue na bio? ＋ Sim — qualquer campo que aceite texto colado aceita os mesmos caracteres, incluindo bios e falas de RP mais compridas. Só o nome de exibição (~20 caracteres) e o @usuário (simples) têm regras declaradas; para o resto não existe limite publicado do Berry Avenue, então cole e confira se renderiza no seu aparelho.

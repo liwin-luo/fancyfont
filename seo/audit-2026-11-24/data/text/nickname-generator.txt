@@ -8,7 +8,7 @@ Home
 Nickname Generator
 𝒜 𝓐 ᴀ 𝐀 
 Type a name once and watch it become 𝒮𝓉𝒶𝓇𝓁𝒾𝑔𝒽𝓉, ᴛʜᴇ ꧁ɢʀɪᴍ꧂ or ♡ ｍｉｌｋｔｅａ ♡ — styled fonts on top, gamer frames and symbol pairs layered underneath. Star your favorites, compare on one screen, copy the winner in one tap.
- Two honest notes before you commit: platforms cap nicknames differently (Instagram ~30, TikTok ~24, Roblox 3–20, Discord ~32 — decorations count toward every one of them), and whitelisted games refuse exotic characters entirely. Build the shortlist here, test in the app, then rename.
+ Two honest notes before you commit: platforms cap nicknames differently (Instagram ~30, TikTok 30, Roblox 3–20, Discord ~32 — decorations count toward every one of them), and whitelisted games refuse exotic characters entirely. Build the shortlist here, test in the app, then rename.
  Your text YourNick 8 /120 characters 
 Search styles… 🔍 
 Emoji 
@@ -60,7 +60,7 @@ Related guides
 FAQ
  Why do some games refuse my decorated nickname? ＋ Anti-impersonation whitelists only allow known characters — exotic frames get refused with an “invalid characters” error. It&#x27;s a save-block, not a ban: strip the decorations back to fonts or plain letters.
  Do frames and symbols count toward the nickname limit? ＋ Yes, every one: ꧁꧂ adds 2, ♡…♡ adds 2–6 depending on the pair. Keep the base name inside the platform cap minus decorations — the counter on this page shows the real length as you go.
- Can I use the same nickname on Instagram, TikTok and Discord? ＋ Usually, if you design for the smallest cap (~24 on TikTok) and keep @handles separate — handles are plain usernames and never accept styles. The display name and bio are where decorated nicknames live.
+ Can I use the same nickname on Instagram, TikTok and Discord? ＋ Usually, if you design for the smallest cap you&#x27;ll use (Roblox allows 3–20) and keep @handles separate — handles are plain usernames and never accept styles. The display name and bio are where decorated nicknames live.
  Why does my nickname show boxes on some devices? ＋ Older devices and rare fonts lack glyphs for exotic symbols — the ꧁꧂ family and ♡ ♛ ✧ render almost everywhere; that is why this page features them. Test on a friend&#x27;s phone before committing anywhere permanent.
  Is the generator free — do I need an account? ＋ Free, no account, nothing uploaded — the styles are Unicode characters converted locally in your browser, and favorites are saved on your device only.
  Will a styled nickname hurt my searchability? ＋ Yes, somewhat — 𝒮𝓉𝒶𝓇𝓁𝒾𝑔𝒽𝓉 does not match a search for starlight. Keep your @handle and one plain-text mention somewhere findable, and treat the styled nickname as the display layer.

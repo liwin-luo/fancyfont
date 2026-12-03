@@ -419,12 +419,17 @@ Como usar
 2 Gere as candidatas aqui; mantenha 2–3 favoritas de reserva.
 3 Cole, passe no filtro, salve.
 4 Se recusar, passe para a próxima candidata em vez de fuçar nos símbolos.
+O maior cenário do Roblox mora no Brasil: @ travado, exibição livre
+ O Brasil tem uma das maiores comunidades de Roblox do mundo, e o primeiro limite é o @usuário: só letras, números e sublinhado, de 3 a 20 caracteres — nem caractere estilizado, nem acento. O @ não aceita João, aceita joao. Tudo o que brilha fica para o nome de exibição, o “Exibir Como” da conta, que é o que aparece para a galera nos servidores.
+ É lá que os estilos entram, junto com os nomes dos grupos. Nas comunidades BR de roleplay — as famílias do Berry Avenue são o exemplo clássico — o grupo inteiro combina o mesmo estilo para pai, mãe e filhos. Como o filtro do Roblox recusa decoração exótica, valide aqui antes e deixe candidatas simples de reserva.
+Negrito e gótico que passam com frequência no filtro → 
+ Estilos fofos para família de roleplay → 
 Guias relacionadas
  Risco de ban
  Nomes estilizados são texto comum — não disparam ban. Onde as plataformas realmente traçam a linha: listas brancas, busca que não casa e falsificação.
 Ferramentas relacionadas
  Berry Avenue
- Fontes grátis para Berry Avenue no nome de exibição do Roblox — laços, script e versalete perto dos ~20 caracteres. Veja, copie, cole. Não é para o @usuário.
+ Fontes para Berry Avenue para copiar e colar: laços coquette, versalete preppy e emojis para o nome de exibição do Roblox. O @usuário fica simples.
  Adopt Me
  Fontes para o Adopt Me que cabem no nome de exibição do Roblox — corações preppy e laços fofos perto dos ~20 caracteres. Prévia, cópia e salvar no Roblox.
 Roblox: perguntas frequentes
@@ -434,3 +439,5 @@ Roblox: perguntas frequentes
  Caracteres estilizados gastam os 20 caracteres do nome de exibição? ＋ Sim — letras estilizadas contam uma a uma no limite de 3–20, igual às simples. Uma moldura como ⚡…⚡ adiciona 2, então planeje as decorações dentro do total.
  Meus amigos continuam me encontrando com o nome de exibição estilizado? ＋ Sim — a busca e os pedidos de amizade casam com o @usuário, que continua simples. O nome de exibição é só o que as pessoas veem; compartilhe o @usuário, não a versão estilizada.
  Essa ferramenta pede meu login do Roblox? ＋ Não — nunca pede credenciais e não se conecta a nada. Você gera e copia os nomes aqui e cola você mesmo na tela de configurações do Roblox.
+ Consigo acento no @ do Roblox, tipo joãozinho? ＋ Não — o @usuário aceita apenas letras sem acento, números e sublinhado, então João vira joao já no cadastro. O acento só existe em texto comum, e mesmo no nome de exibição os estilos não o acompanham. Por isso nick brasileiro no Roblox roda sem acento mesmo, e ninguém estranha.
+ E no Berry Avenue e nas famílias de roleplay, vale nome estilizado? ＋ Vale nas mesmas frentes de sempre: nome de exibição e nome do grupo, nunca no @. O filtro do Roblox manda em todo servidor, então negrito, cursiva e vazado são a aposta mais segura. Combine o padrão da família no chat do grupo e cada membro cola a versão aprovada no próprio perfil.
