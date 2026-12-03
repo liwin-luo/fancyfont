@@ -2018,4 +2018,109 @@ export const guidesEn: GuideDef[] = [
     ],
     appearOn: ["coquette-font-generator", "preppy-font-generator", "cute-fonts", "heart-font-generator"],
   },
+
+  // 2026-12-02 新增:Roblox display name 指南(11-24 研究裁决:display name 词 SERP Pinterest 占前 2,官方文档+视频主导,无一站式图文对比页)。
+  // 官方事实(免费改/7 天冷却/可重名/违规重置/日文 beta)引 Roblox 支持文章 4401938870292 与 203313130;1000 Robux 数值标注二手来源。
+  {
+    locale: "en",
+    slug: "roblox-display-name-guide",
+    navName: "Roblox display names",
+    h1: "Roblox Display Names: Rules, What's Allowed, and How to Pick One",
+    title: "Roblox Display Names: Rules, Symbols, and Ideas",
+    description:
+      "Display name vs username in Roblox: what the 7-day rule really means, what spaces and symbols pass, and how filters treat styled text.",
+    published: "2026-12-02",
+    updated: "2026-12-02",
+    intro: [
+      "Every Roblox account carries two names: the username you log in with, and the display name everyone else sees. They run on completely different rules — the display name is free to change but locks for a week after each change; the username is permanent-ish but costs Robux. Almost all the confusion around “changing my Roblox name” comes from mixing the two up.",
+      "This guide separates the rulebooks, answers the 7-day question honestly, covers what display names can actually contain (spaces, symbols, styled text, Japanese characters in beta), and gives a naming recipe built for the 20-character box — so you don't burn your one change a week on a name the filter resets.",
+    ],
+    heroImage: {
+      src: "/guides/roblox-dn-vs.png",
+      alt: "Comparison table of Roblox display name and username rules — duplicates, change cost, cooldown, spaces and filter risk",
+      width: 1200,
+      height: 675,
+      caption: "Two names, two rulebooks — per Roblox's own support pages. Styling lives in the display name; the username stays plain.",
+    },
+    sections: [
+      {
+        heading: "Display name vs username: the rulebook",
+        paragraphs: [
+          "The username is your account's identifier: it is unique across all of Roblox, it is what you log in with, and Roblox's support pages note that previous usernames can still surface through People search after you change. Changing it costs Robux each time — widely cited at around 1,000, but check the current price in the app before budgeting. It takes plain characters only: letters, digits and a single underscore, no spaces.",
+          "The display name is the face. Per Roblox's own support pages: it is free to change, other players are allowed to have the same one, and it can only be changed once every 7 days. It also carries the filter risk in the other direction — if Roblox's moderation decides a display name breaks the community standards, it gets reset back to your username, no Robux refunded because none was spent, but your week is gone.",
+          "The practical consequence: experiments belong in the display name, not the username. A styled name you might get tired of, a seasonal joke, a clan tag — display name, where the worst case is a free revert after a week. The username should be the plain, findable, never-changing layer.",
+          "One caveat on size: Roblox doesn't publish an exact display-name cap; existing names run 3–20 characters, which is why this guide says “about 20.” Budget decorations against 20 and you will always fit.",
+        ],
+      },
+      {
+        heading: "The 7-day rule, honestly",
+        paragraphs: [
+          "The cooldown is exactly what the support page says: one display name change, then a 7-day wait. There is no bypass — no setting, no trick, and nothing to pay; the “change it before 7 days” searches come from players hoping otherwise. What you can control is not wasting the change:",
+        ],
+        bullets: [
+          "Decide in Roblox's own edit screen, where the live preview shows the real result — not in a generator tab.",
+          "Check the character count before saving: display names run about 20 characters, and decorations count.",
+          "Save your previous name somewhere — reverting is a full change, and it starts its own 7-day clock.",
+          "If the new name violates the standards, moderation resets it — a week lost plus the reset. One test paste before saving is cheaper.",
+        ],
+      },
+      {
+        heading: "What a display name can contain",
+        paragraphs: [
+          "Spaces: yes — the single biggest functional difference from usernames, which allow an underscore only. That is why “display name space copy and paste” is a real search: a name like Luna Star reads as two words on your profile. The invisible variants live on a different page: position-taking blanks like the [Hangul filler](/blank-space/) paste into other platforms' fields, but Roblox validates display names against its own character rules, and whether an invisible character passes its filter is not something any list can promise — paste a test and look at the preview before committing the change.",
+          "Symbols and styled text: this is where Roblox is stricter than Instagram or TikTok. Display names go through Roblox's text filter continuously, and names outside the allowed character set get refused at save — or accepted and reset later. Community lists of “symbols that work” circulate and age quickly, because the filter is Roblox's to change; treat any fixed list, including older ones, as unverified. The durable strategy: keep the base name plain letters and digits, and put styling where Roblox can't touch it — group names, game descriptions, or games like Adopt Me that render your display name as-is.",
+          "Japanese characters: Roblox's support pages note Japanese character support is in beta for display names. Real kana from the [Japanese generator](/japanese-font-generator/) may therefore save where Fraktur fails — it is still subject to the same filter and the same reset risk, so the test-first rule applies double.",
+        ],
+      },
+      {
+        heading: "A naming recipe built for the 20-character box",
+        paragraphs: [
+          "Listicles of 300 display names solve the wrong problem — duplicates are allowed, so the name being “taken” is never the issue; fitting the box and surviving the filter is. The formulas from our [nickname guide](/learn/nickname-ideas/) compress well:",
+          "If you want the styled look for the display name itself, generate it in the [Roblox name generator](/roblox-name-generator/) — it biases toward styles that survive strict fields — and confirm the result in Roblox's preview before saving. Games that show your display name, like Adopt Me, run their own extra filters, which is why the preppy look there stays deliberately plain.",
+        ],
+        table: {
+          head: ["Formula", "Example", "Fits 20 chars?"],
+          rows: [
+            ["Name + title", "Luna the Builder", "Yes, room to spare"],
+            ["Two short words", "Mint Cloud", "Yes — reads as a phrase"],
+            ["Name + number tag", "Riko404", "Yes, very short"],
+            ["Adjective + noun", "SleepyKnight", "Yes, no space needed"],
+            ["Aesthetic one-word + symbol", "୨୧ Luna Blossom", "Only if the symbol stays 1–2 chars"],
+          ],
+        },
+      },
+    ],
+    faq: [
+      {
+        q: "Can I change my display name before 7 days?",
+        a: "No. Roblox's support pages state one change per 7 days, with no bypass. Plan the change in Roblox's own preview screen, and keep your previous name saved — reverting counts as a new change with its own cooldown.",
+      },
+      {
+        q: "Does changing a display name cost Robux?",
+        a: "No — display name changes are free. Only username changes cost Robux, and they are a different field with different rules.",
+      },
+      {
+        q: "Can two players have the same display name?",
+        a: "Yes. Roblox allows duplicate display names; only usernames are unique. That is why the search for a “not taken” display name is solving a non-problem — fit and filter survival are the real constraints.",
+      },
+      {
+        q: "What symbols are allowed in a Roblox display name?",
+        a: "Roblox validates display names against its own character rules and filters them continuously; fixed community lists of “working symbols” age quickly because the filter is Roblox's to change. The reliable core is spaces plus plain letters and digits; treat anything exotic as test-first, and expect a violation to reset the name to your username.",
+      },
+      {
+        q: "Why did my display name reset itself?",
+        a: "Moderation. Display names that end up violating the community standards get reverted to your username automatically — Roblox notes names go through continuous filtering even after saving. Nothing was charged, but the 7-day clock still applies to your next change.",
+      },
+      {
+        q: "Can I use fancy fonts in my Roblox username?",
+        a: "No — usernames accept plain letters, digits and one underscore only. Styled Unicode text belongs in the display name, and even there Roblox's filter is stricter than Instagram's, so test the exact string in Roblox's own preview.",
+      },
+    ],
+    relatedTools: [
+      { href: "/roblox-name-generator/", title: "Roblox name generator", description: "Styles biased toward strict name fields." },
+      { href: "/blank-space/", title: "Blank space tool", description: "Invisible-width characters, per-character facts." },
+      { href: "/symbols/", title: "Symbol library", description: "388 symbols with code points — test one at a time." },
+    ],
+    appearOn: ["roblox-name-generator", "game-name-generator", "preppy-font-generator"],
+  },
 ];
