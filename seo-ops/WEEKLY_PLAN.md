@@ -7,7 +7,8 @@
 
 ## [TODO] 队列
 
-### SYNC-01 [TODO] 版本控制备份 · push 12-03 信息增益两笔 commit（P1）
+### SYNC-01 [DONE] 版本控制备份 · push 12-03 信息增益两笔 commit（P1）✅ 2026-12-04 完成
+- **交付**：`git push origin main`（713eedc..0ee1d52 含 a019431/601471d 两笔信息增益 + 槽位 A 档案归档一笔），origin/main 与本地核对 **0 未推**；线上内容此前已生效，本次仅完成版本控制备份，零文件改动零部署
 - **类型**：仓库卫生/备份（零文件改动、零部署，不占优化配额）
 - **对象**：本地 `main` 领先 `origin/main` 的 2 个 commit：`a019431`（CNI 真被拒组 7 页信息增益）+ `601471d`（Pending 滞留组 9 页信息增益）
 - **证据（A 类，12-07）**：`git log origin/main..main` 确认 2 commits 未 push；线上内容标记（`/de/aesthetic-fonts/` 含 DIN 5008、`/es/gothic-fonts/` 含 Muñoz、`/gothic-fonts/` 含 glitch 选型段）证明**内容已上线生效**，仅缺版本控制备份。
