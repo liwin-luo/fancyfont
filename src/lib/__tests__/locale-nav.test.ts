@@ -164,6 +164,11 @@ describe("locale-consistent paths", () => {
     for (const locale of locales) {
       for (const link of getUi(locale).home.startLinks) {
         const prefix = localePrefix[locale];
+        if (/^https?:\/\//.test(link.href)) {
+          // Sister-site cards (e.g. randomobject.app) are absolute by design; only require https.
+          expect(link.href.startsWith("https://"), link.href).toBe(true);
+          continue;
+        }
         expect(link.href.includes("//"), link.href).toBe(false);
         if (prefix) expect(link.href.startsWith(`${prefix}/`), `${locale} ${link.href}`).toBe(true);
         else expect(link.href.startsWith("/zh/") || link.href.startsWith("/es/") || link.href.startsWith("/pt-br/") || link.href.startsWith("/de/")).toBe(false);

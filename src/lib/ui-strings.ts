@@ -412,6 +412,7 @@ const EN: UiStrings = {
       { title: "Cursive converter", description: "The classic script look for English words.", href: "/cursive-fonts/" },
       { title: "Why boxes appear", description: "Compatibility, explained simply.", href: "/learn/why-boxes-appear/" },
       { title: "Pick your style", description: "Match a look to your scenario.", href: "/learn/pick-your-style/" },
+      { title: "Random Object Generator — random objects, words & names", description: "A free sister tool from the same maker: random pictures, words, letters, and names for drawing prompts, classroom games, and icebreakers.", href: "https://randomobject.app/" },
     ],
   },
   notFound: {
@@ -640,6 +641,7 @@ const ZH: UiStrings = {
       { title: "花体字转换器", description: "最经典的英文花体样式。", href: "/zh/cursive-fonts/" },
       { title: "中文花式昵称教程", description: "三个技巧做出风格。", href: "/zh/zhinan/chinese-nickname-guide/" },
       { title: "场景选样式", description: "按场景匹配风格组合。", href: "/zh/zhinan/pick-your-style/" },
+      { title: "随机物品生成器 — 物品、单词与名字", description: "同一家制作的免费姊妹工具：随机图片、单词、字母、名字，适合速写练习、课堂游戏与破冰。", href: "https://randomobject.app/" },
     ],
   },
   notFound: {
@@ -875,6 +877,7 @@ const ES: UiStrings = {
       { title: "Conversor a cursiva", description: "El clásico estilo script para palabras.", href: "/es/cursive-fonts/" },
       { title: "Por qué salen cuadros", description: "Compatibilidad explicada sin lío.", href: "/es/guia/why-boxes-appear/" },
       { title: "Límites de longitud", description: "Cuántos caracteres caben en un nombre.", href: "/es/guia/name-length-limits/" },
+      { title: "Generador de objetos aleatorios — objetos, palabras y nombres", description: "Otra herramienta gratuita del mismo creador: fotos, palabras, letras y nombres al azar para dibujar, jugar en clase y romper el hielo.", href: "https://randomobject.app/" },
     ],
   },
   notFound: {
@@ -1122,6 +1125,7 @@ const PT: UiStrings = {
       { title: "Conversor cursivo", description: "O clássico estilo script para palavras.", href: "/pt-br/cursive-fonts/" },
       { title: "Por que aparecem quadradinhos", description: "Compatibilidade explicada sem enrolação.", href: "/pt-br/guia/why-boxes-appear/" },
       { title: "Limites de caracteres", description: "Quantos caracteres cabem em um nome.", href: "/pt-br/guia/name-length-limits/" },
+      { title: "Gerador de objetos aleatórios — objetos, palavras e nomes", description: "Mais uma ferramenta gratuita do mesmo criador: fotos, palavras, letras e nomes para desenhar, jogar em sala e quebrar o gelo.", href: "https://randomobject.app/" },
     ],
   },
   notFound: {
@@ -1357,6 +1361,7 @@ const DE: UiStrings = {
       { title: "Schreibschrift-Konverter", description: "Der klassische Script-Look für Wörter.", href: "/de/cursive-fonts/" },
       { title: "Warum Kästchen erscheinen", description: "Kompatibilität, einfach erklärt.", href: "/de/anleitung/why-boxes-appear/" },
       { title: "Zeichenlimits", description: "Wie viele Zeichen in einen Namen passen.", href: "/de/anleitung/name-length-limits/" },
+      { title: "Zufallsobjekt-Generator — Objekte, Wörter & Namen", description: "Ein weiteres kostenloses Werkzeug desselben Makers: zufällige Bilder, Wörter, Buchstaben und Namen für Zeichnen, Klassenspiele und Eisbrecher.", href: "https://randomobject.app/" },
     ],
   },
   notFound: {
