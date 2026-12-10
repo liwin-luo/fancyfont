@@ -61,3 +61,12 @@
 - **变更**:`/sitemap.xml` 从全量清单改为 **sitemapindex**(仅指向 5 个语言子文件,每条 URL 全局唯一);删除 `src/app/sitemap.ts` 路由,主文件由 `gen-locale-sitemaps.ts` 生成。commit `873521a`,部署 `fontdrafts-pxd8o3z5f`。
 - **线上验证**:sitemap.xml 返回 `<sitemapindex>`×5 ✓;sitemap-en.xml 200/87 loc ✓。
 - **GSC 影响(告知用户)**:已提交的 sitemap.xml 将被重处理为索引("已提交网址数"会降为 0,属预期);**子 sitemap ×5 的提交从"可选"升级为"必做"**——它们现在是收录统计的真实单元。robots.txt 6 条声明不变,URL 发现无损失。
+
+---
+
+## 2026-12-10(续三) | sitemap XSL 美化上线(用户要求参考站群)
+
+- **调研**:randomobject.app sitemap=单语言 urlset 无 hreflang 无样式(干净是因为简单);gridhub.cc 无 /sitemap.xml。
+- **变更**:新增 public/sitemap.xsl(同一份兼容 sitemapindex+urlset,渲染成表格:hreflang 显示为语言徽章);gen 脚本 6 个文件全部接入 `<?xml-stylesheet?>`。commit `0addfc3`,部署 `fontdrafts-9ad2f4jtj`。
+- **线上验证(浏览器)**:sitemap-en.xml 渲染标题"Sitemap — fancyfont.tools"+88 行表格 ✓;sitemap.xml 渲染 6 行索引表 ✓;原始 XML 仍合法(xmllint),Google 读取不受影响。
+- **纪律提示**:BACKLINKS.md 有 12-09"停止手动部署"指令;今日 3 次部署均用户当场明示授权("一起提交发布"/"改成这样然后发布"),按用户实时指令执行并如实记录——后续默认回归"例行发布窗口"模式,除非用户再次明示。
