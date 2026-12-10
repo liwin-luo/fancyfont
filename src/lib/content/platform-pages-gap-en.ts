@@ -261,4 +261,84 @@ export const platformPagesGapEn: Record<string, { [L in Locale]?: PlatformPageCo
       ],
     },
   },
+  "snapchat-fonts": {
+    en: {
+      navName: "Snapchat",
+      h1: "Snapchat Font Generator",
+      title: "Snapchat Fonts — Styled Names & Chat Text, Copy & Paste",
+      description:
+        "Snapchat has no font option — paste styled Unicode instead: fonts for your display name, group names and chats, previewed live and copied in one tap. Free.",
+      platform: "Snapchat",
+      intro: [
+        "Snapchat ships no font picker, but your display name, group names and chat messages are plain text — so 𝒮𝓃𝒶𝓅𝓆𝓊ℯℯ𝓃, ᴄʟᴏᴜᴅ ʙᴀʙᴇ and ｍｏｏｎ　ｃｈａｔ show up as-is once pasted. Type below, tap a card to copy.",
+        "Two boundaries to respect: the @username never takes styles — it is a plain letters-digits-underscores field by design — and chat rendering depends on each reader's device fonts, so test one short line before styling anything important.",
+      ],
+      limits: [
+        { label: "Display name", value: "Short by design (around 15 characters) — the field that takes styles" },
+        { label: "Username", value: "Letters, digits and underscores only — never takes styles" },
+        { label: "Chat messages", value: "Plain text; styled Unicode pastes and renders per device fonts" },
+        { label: "Group names", value: "Plain text — styled characters render like the display name" },
+      ],
+      compat: [
+        "Display name: paste styled text, save, and confirm it in your profile preview",
+        "Username: stays plain by design — that is what keeps you searchable",
+        "Chat: styles render message by message; keep anything important in plain text too",
+        "Snap captions: the in-app text options are layout presets, not fonts — pasted Unicode renders as characters",
+      ],
+      examples: ["𝒮𝓃𝒶𝓅𝓆𝓊ℯℯ𝓃", "𝓢𝓷𝓪𝓹𝓼𝓽𝓪𝓻", "👻 𝐆𝐨𝐥𝐝𝐒𝐧𝐚𝐩 👻", "ᴄʟᴏᴜᴅ ʙᴀʙᴇ ✨", "g h o s t  m o d e", "ｍｏｏｎ　ｃｈａｔ", "✨ 𝒮𝓃𝒶𝓅𝓆𝓊ℯℯ𝓃 ✨"],
+      steps: [
+        "Style your display name or a chat line here and copy the favorite.",
+        "Open Snapchat → your profile → the name field — paste into your display name.",
+        "Save, then view your profile and confirm every glyph drew on your device.",
+        "Leave the username untouched — it is plain by design and never resolves styled.",
+      ],
+      extraSections: [
+        {
+          heading: "Bold fonts on Snapchat",
+          paragraphs: [
+            "Unicode bold — 𝗹𝗶𝗸𝗲 𝘁𝗵𝗶𝘀 — is the most reliable style for a display name: its glyphs ship on virtually every device, so what you save is what friends see. Bold covers letters and digits, which matters because display names are short — one styled word is usually the whole name.",
+            "Paste it into the display name field, save, and check your profile. The username below it never takes styles — that field is letters, digits and underscores only, by design.",
+          ],
+          links: [{ slug: "bold-fonts", label: "Bold Font Generator" }],
+        },
+        {
+          heading: "Small caps and soft looks",
+          paragraphs: [
+            "Small caps — ʟɪᴋᴇ ᴛʜɪꜱ — read cleanly at display-name size and match Snapchat's low-key vibe better than loud frames. They also survive more devices than exotic framed styles, which is worth caring about on a platform where every reader sees the name on a phone screen.",
+            "For the soft aesthetic look, pair a script or small-caps name with a sparkle from the symbol library — both are plain characters, so the combo copies in one piece.",
+          ],
+          links: [
+            { slug: "small-fonts", label: "Small Text Generator" },
+            { slug: "symbols", label: "Symbols to Copy and Paste" },
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Does Snapchat have a font option?",
+          a: "No — names, group names and chats are plain text with no font picker. The text options you see on Snap captions are layout presets (size and placement), not fonts. Styled text on Snapchat comes from pasting Unicode characters like the ones on this page.",
+        },
+        {
+          q: "Can I change my Snapchat username font?",
+          a: "No — usernames accept only letters, digits and underscores, so styled characters are out by design. The display name is the field that takes styles: style it here, paste it in, and save.",
+        },
+        {
+          q: "Will people still find me if my name is styled?",
+          a: "Yes where it matters — search runs against the plain username, which stays unstyled. Display-name search is literal, so 𝒮𝓃𝒶𝓅𝓆𝓊ℯℯ𝓃 will not match a search for Snapqueen; keep the username plain and searchable.",
+        },
+        {
+          q: "Why does my friend see boxes instead of my styled name?",
+          a: "Their device lacks glyphs for those characters. Common styles — bold, script, small caps — render on virtually every phone; exotic frames are the ones that risk boxes. Test on the devices you care about before committing.",
+        },
+        {
+          q: "Can I send styled text in Snapchat chats?",
+          a: "Yes — chat messages accept pasted Unicode, and each message renders with the reader's fonts. It works for fun lines and signatures; for anything someone needs to actually read, send plain text — screen readers spell styled letters one character at a time.",
+        },
+        {
+          q: "Is it safe to put styled text in my Snapchat name?",
+          a: "The characters are ordinary text with no code attached — styling itself cannot compromise an account. The real risks are cosmetic: save limits are tight, and a bad glyph shows as a box until you change it. Test short first.",
+        },
+      ],
+    },
+  },
 };

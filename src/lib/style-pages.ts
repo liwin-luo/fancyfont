@@ -350,6 +350,18 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
     emojiDecorations: ["🎄", "❄️", "✨"],
     related: ["cursive-fonts", "gothic-fonts", "aesthetic-fonts", "elegant-font-generator"],
   },
+  {
+    // 新年场景专页:christmas 同型的季节页,窗口至 12-31;首版仅英文。
+    slug: "new-year-fonts",
+    styleIds: ["script", "boldScript", "boldItalic", "sansBoldItalic", "fraktur", "boldFraktur", "doubleStruck", "circled", "fullwidth", "bubble", "smallCaps", "spaced"],
+    placeholder: { de: "Frohes neues Jahr", en: "Happy New Year", "zh-cn": "新年快乐", es: "Feliz Año Nuevo", "pt-br": "Feliz Ano Novo" },
+    wrapperRows: [
+      { left: "✨", right: "✨", label: "sparkles" },
+      { left: "✧", right: "✧", label: "sparkleBorder" },
+    ],
+    emojiDecorations: ["🎉", "✨", "🥂"],
+    related: ["christmas-fonts", "cursive-fonts", "aesthetic-fonts", "fancy-numbers"],
+  },
   // ── 涨势词专页(rising-searches 2026-11):首版仅英文。──
   {
     slug: "stranger-things-font-generator",
@@ -375,6 +387,18 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
       { left: "⚔ ", right: " ⚔", label: "blades" },
     ],
     related: ["zalgo-text", "gothic-fonts", "dark-font-generator", "stranger-things-font-generator"],
+  },
+  {
+    // Y2K 风格专页:fullwidth vaporwave 为核心,growth-engine 2026-12-10 轮 A5;首版仅英文。
+    slug: "y2k-font-generator",
+    styleIds: ["fullwidth", "spaced", "circled", "squared", "negativeSquared", "monospace", "smallCaps", "doubleStruck", "bubble", "sansBold"],
+    placeholder: { de: "Y2K 2000", en: "y2k baby", "zh-cn": "Y2K 2000", es: "Y2K 2000", "pt-br": "Y2K 2000" },
+    wrapperRows: [
+      { left: "✧・", right: "・✧", label: "vaporwave" },
+      { left: "｡ﾟ", right: "ﾟ｡", label: "haze" },
+    ],
+    emojiDecorations: ["💾", "✨", "🌐"],
+    related: ["aesthetic-fonts", "cool-font-generator", "japanese-font-generator", "small-fonts"],
   },
 ];
 
@@ -419,6 +443,8 @@ const STYLE_THEMES: Record<string, NonNullable<StylePageDef["theme"]>> = {
   "japanese-font-generator": { band: "bg-pop-yellow/15", motif: "vapor" },
   "korean-font-generator": { band: "bg-pop-green/15", motif: "cute" },
   "christmas-fonts": { band: "bg-pop-green/10", motif: "script" },
+  "new-year-fonts": { band: "bg-pop-yellow/15", motif: "script" },
+  "y2k-font-generator": { band: "bg-pop-purple/10", motif: "vapor" },
 };
 
 /** 页面生成器 = 精选样式置顶 + 其余全目录补齐:分类筛选下每类都有足量卡片。 */

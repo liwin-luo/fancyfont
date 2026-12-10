@@ -41,9 +41,9 @@ function savedEntry(symbol: string, idPrefix: string): SymbolEntry {
   );
 }
 
-export function SymbolsTool() {
+export function SymbolsTool({ initialCategory }: { initialCategory?: string } = {}) {
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState<string | null>(null);
+  const [category, setCategory] = useState<string | null>(initialCategory ?? null);
   const [lastCopied, setLastCopied] = useState<string | null>(null);
   const favorites = useLocalList(FAVORITES_KEY, FAVORITES_MAX);
   const recents = useLocalList(RECENTS_KEY, RECENTS_MAX);

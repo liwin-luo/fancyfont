@@ -146,6 +146,8 @@ const SHARED: Omit<PlatformPageDef, "copy">[] = [
   { slug: "minecraft-fonts", styleIds: { en: GAME_STYLES } },
   // ── 涨势词新页(rising-searches 2026-11):首版仅英文。──
   { slug: "pokemon-fonts", emojiDecorations: ["⚡", "🎮", "🔥"], styleIds: { en: GAME_STYLES } },
+  // ── 缺口新页(growth-engine 2026-12-10 轮 A3,SERP 软档):首版仅英文。──
+  { slug: "snapchat-fonts", emojiDecorations: ["👻", "💛", "✨"], styleIds: { en: LATIN_STYLES } },
 ];
 
 // 按 slug 深合并:同一页面在多个语言文件里都有条目,浅展开会整键覆盖。
@@ -183,6 +185,7 @@ const PLATFORM_THEMES: Record<string, NonNullable<PlatformPageDef["theme"]>> = {
   "twitter-fonts": { band: "bg-pop-blue/10", motif: "social" },
   "minecraft-fonts": { band: "bg-pop-green/10", motif: "blocks" },
   "pokemon-fonts": { band: "bg-pop-yellow/10", motif: "game" },
+  "snapchat-fonts": { band: "bg-pop-yellow/15", motif: "social" },
 };
 
 export const platformPages: PlatformPageDef[] = SHARED.map((def) => ({

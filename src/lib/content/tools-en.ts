@@ -21,6 +21,8 @@ export interface ToolCopy {
   combosHeading?: string;
   combosIntro?: string;
   comboGroups?: { label: string; note: string; ids: string[] }[];
+  /** 分组示例区(带一键复制芯片,引擎真实产物),可选(星星符号页用)。 */
+  copyGroups?: { heading: string; note?: string; groups: { label?: string; items: string[] }[] }[];
   /** 空白页:码点对比表(可选,符号页无)。 */
   table?: {
     heading: string;
@@ -299,6 +301,172 @@ export const fancyTextEditorEn: ToolCopy = {
       href: "/blank-space/",
       title: "Blank Space Copy & Paste",
       description: "Invisible characters for empty names and clean line breaks.",
+    },
+  ],
+};
+
+export const fontChangerEn: ToolCopy = {
+  meta: {
+    title: "Font Changer — Change Fonts Online, Copy & Paste Free",
+    description:
+      "Font changer with 182 Unicode styles — bold, script, gothic, bubble, fullwidth and more. Type or paste, tap to copy, drop it into any bio or message. Free.",
+  },
+  h1: "Font Changer",
+  intro:
+    "Type or paste your text and watch it change into every style at once — bold, script, gothic, bubble, fullwidth, small caps and more. Tap any result to copy it, then drop it into a bio, a display name, a caption or a chat. No sign-up, no font install, nothing to download.",
+  stepsHeading: "How to change your font",
+  steps: [
+    "Type or paste your text into the box — a name, a bio line, a caption, anything.",
+    "Browse the styles: every card is your text, already changed. Filter by category or search a look — “script”, “bubble”, “gothic”.",
+    "Tap a card to copy that style instantly.",
+    "Paste it where it's going, and check the preview there. If boxes appear, come back and pick a plainer style — small caps and spaced text survive more apps.",
+  ],
+  aboutHeading: "What “changing fonts” means here",
+  about: [
+    "This changer does not touch your system fonts or install anything. It converts your letters into styled Unicode characters — the bold, script and gothic families are real code points that carry the look inside the text itself. That is why the result pastes anywhere: the other side needs no font, no app and no permission, because you sent ordinary text.",
+    "That is also the honest boundary. Apps with a real font picker — Word, Canva, your phone's keyboard themes — change how every character draws while keeping the underlying letters. This tool goes the other way: the letters change and travel with the text. For bios, usernames, captions and chat, the traveling version is the one that works; for documents and design files, use the app's own font picker.",
+  ],
+  faqHeading: "Frequently asked questions",
+  faq: [
+    {
+      q: "How does this font changer work?",
+      a: "Each style maps your letters, digits and punctuation to styled lookalike characters — bold to mathematical bold, script to calligraphic letters, bubble to circled forms. The mapping is character-for-character, so the output is plain text that copies and pastes like anything else you type.",
+    },
+    {
+      q: "Is this the same as installing a font?",
+      a: "No — and that is the point. An installed font changes how your device draws text; everyone without it sees plain letters. Changed text carries its own characters, so it looks styled on every device it lands on, with nothing installed on either side.",
+    },
+    {
+      q: "Where can I paste the changed font?",
+      a: "Anywhere plain text is accepted: Instagram and TikTok bios, WhatsApp and Telegram messages, Discord names, X posts, game chats. Strict fields are the exception — many game usernames and some forms whitelist plain letters and will reject styled ones.",
+    },
+    {
+      q: "Why do some styles show as boxes (□□□)?",
+      a: "The app or device viewing the text lacks glyphs for those styled characters. Common families — bold, script, small caps, fullwidth — render almost everywhere; exotic frames are the risky ones. Switch to a plainer style and the boxes usually disappear.",
+    },
+    {
+      q: "Can I change my font on Instagram or TikTok?",
+      a: "Yes — bios, captions and display names on both accept pasted Unicode styles. They count as one character each there; X is the exception that counts many styled letters as two. Keep one plain, searchable line in your bio so people can still find you.",
+    },
+    {
+      q: "Is it free and safe to use?",
+      a: "Free, and safe: the output is ordinary Unicode text with no code attached, so it cannot carry malware or break an account by itself. The cosmetic risks are real but small — strict name fields may refuse to save, and screen readers read styled letters slowly. Test short first.",
+    },
+  ],
+  related: [
+    {
+      href: "/fancy-text-editor/",
+      title: "Fancy Text Editor",
+      description: "Mix different fonts and emoji inside one text, block by block.",
+    },
+    {
+      href: "/instagram-fonts/",
+      title: "Instagram Fonts",
+      description: "Platform-specific styling for bios, captions and names.",
+    },
+    {
+      href: "/game-name-generator/",
+      title: "Game Name Generator",
+      description: "Combine styles and symbols into ready-made game names.",
+    },
+    {
+      href: "/symbols/",
+      title: "Text Symbols Library",
+      description: "Hundreds of decorative characters organized by category.",
+    },
+  ],
+};
+
+export const starSymbolsEn: ToolCopy = {
+  meta: {
+    title: "Star Symbols ☆ ★ ✦ — Copy and Paste Star Text",
+    description:
+      "Copy and paste 27 star symbols ☆ ★ ✦ ✧ plus star dividers and star-text combos for bios, usernames, captions and messages. Click to copy. Free.",
+  },
+  h1: "Star Symbols Copy and Paste",
+  intro:
+    "Every star worth pasting, in one place: filled and outlined stars, four-pointed sparkles, glowing emoji stars — 27 in all. Click any star to copy it, or grab a ready-made star divider, or pair stars with styled text for the full ✦ aesthetic ✦. No sign-up.",
+  stepsHeading: "How to use the stars",
+  steps: [
+    "Click any star above to copy it instantly.",
+    "Paste it into your bio, username, caption or message.",
+    "Want stars around styled text? Copy a star-text combo below, or style your own text first and add stars on both sides.",
+  ],
+  aboutHeading: "About these star symbols",
+  about: [
+    "All 27 are standard Unicode characters, so they copy as plain text and travel with your message. The family splits in two: text stars — ★ ☆ ✦ ✧ ✩ — draw in whatever font the app uses, so they match your text's weight and color, and star emoji — ⭐ ✨ 🌟 💫 — draw from the platform's emoji set, colorful and identical everywhere.",
+    "Stars are the most-used accent in bios and aesthetic names for a reason: they read at any size, they match every style, and they sit happily next to styled Unicode text. The dividers and frames below are ready-made pairs — drop one around a nickname you already styled or between sections of a bio.",
+  ],
+  categoriesHeading: "The star collection",
+  categoriesIntro: "The complete stars category from the symbol library — click any star to copy it, or open the tool above to search and combine.",
+  combosHeading: "Star dividers and frames",
+  combosIntro: "Ready-made star lines copied as one piece — handy around a nickname or between bio sections.",
+  comboGroups: [
+    {
+      label: "Dividers & threads",
+      note: "One-line separators with a star at the center or the ends.",
+      ids: ["combo-star-divider", "combo-star-thread"],
+    },
+    {
+      label: "Seasonal",
+      note: "The christmas pairing, for December bios.",
+      ids: ["combo-christmas-star"],
+    },
+  ],
+  copyGroups: [
+    {
+      heading: "Stars + styled text — ready to copy",
+      note: "Styled text from this site's engine with star frames added — tap a chip to copy the whole line.",
+      groups: [
+        {
+          label: "Sparkle frames",
+          items: ["★ 𝓼𝓽𝓪𝓻𝓵𝓲𝓰𝓱𝓽 ★", "✦ 𝒮𝓉𝒶𝓇 𝒞𝒽𝒾𝓁𝒹 ✦", "☆ ʟᴜɴᴀ ☆", "⋆｡°✩ 𝓼𝓽𝓪𝓻𝓵𝓲𝓰𝓱𝓽 ✩°｡⋆"],
+        },
+      ],
+    },
+  ],
+  faqHeading: "Frequently asked questions",
+  faq: [
+    {
+      q: "How do I type a star symbol?",
+      a: "Copy and paste is the practical way — there is no star on a standard keyboard. On Windows you can also type Alt codes on the numpad: Alt+9733 gives ★ and Alt+9734 gives ☆. Everywhere else, copy from the list above.",
+    },
+    {
+      q: "Why did my star turn into a colorful emoji?",
+      a: "A few star characters are emoji by default: ⭐ ✨ 🌟 💫 always draw as emoji, on every platform. The rest — ★ ☆ ✦ ✧ and friends — are text stars that follow the app's font. Pick from the text-star rows if you want the flat look.",
+    },
+    {
+      q: "Can I use stars in my username or bio?",
+      a: "Bios, captions and display names accept them freely on most platforms. Formal usernames are usually restricted to letters, digits and underscores, so stars belong in the display name, not the @handle. Test in the app before you commit.",
+    },
+    {
+      q: "How do I put stars around fancy text?",
+      a: "Style your text first — the fancy text generator turns a name into script, bold or gothic Unicode — then add stars on both sides, or copy one of the star-text combos above. The stars and the styled letters are all plain characters, so the whole line copies as one piece.",
+    },
+    {
+      q: "Why does a star show as a box on some devices?",
+      a: "Rare star variants — the heavy asterism stars, some outlined forms — are missing from a few older fonts. The common ones (★ ☆ ✦ ✧ and the emoji stars) render essentially everywhere, which is why they dominate bios.",
+    },
+    {
+      q: "Are star symbols free to use?",
+      a: "Yes. They are standard Unicode characters — plain text that belongs to everyone. No app or brand owns a star, so use them in names, bios, messages and designs freely.",
+    },
+  ],
+  related: [
+    {
+      href: "/symbols/",
+      title: "Text Symbols Library",
+      description: "The full library: hearts, crowns, arrows, kaomoji and invisible characters.",
+    },
+    {
+      href: "/nickname-generator/",
+      title: "Nickname Generator",
+      description: "Styled nicknames with decorations built in.",
+    },
+    {
+      href: "/cursive-fonts/",
+      title: "Cursive Font Generator",
+      description: "Turn plain text into flowing script styles to frame with stars.",
     },
   ],
 };

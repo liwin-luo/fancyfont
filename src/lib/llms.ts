@@ -69,6 +69,8 @@ function localeSection(locale: Locale, siteUrl: string): string {
   if (locale === "en") {
     lines.push(`- [Text Symbols & Cool Symbols — Copy and Paste](${siteUrl}/symbols/): ${symbols.length} symbols in ${symbolCategories.length} categories — hearts, stars, chevrons, brackets, kaomoji, wings — each with its Unicode codepoint, plus ready-made decorative combos`);
     lines.push(`- [Blank Space Copy and Paste](${siteUrl}/blank-space/): invisible characters (Hangul filler U+3164 and friends) with a copy tool and per-character breakdown`);
+    lines.push(`- [Font Changer — Change Fonts Online, Copy & Paste Free](${siteUrl}/font-changer/): all ${textStyles.length} Unicode styles in one changer — type or paste, tap to copy, drop into any bio or message`);
+    lines.push(`- [Star Symbols ☆ ★ ✦ — Copy and Paste Star Text](${siteUrl}/star-symbols/): the complete stars category with copy tool, star dividers and star-text combos`);
   }
   return `### ${localeNames[locale]} (${localePath(locale, "/")})\n\n${lines.join("\n")}`;
 }
@@ -164,6 +166,14 @@ export function llmsFullTxt(siteUrl: string): string {
         `### Blank Space Copy and Paste — ${siteUrl}/blank-space/`,
         "",
         esc("Three blank characters: Hangul filler U+3164 and Braille blank U+2800 draw nothing; ideographic space U+3000 is one wide space. Copy 1, 20 or 100 of a blank, or insert 0–5 blanks between letters of any fancy style. Platform acceptance of blank names is not tested here — paste a test into the target app first."),
+        "",
+        `### Font Changer — ${siteUrl}/font-changer/`,
+        "",
+        esc("All of the site's Unicode styles in one changer: type or paste, watch every style render at once, tap to copy. The tool converts letters into styled characters — it does not install fonts or change how an app draws text. Strict fields (many game usernames) reject styled characters; common styles like bold, script and small caps render almost everywhere."),
+        "",
+        `### Star Symbols Copy and Paste — ${siteUrl}/star-symbols/`,
+        "",
+        esc("The complete stars category: text stars (★ ☆ ✦ ✧) that follow the app's font plus star emoji (⭐ ✨ 🌟 💫) that draw from the platform's emoji set. Includes star dividers, star-text combos and the full starred list with one-tap copy."),
         "",
       );
     }

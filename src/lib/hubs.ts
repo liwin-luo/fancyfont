@@ -15,9 +15,9 @@ export type StyleGroupKey = "script" | "gothic" | "cute" | "bold" | "small";
 export type PlatformGroupKey = "social" | "games" | "chat";
 
 export const STYLE_GROUPS: { key: StyleGroupKey; slugs: string[] }[] = [
-  { key: "script", slugs: ["cursive-fonts", "signature-font-generator", "elegant-font-generator", "coquette-font-generator", "heart-font-generator", "japanese-font-generator", "korean-font-generator", "christmas-fonts"] },
+  { key: "script", slugs: ["cursive-fonts", "signature-font-generator", "elegant-font-generator", "coquette-font-generator", "heart-font-generator", "japanese-font-generator", "korean-font-generator", "christmas-fonts", "new-year-fonts"] },
   { key: "gothic", slugs: ["gothic-fonts", "dark-font-generator", "chicano-font-generator", "medieval-fonts", "horror-font-generator"] },
-  { key: "cute", slugs: ["cute-fonts", "bubble-fonts", "preppy-font-generator", "aesthetic-fonts", "decorated-nicknames"] },
+  { key: "cute", slugs: ["cute-fonts", "bubble-fonts", "preppy-font-generator", "aesthetic-fonts", "y2k-font-generator", "decorated-nicknames"] },
   { key: "bold", slugs: ["bold-fonts", "italic-text-generator", "cool-font-generator", "fancy-numbers", "strikethrough-text"] },
   { key: "small", slugs: ["small-fonts", "tiny-text-generator", "superscript-subscript-generator", "upside-down-text", "stranger-things-font-generator", "zalgo-text", "crazy-font-generator", "nickname-generator"] },
 ];
@@ -29,6 +29,7 @@ export const PLATFORM_GROUPS: { key: PlatformGroupKey; slugs: string[] }[] = [
       "instagram-fonts",
       "twitter-fonts",
       "tiktok-fonts",
+      "snapchat-fonts",
       "facebook-fonts",
       "youtube-fonts",
       "whatsapp-fonts",
