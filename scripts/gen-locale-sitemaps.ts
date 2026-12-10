@@ -1,13 +1,13 @@
-// 按语言拆分生成子 sitemap:public/sitemap-{en,zh,es,pt-br,de}.xml。
-// 条目与主 sitemap.xml 完全同源(src/lib/sitemap-entries.ts),只是按 URL 的
-// 语言前缀分组各自输出;hreflang alternate 集合保持完整(Google 要求注解
-// 集合完整,与 URL 落在哪个文件无关)。
+// 生成 6 个 sitemap:主 /sitemap.xml 是 sitemapindex(只指向 5 个子文件,
+// 每条 URL 全局只出现一次),子文件 public/sitemap-{en,zh,es,pt-br,de}.xml
+// 按 URL 的语言前缀分组各自输出;hreflang alternate 集合保持完整(Google
+// 要求注解集合完整,与 URL 落在哪个文件无关)。
 //
 // 用法:npx tsx scripts/gen-locale-sitemaps.ts(build 前跑,产物进 public/
 // 由 next build 复制进 out/;改动收录规则 → 改 sitemap-entries.ts → 重跑)。
 //
-// 主 sitemap.xml 保持不变、仍是 GSC 的 canonical 入口;子 sitemap 供 GSC
-// 按语言分组追踪收录(robots.ts 逐一列出)。
+// /sitemap.xml 由本脚本生成(src/app/sitemap.ts 路由已删除,避免与 public/
+// 文件抢路径);robots.ts 逐一列出全部 6 个文件。
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -79,7 +79,20 @@ for (const locale of ACTIVE_LOCALES) {
   writeFileSync(file, xml);
   console.log(`sitemap-${SUFFIX[locale]}.xml  ${group.length} URLs`);
 }
-console.log(`合计 ${total} URLs(主 sitemap.xml 应为同数)`);
+
+// 主 sitemap.xml:sitemapindex,只指向 5 个子文件
+const indexXml = [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...ACTIVE_LOCALES.map(
+    (locale) => ["<sitemap>", `<loc>${xmlEscape(`${siteUrl}/sitemap-${SUFFIX[locale]}.xml`)}</loc>`, `<lastmod>${lastModified.toISOString()}</lastmod>`, "</sitemap>"].join("\n"),
+  ),
+  "</sitemapindex>",
+  "",
+].join("\n");
+writeFileSync(join(outFile, "sitemap.xml"), indexXml);
+console.log(`sitemap.xml  index(${ACTIVE_LOCALES.length} 个子文件)`);
+console.log(`合计 ${total} URLs(全部在子文件中)`);
 if (total !== entries.length) {
   console.error(`!! 分组丢失:${entries.length - total} 条未归入任何语言`);
   process.exit(1);
