@@ -1,0 +1,86 @@
+// 按语言拆分生成子 sitemap:public/sitemap-{en,zh,es,pt-br,de}.xml。
+// 条目与主 sitemap.xml 完全同源(src/lib/sitemap-entries.ts),只是按 URL 的
+// 语言前缀分组各自输出;hreflang alternate 集合保持完整(Google 要求注解
+// 集合完整,与 URL 落在哪个文件无关)。
+//
+// 用法:npx tsx scripts/gen-locale-sitemaps.ts(build 前跑,产物进 public/
+// 由 next build 复制进 out/;改动收录规则 → 改 sitemap-entries.ts → 重跑)。
+//
+// 主 sitemap.xml 保持不变、仍是 GSC 的 canonical 入口;子 sitemap 供 GSC
+// 按语言分组追踪收录(robots.ts 逐一列出)。
+
+import { mkdirSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import type { MetadataRoute } from "next";
+import { buildSitemapEntries, sitemapLastModified } from "@/lib/sitemap-entries";
+import { ACTIVE_LOCALES, localePath, type Locale } from "@/lib/i18n";
+import { getSiteUrl } from "@/lib/site";
+
+const SUFFIX: Record<Locale, string> = {
+  en: "en",
+  "zh-cn": "zh",
+  es: "es",
+  "pt-br": "pt-br",
+  de: "de",
+};
+
+function xmlEscape(s: string): string {
+  return s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+}
+
+function entryXml(entry: MetadataRoute.Sitemap[number]): string {
+  const lines: string[] = ["<url>", `<loc>${xmlEscape(entry.url)}</loc>`];
+  const languages = entry.alternates?.languages;
+  if (languages) {
+    for (const [lang, href] of Object.entries(languages)) {
+      if (typeof href === "string") {
+        lines.push(`<xhtml:link rel="alternate" hreflang="${lang}" href="${xmlEscape(href)}" />`);
+      }
+    }
+  }
+  const modified = entry.lastModified instanceof Date ? entry.lastModified : new Date(entry.lastModified ?? Date.now());
+  lines.push(`<lastmod>${modified.toISOString()}</lastmod>`);
+  if (entry.changeFrequency) lines.push(`<changefreq>${entry.changeFrequency}</changefreq>`);
+  if (entry.priority !== undefined) lines.push(`<priority>${entry.priority}</priority>`);
+  lines.push("</url>");
+  return lines.join("\n");
+}
+
+const siteUrl = getSiteUrl();
+const lastModified = sitemapLastModified();
+const entries = buildSitemapEntries();
+
+// 按 URL 的语言前缀分组(en 无前缀)
+const groups = new Map<Locale, typeof entries>();
+for (const locale of ACTIVE_LOCALES) groups.set(locale, []);
+for (const entry of entries) {
+  const rest = entry.url.slice(siteUrl.length).replace(/^\//, "");
+  const first = rest.split("/")[0];
+  const locale = ACTIVE_LOCALES.find((l) => localePath(l, "/") === `/${first}/`) ?? "en";
+  groups.get(locale)!.push(entry);
+}
+
+const outFile = join(dirname(fileURLToPath(import.meta.url)), "..", "public");
+mkdirSync(outFile, { recursive: true });
+
+let total = 0;
+for (const locale of ACTIVE_LOCALES) {
+  const group = groups.get(locale)!;
+  total += group.length;
+  const xml = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+    ...group.map(entryXml),
+    "</urlset>",
+    "",
+  ].join("\n");
+  const file = join(outFile, `sitemap-${SUFFIX[locale]}.xml`);
+  writeFileSync(file, xml);
+  console.log(`sitemap-${SUFFIX[locale]}.xml  ${group.length} URLs`);
+}
+console.log(`合计 ${total} URLs(主 sitemap.xml 应为同数)`);
+if (total !== entries.length) {
+  console.error(`!! 分组丢失:${entries.length - total} 条未归入任何语言`);
+  process.exit(1);
+}
