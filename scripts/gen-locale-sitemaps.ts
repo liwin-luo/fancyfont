@@ -1,7 +1,7 @@
 // 生成 6 个 sitemap:主 /sitemap.xml 是 sitemapindex(只指向 5 个子文件,
 // 每条 URL 全局只出现一次),子文件 public/sitemap-{en,zh,es,pt-br,de}.xml
-// 按 URL 的语言前缀分组各自输出;hreflang alternate 集合保持完整(Google
-// 要求注解集合完整,与 URL 落在哪个文件无关)。
+// 按 URL 的语言前缀分组各自输出。hreflang 统一由页面 <head> 声明
+// (src/lib/metadata.ts),sitemap 不重复,保持与站群其他站一致的最简格式。
 //
 // 用法:npx tsx scripts/gen-locale-sitemaps.ts(build 前跑,产物进 public/
 // 由 next build 复制进 out/;改动收录规则 → 改 sitemap-entries.ts → 重跑)。
@@ -30,16 +30,10 @@ function xmlEscape(s: string): string {
 }
 
 function entryXml(entry: MetadataRoute.Sitemap[number]): string {
+  // hreflang 不写入 sitemap:各页面 <head> 已输出完整 alternates+ x-default
+  // (src/lib/metadata.ts),Google 只要求一种声明来源;同时避免部分浏览器
+  // XML 树视图对 xhtml:link 的渲染异常(站群其他站同此格式)。
   const lines: string[] = ["<url>", `<loc>${xmlEscape(entry.url)}</loc>`];
-  // hreflang 完整注解集合(Google 要求与 URL 所在文件无关地保持完整)
-  const languages = entry.alternates?.languages;
-  if (languages) {
-    for (const [lang, href] of Object.entries(languages)) {
-      if (typeof href === "string") {
-        lines.push(`<xhtml:link rel="alternate" hreflang="${lang}" href="${xmlEscape(href)}" />`);
-      }
-    }
-  }
   const modified = entry.lastModified instanceof Date ? entry.lastModified : new Date(entry.lastModified ?? Date.now());
   lines.push(`<lastmod>${modified.toISOString()}</lastmod>`);
   if (entry.changeFrequency) lines.push(`<changefreq>${entry.changeFrequency}</changefreq>`);
@@ -71,7 +65,7 @@ for (const locale of ACTIVE_LOCALES) {
   total += group.length;
   const xml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     ...group.map(entryXml),
     "</urlset>",
     "",

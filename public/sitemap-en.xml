@@ -1,615 +1,343 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://fancyfont.tools/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/about/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/about/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/about/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/about/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/about/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/about/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/about/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.5</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/contact/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/contact/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/contact/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/contact/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/contact/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/contact/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/contact/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>yearly</changefreq>
 <priority>0.3</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/privacy/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/privacy/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/privacy/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/privacy/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/privacy/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/privacy/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/privacy/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>yearly</changefreq>
 <priority>0.3</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/terms/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/terms/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/terms/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/terms/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/terms/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/terms/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/terms/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>yearly</changefreq>
 <priority>0.3</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/cursive-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/cursive-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/cursive-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/cursive-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/cursive-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/cursive-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/cursive-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/bold-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/bold-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/bold-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/bold-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/bold-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/bold-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/bold-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/gothic-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/gothic-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/gothic-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/gothic-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/gothic-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/gothic-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/gothic-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/small-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/small-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/small-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/small-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/small-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/small-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/small-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/aesthetic-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/aesthetic-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/aesthetic-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/aesthetic-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/aesthetic-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/aesthetic-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/aesthetic-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/cute-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/cute-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/cute-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/cute-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/cute-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/cute-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/cute-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/bubble-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/bubble-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/bubble-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/bubble-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/bubble-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/bubble-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/bubble-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/strikethrough-text/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/strikethrough-text/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/strikethrough-text/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/strikethrough-text/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/strikethrough-text/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/strikethrough-text/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/strikethrough-text/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/fancy-numbers/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/fancy-numbers/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/fancy-numbers/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/fancy-numbers/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/fancy-numbers/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/fancy-numbers/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/fancy-numbers/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/zalgo-text/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/zalgo-text/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/zalgo-text/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/zalgo-text/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/zalgo-text/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/zalgo-text/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/zalgo-text/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/upside-down-text/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/upside-down-text/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/upside-down-text/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/upside-down-text/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/upside-down-text/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/upside-down-text/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/upside-down-text/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/cool-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/cool-font-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/cool-font-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/cool-font-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/cool-font-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/cool-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/cool-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/elegant-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/elegant-font-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/elegant-font-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/elegant-font-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/elegant-font-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/elegant-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/elegant-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/dark-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/dark-font-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/dark-font-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/dark-font-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/dark-font-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/dark-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/dark-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/heart-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/heart-font-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/heart-font-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/heart-font-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/heart-font-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/heart-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/heart-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/coquette-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/coquette-font-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/coquette-font-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/coquette-font-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/coquette-font-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/coquette-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/coquette-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/chicano-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/chicano-font-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/chicano-font-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/chicano-font-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/chicano-font-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/chicano-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/chicano-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/preppy-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/preppy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/preppy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/preppy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/preppy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/preppy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/preppy-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/crazy-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/crazy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/crazy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/crazy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/crazy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/crazy-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/crazy-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/italic-text-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/italic-text-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/italic-text-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/italic-text-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/italic-text-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/italic-text-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/italic-text-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/tiny-text-generator/</loc>
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/tiny-text-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/tiny-text-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/tiny-text-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/tiny-text-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/tiny-text-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/tiny-text-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/superscript-subscript-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/superscript-subscript-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/superscript-subscript-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/signature-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/signature-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/signature-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/nickname-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/nickname-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/nickname-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/medieval-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/medieval-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/medieval-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/japanese-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/japanese-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/japanese-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/korean-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/korean-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/korean-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/christmas-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/christmas-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/christmas-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/new-year-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/new-year-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/new-year-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/stranger-things-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/stranger-things-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/stranger-things-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/horror-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/horror-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/horror-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/y2k-font-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/y2k-font-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/y2k-font-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/instagram-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/instagram-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/instagram-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/instagram-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/instagram-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/instagram-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/instagram-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/tiktok-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/tiktok-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/tiktok-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/tiktok-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/tiktok-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/tiktok-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/tiktok-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/discord-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/discord-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/discord-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/discord-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/discord-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/discord-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/whatsapp-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/whatsapp-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/whatsapp-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/whatsapp-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/whatsapp-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/whatsapp-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/whatsapp-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/roblox-name-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/roblox-name-generator/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/roblox-name-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/roblox-name-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/roblox-name-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/pubg-name-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/pubg-name-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/pubg-name-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/free-fire-name-generator/</loc>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/free-fire-name-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/free-fire-name-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/free-fire-name-generator/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/free-fire-name-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/free-fire-name-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/game-name-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/game-name-generator/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/game-name-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/game-name-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/game-name-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/game-name-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/game-name-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/facebook-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/facebook-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/facebook-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/facebook-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/facebook-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/facebook-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/facebook-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/youtube-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/youtube-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/youtube-fonts/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/youtube-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/youtube-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/youtube-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/youtube-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/adopt-me-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/adopt-me-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/adopt-me-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/adopt-me-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/adopt-me-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/adopt-me-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/berry-avenue-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/berry-avenue-fonts/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/berry-avenue-fonts/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/berry-avenue-fonts/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/berry-avenue-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/berry-avenue-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/cod-name-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/cod-name-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/cod-name-generator/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/cod-name-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/cod-name-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/cod-name-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/cod-name-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/fortnite-name-generator/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/fortnite-name-generator/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/fortnite-name-generator/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/fortnite-name-generator/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/fortnite-name-generator/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/fortnite-name-generator/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/fortnite-name-generator/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/twitter-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/twitter-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/twitter-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/minecraft-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/minecraft-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/minecraft-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/pokemon-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/pokemon-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/pokemon-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/snapchat-fonts/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/snapchat-fonts/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/snapchat-fonts/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/styles/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/styles/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/styles/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/styles/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/styles/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/styles/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/styles/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://fancyfont.tools/platforms/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://fancyfont.tools/platforms/" />
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fancyfont.tools/zh/platforms/" />
-<xhtml:link rel="alternate" hreflang="es" href="https://fancyfont.tools/es/platforms/" />
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://fancyfont.tools/pt-br/platforms/" />
-<xhtml:link rel="alternate" hreflang="de" href="https://fancyfont.tools/de/platforms/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://fancyfont.tools/platforms/" />
 <lastmod>2026-11-18T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
