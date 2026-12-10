@@ -86,3 +86,12 @@
 - 处置:gen 脚本去除 sitemap 级 hreflang(统一由页面 head 声明,metadata.ts 已有完整 alternates+x-default,Google 只需一种来源);urlset 去掉 xmlns:xhtml,格式与 randomobject 逐字节同构。commit `9915770` 后部署 `fontdrafts-iru6rvhq6`。
 - 线上验证:xhtml:link=0、头部字节 3c3f(无 BOM)、content-type application/xml、cache-control 与站群一致。
 - 待用户硬刷新(Cmd+Shift+R)或无痕窗口复测;若仍异常则为浏览器缓存/插件层,服务端已排除。
+
+---
+
+## 2026-12-10(续六) | sitemap lastmod 页面级精确化(用户提问驱动)
+
+- 用户发现新页 lastmod 是旧日期:根因=全站统一常量 contentUpdated=2026-11-18(site.ts)。
+- 修复:StylePageDef/PlatformPageDef 新增可选 lastmod 字段,sitemap-entries.ts 优先取页面级日期;工具页路径用 TOOL_LASTMOD 映射。12-10 批次 5 页标注 2026-12-10,其余页面维持全站约定值不变。
+- commit `4a6a736` 已 push;部署 dpl_DbzX9HsL7mb4YgRvei7LupeKBnY7(CLI 状态确认被网络打断,部署已创建,按今日先例等服务端完成后线上验证)。
+- 门禁:typecheck 0 错、63/63 测试、build 成功、本地产物 5 页 lastmod=2026-12-10 / 老页=2026-11-18。
