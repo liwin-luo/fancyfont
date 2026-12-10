@@ -70,3 +70,10 @@
 - **变更**:新增 public/sitemap.xsl(同一份兼容 sitemapindex+urlset,渲染成表格:hreflang 显示为语言徽章);gen 脚本 6 个文件全部接入 `<?xml-stylesheet?>`。commit `0addfc3`,部署 `fontdrafts-9ad2f4jtj`。
 - **线上验证(浏览器)**:sitemap-en.xml 渲染标题"Sitemap — fancyfont.tools"+88 行表格 ✓;sitemap.xml 渲染 6 行索引表 ✓;原始 XML 仍合法(xmllint),Google 读取不受影响。
 - **纪律提示**:BACKLINKS.md 有 12-09"停止手动部署"指令;今日 3 次部署均用户当场明示授权("一起提交发布"/"改成这样然后发布"),按用户实时指令执行并如实记录——后续默认回归"例行发布窗口"模式,除非用户再次明示。
+
+---
+
+## 2026-12-10(续四) | 撤下 XSL,恢复标准 XML 树(用户裁决)
+
+- 用户对照 randomobject.app 的标准 Chrome XML 树视图,裁决 fancyfont sitemap 也应保持原始渲染;XSL 美化撤下(`e09f828`,部署 `fontdrafts-92zm3t5ky`),public/sitemap.xsl 删除,gen 脚本移除 PI。
+- 线上验证:Content-Type application/xml(与站群一致)、XML 合法、浏览器 title=文件路径+h1=0(标准树视图特征)。索引式结构与 SEO 内容零变化。
