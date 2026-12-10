@@ -31,6 +31,7 @@ function xmlEscape(s: string): string {
 
 function entryXml(entry: MetadataRoute.Sitemap[number]): string {
   const lines: string[] = ["<url>", `<loc>${xmlEscape(entry.url)}</loc>`];
+  // hreflang 完整注解集合(Google 要求与 URL 所在文件无关地保持完整)
   const languages = entry.alternates?.languages;
   if (languages) {
     for (const [lang, href] of Object.entries(languages)) {
@@ -64,12 +65,16 @@ for (const entry of entries) {
 const outFile = join(dirname(fileURLToPath(import.meta.url)), "..", "public");
 mkdirSync(outFile, { recursive: true });
 
+// 浏览器美化指令(搜索引擎忽略);样式表本体 public/sitemap.xsl。
+const STYLESHEET = '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>';
+
 let total = 0;
 for (const locale of ACTIVE_LOCALES) {
   const group = groups.get(locale)!;
   total += group.length;
   const xml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
+    STYLESHEET,
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ...group.map(entryXml),
     "</urlset>",
@@ -83,6 +88,7 @@ for (const locale of ACTIVE_LOCALES) {
 // 主 sitemap.xml:sitemapindex,只指向 5 个子文件
 const indexXml = [
   '<?xml version="1.0" encoding="UTF-8"?>',
+  STYLESHEET,
   '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
   ...ACTIVE_LOCALES.map(
     (locale) => ["<sitemap>", `<loc>${xmlEscape(`${siteUrl}/sitemap-${SUFFIX[locale]}.xml`)}</loc>`, `<lastmod>${lastModified.toISOString()}</lastmod>`, "</sitemap>"].join("\n"),
