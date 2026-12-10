@@ -483,3 +483,5 @@ Comece por aqui
  Compatibilidade explicada sem enrolação.
  Limites de caracteres
  Quantos caracteres cabem em um nome.
+ Gerador de objetos aleatórios — objetos, palavras e nomes
+ Mais uma ferramenta gratuita do mesmo criador: fotos, palavras, letras e nomes para desenhar, jogar em sala e quebrar o gelo.

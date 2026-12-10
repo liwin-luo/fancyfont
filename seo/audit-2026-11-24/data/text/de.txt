@@ -476,3 +476,5 @@ Hier starten
  Kompatibilität, einfach erklärt.
  Zeichenlimits
  Wie viele Zeichen in einen Namen passen.
+ Zufallsobjekt-Generator — Objekte, Wörter & Namen
+ Ein weiteres kostenloses Werkzeug desselben Makers: zufällige Bilder, Wörter, Buchstaben und Namen für Zeichnen, Klassenspiele und Eisbrecher.

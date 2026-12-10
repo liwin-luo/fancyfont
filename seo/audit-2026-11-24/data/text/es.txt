@@ -479,3 +479,5 @@ Empieza por aquí
  Compatibilidad explicada sin lío.
  Límites de longitud
  Cuántos caracteres caben en un nombre.
+ Generador de objetos aleatorios — objetos, palabras y nombres
+ Otra herramienta gratuita del mismo creador: fotos, palabras, letras y nombres al azar para dibujar, jugar en clase y romper el hielo.

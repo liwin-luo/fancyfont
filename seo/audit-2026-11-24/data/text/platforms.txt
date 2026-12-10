@@ -15,6 +15,8 @@ Home
  X (Twitter) Bio About 160 characters, styled text and line breaks work 
  TikTok Nickname Up to 30 characters — trust the edit screen&#x27;s counter 
  TikTok Bio About 80 characters, fancy symbols count in 
+ Snapchat Display name Short by design (around 15 characters) — the field that takes styles 
+ Snapchat Username Letters, digits and underscores only — never takes styles 
  Facebook Profile name About 50 characters — fancy characters may count as more than one 
  Facebook Intro About 101 characters on the short intro line 
  YouTube Channel name About 100 characters — the field that runs out first 
@@ -58,6 +60,8 @@ Social platforms
  Fonts for Twitter and X: style your display name (50 characters) and bio (160) with real Unicode, preview live, copy in one tap. The @handle stays plain.
  Ti TikTok fonts
  Fancy fonts for TikTok nicknames (up to 30 characters) and bios (80). Live preview, one-tap copy; the @handle and hashtags stay plain.
+ Sn Snapchat
+ Snapchat has no font option — paste styled Unicode instead: fonts for your display name, group names and chats, previewed live and copied in one tap. Free.
  Fa Facebook
  Facebook fonts for your profile name and intro — real Unicode characters with live preview and one-tap copy. Name fits ~50 characters; the username stays plain.
  Yo YouTube

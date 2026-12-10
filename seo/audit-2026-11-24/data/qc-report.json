@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T11:05:19.278Z",
- "n": 280,
+ "generated": "2026-12-10T05:13:58.138Z",
+ "n": 285,
  "dupTitles": [],
  "dupDescs": [
   [
@@ -736,8 +736,8 @@
    "hasViewport": true,
    "shingleN": 1242,
    "twin": {
-    "twin": "coquette-font-generator",
-    "c": 0.1
+    "twin": "new-year-fonts",
+    "c": 0.51
    }
   },
   {
@@ -2322,7 +2322,7 @@
   {
    "slug": "de",
    "locale": "en",
-   "wc": 2261,
+   "wc": 2282,
    "title": "Zierfont Generator — 182 Stile & 27 Nickname-Rahmen",
    "titleLen": 51,
    "desc": "ℱ𝒶𝓃𝒸𝔂 — einmal tippen: 182 Zierfonts für Buchstaben & Zahlen plus 27 Nickname-Dekorationen. Live-Vorschau, ein Tipp zum Kopieren. Gratis, lokal.",
@@ -2335,7 +2335,7 @@
    "h3n": 0,
    "listN": 0,
    "tabN": 0,
-   "paras": 273,
+   "paras": 275,
    "textWall": 52,
    "internalLinks": 23,
    "genericAnchor": 0,
@@ -2343,10 +2343,10 @@
     "WebSite",
     "FAQPage"
    ],
-   "phraseN": 99,
+   "phraseN": 101,
    "headWord": "de",
-   "headN": 99,
-   "per500": 21.89,
+   "headN": 101,
+   "per500": 22.13,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -2358,7 +2358,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 2132,
+   "shingleN": 2154,
    "twin": {
     "twin": "index",
     "c": 0.12
@@ -4592,7 +4592,7 @@
   {
    "slug": "es",
    "locale": "en",
-   "wc": 2647,
+   "wc": 2677,
    "title": "Generador de letras bonitas — 182 estilos y 27 marcos",
    "titleLen": 53,
    "desc": "ℱ𝒶𝓃𝒸𝔂 — escribe una vez: 182 estilos fancy para letras y números y 27 marcos para apodos. Copia en un toque. Gratis y local.",
@@ -4605,7 +4605,7 @@
    "h3n": 0,
    "listN": 0,
    "tabN": 0,
-   "paras": 276,
+   "paras": 278,
    "textWall": 55,
    "internalLinks": 26,
    "genericAnchor": 0,
@@ -4613,10 +4613,10 @@
     "WebSite",
     "FAQPage"
    ],
-   "phraseN": 165,
+   "phraseN": 167,
    "headWord": "es",
-   "headN": 165,
-   "per500": 31.17,
+   "headN": 167,
+   "per500": 31.19,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -4628,10 +4628,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 2263,
+   "shingleN": 2293,
    "twin": {
     "twin": "pt-br",
-    "c": 0.15
+    "c": 0.14
    }
   },
   {
@@ -5465,6 +5465,53 @@
    }
   },
   {
+   "slug": "font-changer",
+   "locale": "en",
+   "wc": 2647,
+   "title": "Font Changer — Change Fonts Online, Copy & Paste Free",
+   "titleLen": 53,
+   "desc": "Font changer with 182 Unicode styles — bold, script, gothic, bubble, fullwidth and more. Type or paste, tap to copy, drop it into any bio or message. Free.",
+   "descLen": 155,
+   "canonical": "https://fancyfont.tools/font-changer/",
+   "h1s": [
+    "Font Changer"
+   ],
+   "h2n": 4,
+   "h3n": 0,
+   "listN": 2,
+   "tabN": 0,
+   "paras": 221,
+   "textWall": 67,
+   "internalLinks": 5,
+   "genericAnchor": 0,
+   "jsonld": [
+    "WebApplication",
+    "FAQPage",
+    "HowTo",
+    "BreadcrumbList"
+   ],
+   "phraseN": 3,
+   "headWord": "changer",
+   "headN": 4,
+   "per500": 0.57,
+   "clicheHits": {},
+   "hypeHits": [],
+   "imgs": {
+    "count": 0,
+    "noAlt": 0,
+    "badName": 0,
+    "kbTotal": 0,
+    "bigImgs": 0,
+    "unresolved": 0
+   },
+   "hasViewport": true,
+   "shingleN": 2092,
+   "twin": {
+    "twin": "twitter-fonts",
+    "c": 0.15
+   }
+  },
+  {
    "slug": "fortnite-name-generator",
    "locale": "en",
    "wc": 1802,
@@ -5785,7 +5832,7 @@
   {
    "slug": "index",
    "locale": "en",
-   "wc": 2514,
+   "wc": 2542,
    "title": "Fancy Font Generator — 182 Styles & 27 Nickname Frames",
    "titleLen": 54,
    "desc": "ℱ𝒶𝓃𝒸𝔂 — type once, get 182 fancy font styles for letters & numbers plus 27 nickname frames. Live preview, one-tap copy. Free, local.",
@@ -5798,7 +5845,7 @@
    "h3n": 0,
    "listN": 0,
    "tabN": 0,
-   "paras": 282,
+   "paras": 284,
    "textWall": 49,
    "internalLinks": 30,
    "genericAnchor": 0,
@@ -5821,7 +5868,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 2320,
+   "shingleN": 2348,
    "twin": {
     "twin": "game-name-generator",
     "c": 0.12
@@ -6517,7 +6564,7 @@
    "hasViewport": true,
    "shingleN": 654,
    "twin": {
-    "twin": "learn/yellow-font-tiktok",
+    "twin": "new-year-fonts",
     "c": 0.01
    }
   },
@@ -7307,6 +7354,53 @@
    }
   },
   {
+   "slug": "new-year-fonts",
+   "locale": "en",
+   "wc": 1276,
+   "title": "New Year Font Generator — Copy & Paste Happy New Year Text",
+   "titleLen": 58,
+   "desc": "Happy New Year fonts to copy and paste — styled greetings, sparkler decorations and ready-made wishes for Instagram bios, captions and messages. Free.",
+   "descLen": 150,
+   "canonical": "https://fancyfont.tools/new-year-fonts/",
+   "h1s": [
+    "New Year Font Generator"
+   ],
+   "h2n": 9,
+   "h3n": 0,
+   "listN": 7,
+   "tabN": 0,
+   "paras": 48,
+   "textWall": 81,
+   "internalLinks": 8,
+   "genericAnchor": 0,
+   "jsonld": [
+    "WebApplication",
+    "FAQPage",
+    "HowTo",
+    "BreadcrumbList"
+   ],
+   "phraseN": 3,
+   "headWord": "year",
+   "headN": 20,
+   "per500": 1.18,
+   "clicheHits": {},
+   "hypeHits": [],
+   "imgs": {
+    "count": 0,
+    "noAlt": 0,
+    "badName": 0,
+    "kbTotal": 0,
+    "bigImgs": 0,
+    "unresolved": 0
+   },
+   "hasViewport": true,
+   "shingleN": 1298,
+   "twin": {
+    "twin": "christmas-fonts",
+    "c": 0.48
+   }
+  },
+  {
    "slug": "nickname-generator",
    "locale": "en",
    "wc": 766,
@@ -7356,7 +7450,7 @@
   {
    "slug": "platforms",
    "locale": "en",
-   "wc": 998,
+   "wc": 1050,
    "title": "Fancy Fonts for Every Platform",
    "titleLen": 30,
    "desc": "Fancy fonts and nicknames for Instagram, TikTok, Discord, Roblox and more — character limits and compatibility for each platform.",
@@ -7369,9 +7463,9 @@
    "h3n": 0,
    "listN": 1,
    "tabN": 2,
-   "paras": 37,
+   "paras": 39,
    "textWall": 27,
-   "internalLinks": 20,
+   "internalLinks": 21,
    "genericAnchor": 0,
    "jsonld": [
     "BreadcrumbList"
@@ -7379,7 +7473,7 @@
    "phraseN": 1,
    "headWord": "platforms",
    "headN": 1,
-   "per500": 0.5,
+   "per500": 0.48,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -7391,10 +7485,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1026,
+   "shingleN": 1076,
    "twin": {
     "twin": "index",
-    "c": 0.12
+    "c": 0.11
    }
   },
   {
@@ -8838,7 +8932,7 @@
   {
    "slug": "pt-br",
    "locale": "en",
-   "wc": 2780,
+   "wc": 2809,
    "title": "Gerador de letras diferentes — 182 estilos e 27 molduras",
    "titleLen": 56,
    "desc": "ℱ𝒶𝓃𝒸𝔂 — digite uma vez: 182 estilos fancy para letras e números e 27 molduras para apelidos. Copie num toque. Grátis e local.",
@@ -8851,7 +8945,7 @@
    "h3n": 0,
    "listN": 0,
    "tabN": 0,
-   "paras": 280,
+   "paras": 282,
    "textWall": 55,
    "internalLinks": 25,
    "genericAnchor": 0,
@@ -8874,10 +8968,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 2419,
+   "shingleN": 2448,
    "twin": {
     "twin": "es",
-    "c": 0.14
+    "c": 0.13
    }
   },
   {
@@ -9805,6 +9899,100 @@
    }
   },
   {
+   "slug": "snapchat-fonts",
+   "locale": "en",
+   "wc": 1915,
+   "title": "Snapchat Fonts — Styled Names & Chat Text, Copy & Paste",
+   "titleLen": 55,
+   "desc": "Snapchat fonts — Snapchat has no font option — paste styled Unicode instead: fonts for your display name, group names and chats, previewed live and copi…",
+   "descLen": 153,
+   "canonical": "https://fancyfont.tools/snapchat-fonts/",
+   "h1s": [
+    "Snapchat Font Generator"
+   ],
+   "h2n": 7,
+   "h3n": 0,
+   "listN": 6,
+   "tabN": 1,
+   "paras": 220,
+   "textWall": 48,
+   "internalLinks": 5,
+   "genericAnchor": 0,
+   "jsonld": [
+    "WebApplication",
+    "FAQPage",
+    "HowTo",
+    "BreadcrumbList"
+   ],
+   "phraseN": 0,
+   "headWord": "snapchat",
+   "headN": 14,
+   "per500": 0,
+   "clicheHits": {},
+   "hypeHits": [],
+   "imgs": {
+    "count": 0,
+    "noAlt": 0,
+    "badName": 0,
+    "kbTotal": 0,
+    "bigImgs": 0,
+    "unresolved": 0
+   },
+   "hasViewport": true,
+   "shingleN": 1835,
+   "twin": {
+    "twin": "twitter-fonts",
+    "c": 0.63
+   }
+  },
+  {
+   "slug": "star-symbols",
+   "locale": "en",
+   "wc": 719,
+   "title": "Star Symbols ☆ ★ ✦ — Copy and Paste Star Text",
+   "titleLen": 45,
+   "desc": "Copy and paste 27 star symbols ☆ ★ ✦ ✧ plus star dividers and star-text combos for bios, usernames, captions and messages. Click to copy. Free.",
+   "descLen": 143,
+   "canonical": "https://fancyfont.tools/star-symbols/",
+   "h1s": [
+    "Star Symbols Copy and Paste"
+   ],
+   "h2n": 8,
+   "h3n": 3,
+   "listN": 8,
+   "tabN": 0,
+   "paras": 26,
+   "textWall": 53,
+   "internalLinks": 4,
+   "genericAnchor": 0,
+   "jsonld": [
+    "WebApplication",
+    "FAQPage",
+    "HowTo",
+    "BreadcrumbList"
+   ],
+   "phraseN": 4,
+   "headWord": "symbols",
+   "headN": 7,
+   "per500": 2.78,
+   "clicheHits": {},
+   "hypeHits": [],
+   "imgs": {
+    "count": 0,
+    "noAlt": 0,
+    "badName": 0,
+    "kbTotal": 0,
+    "bigImgs": 0,
+    "unresolved": 0
+   },
+   "hasViewport": true,
+   "shingleN": 740,
+   "twin": {
+    "twin": "symbols",
+    "c": 0.07
+   }
+  },
+  {
    "slug": "stranger-things-font-generator",
    "locale": "en",
    "wc": 953,
@@ -9901,7 +10089,7 @@
   {
    "slug": "styles",
    "locale": "en",
-   "wc": 1024,
+   "wc": 1081,
    "title": "All Font Styles & Generators",
    "titleLen": 28,
    "desc": "Browse every fancy font style — cursive, gothic, cute, bold, small and glitch generators — grouped by look. Copy and paste, free.",
@@ -9914,17 +10102,17 @@
    "h3n": 0,
    "listN": 1,
    "tabN": 1,
-   "paras": 62,
+   "paras": 66,
    "textWall": 27,
-   "internalLinks": 33,
+   "internalLinks": 35,
    "genericAnchor": 0,
    "jsonld": [
     "BreadcrumbList"
    ],
-   "phraseN": 10,
+   "phraseN": 11,
    "headWord": "styles",
-   "headN": 10,
-   "per500": 4.88,
+   "headN": 11,
+   "per500": 5.09,
    "clicheHits": {},
    "hypeHits": [],
    "imgs": {
@@ -9936,10 +10124,10 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1050,
+   "shingleN": 1107,
    "twin": {
     "twin": "index",
-    "c": 0.2
+    "c": 0.19
    }
   },
   {
@@ -10215,7 +10403,7 @@
    "hasViewport": true,
    "shingleN": 1824,
    "twin": {
-    "twin": "discord-fonts",
+    "twin": "snapchat-fonts",
     "c": 0.63
    }
   },
@@ -10311,6 +10499,53 @@
    "twin": {
     "twin": "tiktok-fonts",
     "c": 0.64
+   }
+  },
+  {
+   "slug": "y2k-font-generator",
+   "locale": "en",
+   "wc": 1036,
+   "title": "Y2K Font Generator — Vaporwave & Retro 2000s Text",
+   "titleLen": 49,
+   "desc": "Y2K font generator — fullwidth ｖａｐｏｒｗａｖｅ text, spaced and retro styles you can copy and paste into bios, usernames and captions. Free, no download.",
+   "descLen": 147,
+   "canonical": "https://fancyfont.tools/y2k-font-generator/",
+   "h1s": [
+    "Y2K Font Generator"
+   ],
+   "h2n": 8,
+   "h3n": 0,
+   "listN": 6,
+   "tabN": 0,
+   "paras": 46,
+   "textWall": 67,
+   "internalLinks": 7,
+   "genericAnchor": 0,
+   "jsonld": [
+    "WebApplication",
+    "FAQPage",
+    "HowTo",
+    "BreadcrumbList"
+   ],
+   "phraseN": 1,
+   "headWord": "y2k",
+   "headN": 17,
+   "per500": 0.48,
+   "clicheHits": {},
+   "hypeHits": [],
+   "imgs": {
+    "count": 0,
+    "noAlt": 0,
+    "badName": 0,
+    "kbTotal": 0,
+    "bigImgs": 0,
+    "unresolved": 0
+   },
+   "hasViewport": true,
+   "shingleN": 1053,
+   "twin": {
+    "twin": "korean-font-generator",
+    "c": 0.1
    }
   },
   {
@@ -11671,7 +11906,7 @@
   {
    "slug": "zh",
    "locale": "en",
-   "wc": 2085,
+   "wc": 2109,
    "title": "花式字体生成器 — 182 种字体样式 + 27 种昵称装饰",
    "titleLen": 30,
    "desc": "ℱ𝒶𝓃𝒸𝔂 —— 输入即出 182 种字体样式 + 27 种中文装饰,实时预览,一键复制。免费免安装,纯本地。",
@@ -11684,7 +11919,7 @@
    "h3n": 1,
    "listN": 0,
    "tabN": 0,
-   "paras": 312,
+   "paras": 314,
    "textWall": 12,
    "internalLinks": 29,
    "genericAnchor": 0,
@@ -11707,7 +11942,7 @@
     "unresolved": 0
    },
    "hasViewport": true,
-   "shingleN": 1574,
+   "shingleN": 1584,
    "twin": {
     "twin": "de",
     "c": 0.07

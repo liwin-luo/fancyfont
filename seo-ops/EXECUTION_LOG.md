@@ -31,3 +31,15 @@
 - **核验**：文章结构完整（intro+4 章节+配方表+FAQ×6+相关工具×3）；7 个内链目标全部存在（japanese-font-generator 为 style-pages 注册页）；**63/63 tests + typecheck 0 错 + build 0 错 + out 产物渲染正常**。
 - **发布**：commit `b4530d3`（含配图与简报入库）→ push → `vercel --prod --yes` 部署 `fontdrafts-36imxix0d` → 线上 [/learn/roblox-display-name-guide/](https://fancyfont.tools/learn/roblox-display-name-guide/) 200、sitemap 含、IndexNow 1 URL 200（key=dbcb60ec…）。
 - **状态**：**部署冻结解除**；git status 硬门禁规则继续保留。
+
+---
+
+## 2026-12-10 | growth-engine A 类批次 — 5 新页实施(用户授权,未部署)
+
+- **授权链**:12-10 PHASE 1-3 研究轮呈报 A 类 5 候选 → 用户批复"帮我做吧"=进入 PHASE 4+5,新页冻结由用户解除(周报/WEEKLY_PLAN 冻结纪律的解除依据=用户直接授权,非 GSC 数据)。
+- **实施**(全部 EN 首版):/new-year-fonts/(样式页,christmas 同型,窗口至 12-31)、/y2k-font-generator/(样式页)、/snapchat-fonts/(平台页第 24 页)、/font-changer/(工具页,555k 词族锚)、/star-symbols/(工具页,star text 55.5k 词族锚)。
+- **改动面**:style-pages.ts(+2 SHARED+2 theme)、style-pages-gap-en.ts(+2 文案)、platform-pages.ts(+1+theme)、platform-pages-gap-en.ts(+1)、hubs.ts(3 组收录)、tools-en.ts(ToolCopy 接口+copyGroups 可选字段+2 文案)、新路由 ×2(font-changer/star-symbols)、symbols-tool.tsx(+initialCategory 可选 prop,零回归)、sitemap-entries.ts(+2 工具页路径)、llms.ts(+2 EN 列表+2 full 段)。
+- **验收**:63/63 tests、typecheck 0 错、build 成功(out 284 html/sitemap 278 loc)、qc-sweep 285 页扫描新页零违规、hub 双收录确认、示例芯片全部引擎真实输出。
+- **并行改动提示**:工作区同日出现一批非本会话的 sitemap 重构(gen-locale-sitemaps.ts+sitemap-entries.ts+robots.ts+package.json,13:04),本批已在新事实来源适配登记,**未触碰**其余并行文件。
+- **阻塞(部署门禁)**:git status 不干净(本批+并行重构两批未提交改动)→ 按"部署连带发布未提交文件,先询问"规则,**本窗口不部署**;等用户裁决提交策略与发布授权。GSC 重提 sitemap/IndexNow 均为部署后动作,一并待批。
+- 交付物:growth-engine/page-plans/tools/2026-12-10-round-batch-blueprint.md(实施细节);research/keywords/2026-12-10/ 与 research/serp/ 12-10 轮研究底稿。
