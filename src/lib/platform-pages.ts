@@ -48,6 +48,8 @@ export interface PlatformPageDef {
   emojiDecorations?: string[];
   /** 页面主题:头带底色 + 专属图案/AI 插图(游戏页配游戏视觉)。 */
   theme?: { band: string; motif?: import("@/components/illustrations").MotifId; art?: string };
+  /** 页面真实诞生/重大更新日(sitemap lastmod 精确标注);缺省用全站 contentUpdated。 */
+  lastmod?: string;
   copy: { [L in Locale]?: PlatformPageCopy };
 }
 
@@ -147,7 +149,7 @@ const SHARED: Omit<PlatformPageDef, "copy">[] = [
   // ── 涨势词新页(rising-searches 2026-11):首版仅英文。──
   { slug: "pokemon-fonts", emojiDecorations: ["⚡", "🎮", "🔥"], styleIds: { en: GAME_STYLES } },
   // ── 缺口新页(growth-engine 2026-12-10 轮 A3,SERP 软档):首版仅英文。──
-  { slug: "snapchat-fonts", emojiDecorations: ["👻", "💛", "✨"], styleIds: { en: LATIN_STYLES } },
+  { slug: "snapchat-fonts", lastmod: "2026-12-10", emojiDecorations: ["👻", "💛", "✨"], styleIds: { en: LATIN_STYLES } },
 ];
 
 // 按 slug 深合并:同一页面在多个语言文件里都有条目,浅展开会整键覆盖。

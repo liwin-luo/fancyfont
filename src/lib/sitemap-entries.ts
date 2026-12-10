@@ -35,10 +35,11 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
     available: readonly Locale[],
     changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"],
     priority: number,
+    modified: Date = lastModified,
   ) => {
     entries.push({
       url: `${siteUrl}${localePath(locale, path)}`,
-      lastModified,
+      lastModified: modified,
       changeFrequency,
       priority,
       alternates: { languages: languagesFor(path, available) },
@@ -57,19 +58,21 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
     for (const locale of ACTIVE_LOCALES) push(locale, path, ACTIVE_LOCALES, changeFrequency, priority);
   }
 
-  // 样式页:按页面可用语言
+  // 样式页:按页面可用语言;lastmod 优先页面真实日期,缺省全站 contentUpdated
   for (const page of stylePages) {
     const available = stylePageLocales(page);
+    const modified = page.lastmod ? new Date(`${page.lastmod}T00:00:00.000Z`) : lastModified;
     for (const locale of available) {
-      push(locale, `/${page.slug}/`, available, "monthly", 0.8);
+      push(locale, `/${page.slug}/`, available, "monthly", 0.8, modified);
     }
   }
 
   // 平台页:按页面可用语言
   for (const page of platformPages) {
     const available = platformPageLocales(page);
+    const modified = page.lastmod ? new Date(`${page.lastmod}T00:00:00.000Z`) : lastModified;
     for (const locale of available) {
-      push(locale, `/${page.slug}/`, available, "monthly", 0.8);
+      push(locale, `/${page.slug}/`, available, "monthly", 0.8, modified);
     }
   }
 
@@ -79,10 +82,11 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
   }
 
   // 迁移工具页(符号库/空白字符)+ 混排编辑器 + 换字器/星星符号词族页:首版仅英文,无 hreflang 兄弟
+  const TOOL_LASTMOD: Record<string, string> = { "/font-changer/": "2026-12-10", "/star-symbols/": "2026-12-10" };
   for (const path of ["/symbols/", "/blank-space/", "/fancy-text-editor/", "/font-changer/", "/star-symbols/"]) {
     entries.push({
       url: `${siteUrl}${path}`,
-      lastModified,
+      lastModified: TOOL_LASTMOD[path] ? new Date(`${TOOL_LASTMOD[path]}T00:00:00.000Z`) : lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     });

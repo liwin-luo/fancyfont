@@ -65,6 +65,8 @@ export interface StylePageDef {
   related: string[];
   /** 页面主题:头带底色 + 专属图案/AI 插图(每页各有特色)。 */
   theme?: { band: string; motif?: import("@/components/illustrations").MotifId; art?: string };
+  /** 页面真实诞生/重大更新日(sitemap lastmod 精确标注);缺省用全站 contentUpdated。 */
+  lastmod?: string;
   copy: { [L in Locale]?: StylePageCopy };
 }
 
@@ -353,6 +355,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   {
     // 新年场景专页:christmas 同型的季节页,窗口至 12-31;首版仅英文。
     slug: "new-year-fonts",
+    lastmod: "2026-12-10",
     styleIds: ["script", "boldScript", "boldItalic", "sansBoldItalic", "fraktur", "boldFraktur", "doubleStruck", "circled", "fullwidth", "bubble", "smallCaps", "spaced"],
     placeholder: { de: "Frohes neues Jahr", en: "Happy New Year", "zh-cn": "新年快乐", es: "Feliz Año Nuevo", "pt-br": "Feliz Ano Novo" },
     wrapperRows: [
@@ -391,6 +394,7 @@ const SHARED: Omit<StylePageDef, "copy">[] = [
   {
     // Y2K 风格专页:fullwidth vaporwave 为核心,growth-engine 2026-12-10 轮 A5;首版仅英文。
     slug: "y2k-font-generator",
+    lastmod: "2026-12-10",
     styleIds: ["fullwidth", "spaced", "circled", "squared", "negativeSquared", "monospace", "smallCaps", "doubleStruck", "bubble", "sansBold"],
     placeholder: { de: "Y2K 2000", en: "y2k baby", "zh-cn": "Y2K 2000", es: "Y2K 2000", "pt-br": "Y2K 2000" },
     wrapperRows: [
