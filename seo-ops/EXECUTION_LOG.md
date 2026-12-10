@@ -43,3 +43,13 @@
 - **并行改动提示**:工作区同日出现一批非本会话的 sitemap 重构(gen-locale-sitemaps.ts+sitemap-entries.ts+robots.ts+package.json,13:04),本批已在新事实来源适配登记,**未触碰**其余并行文件。
 - **阻塞(部署门禁)**:git status 不干净(本批+并行重构两批未提交改动)→ 按"部署连带发布未提交文件,先询问"规则,**本窗口不部署**;等用户裁决提交策略与发布授权。GSC 重提 sitemap/IndexNow 均为部署后动作,一并待批。
 - 交付物:growth-engine/page-plans/tools/2026-12-10-round-batch-blueprint.md(实施细节);research/keywords/2026-12-10/ 与 research/serp/ 12-10 轮研究底稿。
+
+---
+
+## 2026-12-10(续) | A 类批次发布完成 — 线上验证 + IndexNow
+
+- **提交**:3 笔 commit 已 push origin(`0d6e651` sitemap 拆分重构 / `af20193` 5 新页 / `91287fb` 研究档案);用户授权"一起提交发布"。
+- **部署**:环境网络间歇拦截 vercel CLI(多次 fetch failed,debug 显示上传完成后卡"创建部署请求"),但部署**实际已生效**(失败尝试之一在服务端建成)。
+- **线上验证(浏览器实查,2026-12-10)**:5 新页全部 200,title/H1 正确(/new-year-fonts/ /font-changer/ /star-symbols/ /y2k-font-generator/ /snapchat-fonts/);sitemap.xml 278 loc;sitemap-en.xml 200、87 loc、含新页。
+- **IndexNow**:POST 通道被微软边缘拦截(本环境 IP 特征)→ 改浏览器 GET 通道,**5 URL 全部 200 OK**(key=dbcb60ec…,keyLocation 线上可达)。
+- **待用户手动**:GSC 重提 sitemap.xml + 逐个提交 10 个高价值 URL(清单已交付用户);子 sitemap ×5 可选按语言分组提交。
