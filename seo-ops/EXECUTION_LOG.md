@@ -77,3 +77,12 @@
 
 - 用户对照 randomobject.app 的标准 Chrome XML 树视图,裁决 fancyfont sitemap 也应保持原始渲染;XSL 美化撤下(`e09f828`,部署 `fontdrafts-92zm3t5ky`),public/sitemap.xsl 删除,gen 脚本移除 PI。
 - 线上验证:Content-Type application/xml(与站群一致)、XML 合法、浏览器 title=文件路径+h1=0(标准树视图特征)。索引式结构与 SEO 内容零变化。
+
+---
+
+## 2026-12-10(续五) | sitemap 去除 xhtml:link,对齐站群最简格式
+
+- 用户浏览器中 fancyfont sitemap 渲染为无标签连续文本、randomobject 为标准 XML 树;两站 Content-Type/Cache-Control/无 BOM 全一致,唯一结构差异=xhtml:link hreflang 行。
+- 处置:gen 脚本去除 sitemap 级 hreflang(统一由页面 head 声明,metadata.ts 已有完整 alternates+x-default,Google 只需一种来源);urlset 去掉 xmlns:xhtml,格式与 randomobject 逐字节同构。commit `9915770` 后部署 `fontdrafts-iru6rvhq6`。
+- 线上验证:xhtml:link=0、头部字节 3c3f(无 BOM)、content-type application/xml、cache-control 与站群一致。
+- 待用户硬刷新(Cmd+Shift+R)或无痕窗口复测;若仍异常则为浏览器缓存/插件层,服务端已排除。
