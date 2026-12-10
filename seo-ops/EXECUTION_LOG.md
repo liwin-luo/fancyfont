@@ -53,3 +53,11 @@
 - **线上验证(浏览器实查,2026-12-10)**:5 新页全部 200,title/H1 正确(/new-year-fonts/ /font-changer/ /star-symbols/ /y2k-font-generator/ /snapchat-fonts/);sitemap.xml 278 loc;sitemap-en.xml 200、87 loc、含新页。
 - **IndexNow**:POST 通道被微软边缘拦截(本环境 IP 特征)→ 改浏览器 GET 通道,**5 URL 全部 200 OK**(key=dbcb60ec…,keyLocation 线上可达)。
 - **待用户手动**:GSC 重提 sitemap.xml + 逐个提交 10 个高价值 URL(清单已交付用户);子 sitemap ×5 可选按语言分组提交。
+
+---
+
+## 2026-12-10(续二) | sitemap 改索引式(用户裁决)
+
+- **变更**:`/sitemap.xml` 从全量清单改为 **sitemapindex**(仅指向 5 个语言子文件,每条 URL 全局唯一);删除 `src/app/sitemap.ts` 路由,主文件由 `gen-locale-sitemaps.ts` 生成。commit `873521a`,部署 `fontdrafts-pxd8o3z5f`。
+- **线上验证**:sitemap.xml 返回 `<sitemapindex>`×5 ✓;sitemap-en.xml 200/87 loc ✓。
+- **GSC 影响(告知用户)**:已提交的 sitemap.xml 将被重处理为索引("已提交网址数"会降为 0,属预期);**子 sitemap ×5 的提交从"可选"升级为"必做"**——它们现在是收录统计的真实单元。robots.txt 6 条声明不变,URL 发现无损失。
