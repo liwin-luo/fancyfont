@@ -32,7 +32,8 @@ export const localeShortLabel: Record<Locale, string> = {
 export const htmlLang: Record<Locale, string> = {
   en: "en",
   de: "de",
-  "zh-cn": "zh-CN",
+  // 与 hreflang 同口径(zh-Hans):审计 2026-12-11 建议统一,避免 zh-CN/zh-Hans 双口径报警
+  "zh-cn": "zh-Hans",
   es: "es",
   "pt-br": "pt-BR",
 };

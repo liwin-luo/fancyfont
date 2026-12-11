@@ -75,12 +75,23 @@ for (const locale of ACTIVE_LOCALES) {
   console.log(`sitemap-${SUFFIX[locale]}.xml  ${group.length} URLs`);
 }
 
+// sitemapindex 子文件 lastmod = 该语言条目的最大 lastmod(审计 2026-12-11:
+// index 声明需与子文件内容自洽,如 en 子文件含 12-10 新页时 index 不能仍写 11-18)
+function groupLastModified(group: typeof entries): Date {
+  let max = new Date(0);
+  for (const entry of group) {
+    const d = entry.lastModified instanceof Date ? entry.lastModified : new Date(entry.lastModified ?? 0);
+    if (d.getTime() > max.getTime()) max = d;
+  }
+  return max;
+}
+
 // 主 sitemap.xml:sitemapindex,只指向 5 个子文件
 const indexXml = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
   ...ACTIVE_LOCALES.map(
-    (locale) => ["<sitemap>", `<loc>${xmlEscape(`${siteUrl}/sitemap-${SUFFIX[locale]}.xml`)}</loc>`, `<lastmod>${lastModified.toISOString()}</lastmod>`, "</sitemap>"].join("\n"),
+    (locale) => ["<sitemap>", `<loc>${xmlEscape(`${siteUrl}/sitemap-${SUFFIX[locale]}.xml`)}</loc>`, `<lastmod>${groupLastModified(groups.get(locale)!).toISOString()}</lastmod>`, "</sitemap>"].join("\n"),
   ),
   "</sitemapindex>",
   "",

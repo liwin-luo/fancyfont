@@ -374,6 +374,11 @@ export const fontChangerEn: ToolCopy = {
       title: "Text Symbols Library",
       description: "Hundreds of decorative characters organized by category.",
     },
+    {
+      href: "/star-symbols/",
+      title: "Star Symbols",
+      description: "Every star worth pasting — filled, outlined and sparkle, plus star dividers.",
+    },
   ],
 };
 
@@ -467,6 +472,11 @@ export const starSymbolsEn: ToolCopy = {
       href: "/cursive-fonts/",
       title: "Cursive Font Generator",
       description: "Turn plain text into flowing script styles to frame with stars.",
+    },
+    {
+      href: "/font-changer/",
+      title: "Font Changer",
+      description: "Type once, see your text in 182 styles — tap to copy any of them.",
     },
   ],
 };

@@ -52,6 +52,16 @@ export function Footer({ locale }: { locale: Locale }) {
                       Text Editor
                     </Link>
                   </li>
+                  <li>
+                    <Link href="/star-symbols/" className="text-sm text-paper/70 hover:text-pop-yellow">
+                      Star Symbols
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/font-changer/" className="text-sm text-paper/70 hover:text-pop-yellow">
+                      Font Changer
+                    </Link>
+                  </li>
                 </>
               )}
             </ul>

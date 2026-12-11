@@ -92,12 +92,12 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
     });
   }
 
-  // 指南:每语言独立页面,无 hreflang 兄弟
+  // 指南:每语言独立页面,无 hreflang 兄弟;lastmod 用逐篇 updated(缺省回退全站约定日期)
   for (const locale of ACTIVE_LOCALES) {
     for (const guide of guidesFor(locale)) {
       entries.push({
         url: `${siteUrl}${guidePath(locale, guide.slug)}`,
-        lastModified,
+        lastModified: guide.updated ? new Date(`${guide.updated}T00:00:00.000Z`) : lastModified,
         changeFrequency: "monthly",
         priority: 0.7,
       });

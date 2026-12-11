@@ -85,6 +85,14 @@ export function StylesHubPage({ locale }: { locale: Locale }) {
         </section>
       ))}
 
+      {/* 独有正文:选型方法论(2026-12-11 审计 P2) */}
+      <section aria-labelledby="hub-body-heading" className="mt-10">
+        <h2 id="hub-body-heading" className="text-xl font-black">{c.bodyHeading}</h2>
+        {c.body.map((para) => (
+          <p key={para.slice(0, 24)} className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">{para}</p>
+        ))}
+      </section>
+
       {tools.length > 0 ? (
         <section aria-labelledby="hub-tools" className="mt-10">
           <h2 id="hub-tools" className="text-xl font-black">More tools</h2>
@@ -167,6 +175,14 @@ export function PlatformsHubPage({ locale }: { locale: Locale }) {
           </div>
         </section>
       ))}
+
+      {/* 独有正文:字段两分法与计数规则(2026-12-11 审计 P2) */}
+      <section aria-labelledby="phub-body-heading" className="mt-10">
+        <h2 id="phub-body-heading" className="text-xl font-black">{c.bodyHeading}</h2>
+        {c.body.map((para) => (
+          <p key={para.slice(0, 24)} className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">{para}</p>
+        ))}
+      </section>
 
       {/* 符号库/空白字符是迁移工具页,首版仅英文(与 styles hub 的 More tools 对齐)。 */}
       {locale === "en" ? (

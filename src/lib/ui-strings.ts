@@ -40,6 +40,9 @@ export interface UiStrings {
       guideIntro: string;
       guideColumns: [string, string, string];
       guideRows: [string, string, string][];
+      /** 独有正文:选型方法论(2026-12-11 审计 P2:hub 页补独有正文)。 */
+      bodyHeading: string;
+      body: string[];
     };
     platforms: {
       title: string;
@@ -54,6 +57,9 @@ export interface UiStrings {
       renameIntro: string;
       renameColumns: [string, string, string];
       renameRows: [string, string, string][];
+      /** 独有正文:字段两分法与计数规则(2026-12-11 审计 P2 同项)。 */
+      bodyHeading: string;
+      body: string[];
     };
     styleGroups: Record<"script" | "gothic" | "cute" | "bold" | "small", string>;
     platformGroups: Record<"social" | "games" | "chat", string>;
@@ -314,6 +320,12 @@ const EN: UiStrings = {
         ["Quiet, minimal username", "Small fonts", "Small caps and superscript read as understated — see the tiny-text page for glyph gaps."],
         ["Cute or soft aesthetic profile", "Cute fonts", "Rounded, decorated letters; pairs well with heart and sparkle symbols."],
       ],
+      bodyHeading: "How to pick a style that survives where you paste it",
+      body: [
+        "Start from the destination, not the look. The big families — bold, italic, small caps, fullwidth — draw almost everywhere, because most modern devices carry their glyphs. The rarer families lean on uncommon code points: they look striking in a bio viewed on a current phone, but they are the first to turn into boxes in games, older devices and some chat apps.",
+        "One style per block reads better than three styles on one line. The pattern that works: style the headline, keep the sentence under it plain, and let a divider or a couple of symbols from the symbols library do the decorating — punctuation-based symbols travel better than letter styles.",
+        "A practical rule of thumb: bios and captions take any style — paste, preview, step down a family if boxes appear. Usernames are stricter: bold and small caps are the styles most likely to be accepted, so test the exact string before you commit it. Documents and design files are the exception — there, use the app's own font picker, because styled letters are the wrong tool for real fonts.",
+      ],
     },
     platforms: {
       title: "Fancy Fonts for Every Platform",
@@ -332,6 +344,12 @@ const EN: UiStrings = {
         ["Roblox", "Free, moderate rate", "Fine for display names; the username itself is the expensive part."],
         ["Fortnite", "Bound to Epic account", "One careful choice — Epic-level changes are the slowest to undo."],
         ["Call of Duty / Warzone", "Costs COD Points", "Treat renames as purchases: test the exact string in Discord first."],
+      ],
+      bodyHeading: "Why the same text behaves differently on each platform",
+      body: [
+        "Every app splits its fields into two kinds. Display fields — bios, display names, signatures, captions — accept styled Unicode and usually count each styled letter as one character. Lookup fields — @handles, user IDs, hashtags — only accept plain letters, because they have to match exactly when someone searches or mentions you. Styling a handle doesn't just look odd; it breaks the lookup.",
+        "Counting rules differ more than people expect. Most social apps treat a styled letter as one character; X is the known exception that counts many of them as two. Games are their own world: many accept styled display names but whitelist plain letters for the account name — the rename table above shows what a bad paste costs on each one.",
+        "The workflow that avoids all of this: pick the platform below, style your text on the generator, paste into the display field, and check the live preview there. If boxes show up, come back and step down to a plainer family — each platform page lists which fields accept what, so you only have to test once.",
       ],
     },
     styleGroups: {
@@ -546,6 +564,12 @@ const ZH: UiStrings = {
         ["低调极简昵称", "小字字体", "小型大写与上标显得克制——注意缺字问题见小字页说明。"],
         ["可爱系资料页", "可爱字体", "圆润带装饰,搭配爱心和星星符号效果最好。"],
       ],
+      bodyHeading: "怎么选一个「贴过去还能活」的样式",
+      body: [
+        "先看贴到哪里,再挑样式。大家族——粗体、斜体、小型大写、全角——几乎处处能显示,因为主流设备都自带这些字形;冷门字形靠的是少用的码位,在新手机上看很惊艳,但到了游戏、旧设备和部分聊天工具里,它们是最先变方块的一批。",
+        "一个段落只用一种样式,比一行混三种更耐看。常见搭配:标题行用样式,正文保持普通字,装饰交给符号库里的分隔线或星星——基于标点的符号比字母样式存活率更高。",
+        "实用规则:简介和文案随便挑,贴上后看一眼预览,出现方块就降级到更朴素的家族;昵称字段更严格,粗体和小型大写被接受的概率最高,提交前一定先测完整字符串;文档和设计文件是例外——那边请用应用自带的字体功能,样式字母替代不了真字体。",
+      ],
     },
     platforms: {
       title: "各平台花式字体",
@@ -565,6 +589,12 @@ const ZH: UiStrings = {
       ],
       limitsHeading: "各平台字数限制速览",
       limitsIntro: "汇总自各平台专页的字段上限,均为公开值、未在本站实测——细节与规则见对应平台页。",
+      bodyHeading: "同一段文字,为什么换个平台就不一样",
+      body: [
+        "每个应用的字段都分两类。展示字段——简介、昵称、签名、文案——接受样式 Unicode,通常每个样式字母按 1 个字计数;查找字段——@句柄、用户 ID、话题标签——只认普通字母,因为别人搜你、@你时需要精确匹配。给 ID 加样式不只是难看,会直接让搜索和@失效。",
+        "计数规则的差异比想象中大:多数社交平台把样式字母算 1 个字;游戏普遍只允许账号名用普通字母,展示名才接受样式——上方的改名对照表列出了贴错一次的代价。",
+        "推荐流程:在下方选好平台 → 在生成器里做出样式 → 贴进展示字段 → 在对方界面看实时预览。出现方块就回来换更朴素的家族——每个平台页都写清了哪些字段收什么,一次就能测准。",
+      ],
     },
     styleGroups: {
       script: "花体手写", gothic: "哥特暗黑", cute: "可爱美学",
@@ -779,6 +809,12 @@ const ES: UiStrings = {
         ["Usuario discreto y minimalista", "Letras pequeñas", "Small caps y superíndices se leen sutiles — mira los caracteres faltantes en la página de texto pequeño."],
         ["Perfil estético y tierno", "Letras bonitas / cute", "Letras redondeadas y decoradas; combinan bien con símbolos de corazones y destellos."],
       ],
+      bodyHeading: "Cómo elegir un estilo que sobreviva donde lo pegues",
+      body: [
+        "Piensa primero en el destino. Las familias grandes — negrita, cursiva, small caps, ancho completo — se dibujan casi en todas partes, porque los dispositivos actuales traen sus glifos. Las familias raras dependen de puntos de código poco comunes: lucen en una bio vista en un móvil reciente, pero son las primeras en volverse cuadros en juegos, equipos viejos y algunas apps de chat.",
+        "Un estilo por bloque se lee mejor que tres estilos en la misma línea. El patrón que funciona: estiliza el titular, deja el texto de abajo normal y deja la decoración a un divisor o a un par de símbolos de la biblioteca — los símbolos hechos de puntuación viajan mejor que las letras estilizadas.",
+        "Regla práctica: bios y captions admiten cualquier estilo — pega, mira la vista previa y baja a una familia más simple si aparecen cuadros. Los nombres de usuario son más estrictos: negrita y small caps son los que más se aceptan; prueba la cadena exacta antes de guardarla. En documentos y archivos de diseño usa el selector de fuentes de la propia app — ahí las letras estilizadas no sustituyen a una fuente real.",
+      ],
     },
     platforms: {
       title: "Letras para cada plataforma",
@@ -798,6 +834,12 @@ const ES: UiStrings = {
       ],
       limitsHeading: "Límites de caracteres de un vistazo",
       limitsIntro: "Límites aproximados recopilados de cada página de plataforma. Son valores publicados, no probados aquí — la página de cada plataforma tiene los detalles.",
+      bodyHeading: "Por qué el mismo texto se comporta distinto en cada plataforma",
+      body: [
+        "Cada app separa sus campos en dos tipos. Los campos de visualización — bio, nombre visible, firma, captions — aceptan Unicode estilizado y suelen contar cada letra como un carácter. Los campos de búsqueda — @usuario, ID, hashtags — solo aceptan letras normales: tienen que coincidir exactamente cuando alguien te busca o te menciona. Estilizar un @usuario no queda raro solamente: rompe la búsqueda.",
+        "Las reglas de conteo cambian más de lo que parece: la mayoría de las redes cuentan cada letra estilizada como un carácter, y los juegos suelen limitar el nombre de cuenta a letras normales mientras el nombre visible admite estilos. La tabla de cambios de arriba muestra cuánto cuesta pegar mal en cada una.",
+        "El flujo que evita sorpresas: elige la plataforma abajo, genera tu estilo, pégalo en el campo de visualización y comprueba la vista previa allí. Si salen cuadros, vuelve y baja a una familia más simple — cada página de plataforma detalla qué campo acepta qué, así solo pruebas una vez.",
+      ],
     },
     styleGroups: {
       script: "Cursiva y script", gothic: "Gótica y oscura", cute: "Mono y estética",
@@ -1015,6 +1057,12 @@ const PT: UiStrings = {
         ["Nome discreto e minimalista", "Fontes pequenas", "Small caps e sobrescritos parecem sutis — veja os caracteres faltantes na página de letras pequenas."],
         ["Perfil fofo / aesthetic", "Fontes fofas", "Letras arredondadas e decoradas; combinam com símbolos de corações e brilhos."],
       ],
+      bodyHeading: "Como escolher um estilo que sobrevive onde você colar",
+      body: [
+        "Pense primeiro no destino. As famílias grandes — negrito, itálico, small caps, largura total — aparecem em quase todo lugar, porque os aparelhos atuais trazem esses glifos. As famílias raras dependem de pontos de código incomuns: brilham numa bio vista num celular novo, mas são as primeiras a virar quadradinhos em jogos, aparelhos antigos e alguns apps de chat.",
+        "Um estilo por bloco fica melhor que três estilos na mesma linha. O padrão que funciona: estilize o título, deixe o texto abaixo normal e deixe a decoração para um divisor ou dois símbolos da biblioteca — símbolos feitos de pontuação viajam melhor que letras estilizadas.",
+        "Regra prática: bios e legendas aceitam qualquer estilo — cole, veja a prévia e desça para uma família mais simples se aparecerem quadradinhos. Nomes de usuário são mais rígidos: negrito e small caps são os mais aceitos; teste a string exata antes de salvar. Em documentos e arquivos de design use o seletor de fontes do próprio app — ali, letras estilizadas não substituem uma fonte de verdade.",
+      ],
     },
     platforms: {
       title: "Fontes para cada plataforma",
@@ -1034,6 +1082,12 @@ const PT: UiStrings = {
       ],
       limitsHeading: "Limites de caracteres de relance",
       limitsIntro: "Limites aproximados coletados de cada página de plataforma. São valores publicados, não testados aqui — a página de cada plataforma tem os detalhes.",
+      bodyHeading: "Por que o mesmo texto se comporta diferente em cada plataforma",
+      body: [
+        "Todo app divide os campos em dois tipos. Campos de exibição — bio, nome visível, assinatura, legendas — aceitam Unicode estilizado e costumam contar cada letra como um caractere. Campos de busca — @usuário, ID, hashtags — só aceitam letras normais: precisam bater exatamente quando alguém busca ou menciona você. Estilizar um @usuário não fica só estranho — quebra a busca.",
+        "As regras de contagem mudam mais do que parecem: a maioria das redes conta cada letra estilizada como um caractere, e os jogos costumam reservar letras normais para o nome da conta, aceitando estilos só no nome visível. A tabela de trocas acima mostra quanto custa colar errado em cada uma.",
+        "O fluxo sem surpresas: escolha a plataforma abaixo, gere seu estilo, cole no campo de exibição e confira a prévia lá. Se aparecerem quadradinhos, volte e desça para uma família mais simples — cada página de plataforma diz qual campo aceita o quê, então você testa uma vez só.",
+      ],
     },
     styleGroups: {
       script: "Cursiva e script", gothic: "Gótica e sombria", cute: "Fofa e estética",
@@ -1263,6 +1317,12 @@ const DE: UiStrings = {
         ["Ruhiger, minimaler Name", "Small-Fonts", "Small Caps und Hochzeichen wirken dezent — fehlende Glyphen stehen auf der Tiny-Text-Seite."],
         ["Niedriges, ästhetisches Profil", "Cute-Fonts", "Runde, verzierte Buchstaben; passt gut zu Herz- und Glitzer-Symbolen."],
       ],
+      bodyHeading: "So wählst du einen Stil, der beim Einfügen überlebt",
+      body: [
+        "Bedenke zuerst das Ziel. Die großen Familien — Bold, Italic, Small Caps, Fullwidth — laufen fast überall, weil aktuelle Geräte diese Glyphen mitbringen. Die selteneren Familien hängen an ungewöhnlichen Codepunkten: In einer Bio auf einem aktuellen Handy wirken sie stark, in Games, auf älteren Geräten und in manchen Chat-Apps sind sie die ersten, die zu Kästchen werden.",
+        "Ein Stil pro Block liest sich besser als drei Stile in einer Zeile. Das Muster, das funktioniert: Die Titelzeile stylen, den Text darunter normal lassen und die Dekoration einem Trenner oder ein paar Symbolen aus der Symbolbibliothek überlassen — Symbole aus Satzzeichen überleben öfter als gestylte Buchstaben.",
+        "Faustregel: Bios und Captions vertragen jeden Stil — einfügen, Vorschau prüfen, bei Kästchen eine schlichtere Familie nehmen. Nutzernamen sind strenger: Bold und Small Caps werden am ehesten akzeptiert; teste den exakten String, bevor du speicherst. In Dokumenten und Design-Dateien nimm den eigenen Font-Picker der App — dort ersetzen gestylte Buchstaben keine echte Schrift.",
+      ],
     },
     platforms: {
       title: "Fancy Fonts für jede Plattform",
@@ -1282,6 +1342,12 @@ const DE: UiStrings = {
       ],
       limitsHeading: "Zeichenlimits auf einen Blick",
       limitsIntro: "Ungefähre Feld-Limits aus den jeweiligen Plattform-Seiten. Es sind veröffentlichte Werte, hier nicht getestet — Details und Regeln stehen auf der Plattform-Seite.",
+      bodyHeading: "Warum derselbe Text sich auf jeder Plattform anders verhält",
+      body: [
+        "Jede App trennt ihre Felder in zwei Arten. Anzeigefelder — Bio, Anzeigename, Signatur, Captions — nehmen gestyltes Unicode und zählen jeden gestylten Buchstaben meist als ein Zeichen. Suchfelder — @Handle, Nutzer-ID, Hashtags — nehmen nur normale Buchstaben: Sie müssen exakt passen, wenn dich jemand sucht oder erwähnt. Ein gestyltes @Handle sieht nicht nur seltsam aus — es bricht die Suche.",
+        "Die Zählregeln unterscheiden sich mehr, als man denkt: Die meisten Netzwerke zählen jeden gestylten Buchstaben als ein Zeichen, und Games erlauben gestylte Zeichen meist nur im Anzeigenamen, während der Account-Name bei normalen Buchstaben bleibt. Die Umbenennungs-Tabelle oben zeigt, was ein falscher Paste auf jeder Plattform kostet.",
+        "Der Ablauf ohne Überraschungen: Plattform unten wählen, Stil erzeugen, ins Anzeigefeld einfügen und die Vorschau dort prüfen. Bei Kästchen zurück und eine schlichtere Familie nehmen — jede Plattform-Seite sagt, welches Feld was akzeptiert, damit du nur einmal testest.",
+      ],
     },
     styleGroups: {
       script: "Schreibschrift & Script", gothic: "Gothic & Dark", cute: "Cute & Ästhetisch",
@@ -1307,7 +1373,7 @@ const DE: UiStrings = {
   },
   home: {
     badge: "Kostenlos · Keine Anmeldung · Nichts wird hochgeladen",
-    h1: "Fancy Font Generator",
+    h1: "Zierfont Generator",
     defHeading: 'Was ist Fancy-Text?',
     defParagraphs: [
       'Fancy-Text ist gewöhnlicher Text, dessen Buchstaben eins-zu-eins gegen stilisierte Unicode-Zeichen getauscht wurden — 𝒍𝒊𝒌𝒆 𝒕𝒉𝒊𝒔 oder ʟɪᴋᴇ ᴛʜɪꜱ. Der Stil steckt im Zeichen selbst, nicht in einer Font-Datei, darum überlebt er jedes Kopieren und Einfügen in Namen, Bios und Nachrichten.',
