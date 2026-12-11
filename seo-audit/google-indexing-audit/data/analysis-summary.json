@@ -1,0 +1,18 @@
+{
+ "nonSelf": [],
+ "missingCanon": [],
+ "noHf": [],
+ "badTargets": [],
+ "langMismatch": [],
+ "orphanSitemap": [
+  "https://fancyfont.tools/font-changer/",
+  "https://fancyfont.tools/star-symbols/"
+ ],
+ "short": [
+  {
+   "url": "https://fancyfont.tools/zh/contact/",
+   "w": 146,
+   "lang": "zh"
+  }
+ ]
+}
